@@ -1,0 +1,11 @@
+# 可选。OpenResty 与主机不共用网络命名空间时，将两个服务接入同一个受控网络。
+services:
+  app:
+    networks:
+      panel:
+        aliases:
+          - beer-museum-app
+networks:
+  panel:
+    external: true
+    name: "${PANEL_NETWORK:?请配置 OpenResty 使用的 Docker 网络名}"

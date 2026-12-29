@@ -1,0 +1,3842 @@
+[
+  {
+    "a": "INTJ",
+    "b": "INTJ",
+    "score": 99,
+    "common": 4,
+    "bonus": 3,
+    "archetype": "全同频双子星",
+    "title": "盲品课题组",
+    "picks": [
+      "sierra",
+      "urquell",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "INTJ",
+    "b": "INTP",
+    "score": 89,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "盲品课题组",
+    "picks": [
+      "goose",
+      "urquell",
+      "cantillon"
+    ],
+    "dish": "清蒸青口"
+  },
+  {
+    "a": "INTJ",
+    "b": "ENTJ",
+    "score": 91,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "盲品课题组",
+    "picks": [
+      "great-leap",
+      "urquell",
+      "rochefort"
+    ],
+    "dish": "红烧牛腩"
+  },
+  {
+    "a": "INTJ",
+    "b": "ENTP",
+    "score": 84,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "盲品课题组",
+    "picks": [
+      "great-leap",
+      "urquell",
+      "fonteinen"
+    ],
+    "dish": "生煎包"
+  },
+  {
+    "a": "INTJ",
+    "b": "INFJ",
+    "score": 92,
+    "common": 3,
+    "bonus": 2,
+    "archetype": "同频不同调",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "weihenstephan",
+      "urquell",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "INTJ",
+    "b": "INFP",
+    "score": 85,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "paulaner",
+      "urquell",
+      "guinness"
+    ],
+    "dish": "黑椒牛柳"
+  },
+  {
+    "a": "INTJ",
+    "b": "ENFJ",
+    "score": 87,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "goose",
+      "urquell",
+      "franziskaner"
+    ],
+    "dish": "香煎鸡排"
+  },
+  {
+    "a": "INTJ",
+    "b": "ENFP",
+    "score": 81,
+    "common": 1,
+    "bonus": 3,
+    "archetype": "反差探险家",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "goose",
+      "urquell",
+      "paulaner"
+    ],
+    "dish": "德式烤肠"
+  },
+  {
+    "a": "INTJ",
+    "b": "ISTJ",
+    "score": 86,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "经典复刻实验室",
+    "picks": [
+      "weihenstephan",
+      "urquell",
+      "budvar"
+    ],
+    "dish": "锅贴"
+  },
+  {
+    "a": "INTJ",
+    "b": "ISFJ",
+    "score": 82,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "经典复刻实验室",
+    "picks": [
+      "franziskaner",
+      "urquell",
+      "murphy"
+    ],
+    "dish": "酱牛肉"
+  },
+  {
+    "a": "INTJ",
+    "b": "ESTJ",
+    "score": 81,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "经典复刻实验室",
+    "picks": [
+      "urquell",
+      "sierra",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "INTJ",
+    "b": "ESFJ",
+    "score": 77,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "经典复刻实验室",
+    "picks": [
+      "weihenstephan",
+      "urquell",
+      "paulaner"
+    ],
+    "dish": "德式烤肠"
+  },
+  {
+    "a": "INTJ",
+    "b": "ISTP",
+    "score": 79,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "即兴风味试验场",
+    "picks": [
+      "urquell",
+      "sierra",
+      "guinness"
+    ],
+    "dish": "黑椒牛柳"
+  },
+  {
+    "a": "INTJ",
+    "b": "ISFP",
+    "score": 75,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "即兴风味试验场",
+    "picks": [
+      "great-leap",
+      "urquell",
+      "lindemans"
+    ],
+    "dish": "锅包肉"
+  },
+  {
+    "a": "INTJ",
+    "b": "ESTP",
+    "score": 74,
+    "common": 1,
+    "bonus": 0,
+    "archetype": "反差探险家",
+    "title": "即兴风味试验场",
+    "picks": [
+      "great-leap",
+      "urquell",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "INTJ",
+    "b": "ESFP",
+    "score": 68,
+    "common": 0,
+    "bonus": 0,
+    "archetype": "极性碰撞局",
+    "title": "即兴风味试验场",
+    "picks": [
+      "goose",
+      "urquell",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "INTP",
+    "b": "INTJ",
+    "score": 89,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "盲品课题组",
+    "picks": [
+      "goose",
+      "paulaner",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "INTP",
+    "b": "INTP",
+    "score": 99,
+    "common": 4,
+    "bonus": 3,
+    "archetype": "全同频双子星",
+    "title": "盲品课题组",
+    "picks": [
+      "paulaner",
+      "master-gao",
+      "cantillon"
+    ],
+    "dish": "清蒸青口"
+  },
+  {
+    "a": "INTP",
+    "b": "ENTJ",
+    "score": 84,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "盲品课题组",
+    "picks": [
+      "paulaner",
+      "master-gao",
+      "sapporo"
+    ],
+    "dish": "照烧鸡腿"
+  },
+  {
+    "a": "INTP",
+    "b": "ENTP",
+    "score": 91,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "盲品课题组",
+    "picks": [
+      "great-leap",
+      "paulaner",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "INTP",
+    "b": "INFJ",
+    "score": 85,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "paulaner",
+      "master-gao",
+      "kirin"
+    ],
+    "dish": "鳗鱼饭"
+  },
+  {
+    "a": "INTP",
+    "b": "INFP",
+    "score": 92,
+    "common": 3,
+    "bonus": 2,
+    "archetype": "同频不同调",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "paulaner",
+      "master-gao",
+      "guinness"
+    ],
+    "dish": "黑椒牛柳"
+  },
+  {
+    "a": "INTP",
+    "b": "ENFJ",
+    "score": 80,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "great-leap",
+      "paulaner",
+      "goose"
+    ],
+    "dish": "蜜汁鸡翅"
+  },
+  {
+    "a": "INTP",
+    "b": "ENFP",
+    "score": 87,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "paulaner",
+      "master-gao",
+      "goose"
+    ],
+    "dish": "蜜汁鸡翅"
+  },
+  {
+    "a": "INTP",
+    "b": "ISTJ",
+    "score": 79,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "经典复刻实验室",
+    "picks": [
+      "weihenstephan",
+      "paulaner",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "INTP",
+    "b": "ISFJ",
+    "score": 75,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "经典复刻实验室",
+    "picks": [
+      "paulaner",
+      "master-gao",
+      "murphy"
+    ],
+    "dish": "酱牛肉"
+  },
+  {
+    "a": "INTP",
+    "b": "ESTJ",
+    "score": 74,
+    "common": 1,
+    "bonus": 0,
+    "archetype": "反差探险家",
+    "title": "经典复刻实验室",
+    "picks": [
+      "budvar",
+      "paulaner",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "INTP",
+    "b": "ESFJ",
+    "score": 71,
+    "common": 0,
+    "bonus": 3,
+    "archetype": "极性碰撞局",
+    "title": "经典复刻实验室",
+    "picks": [
+      "paulaner",
+      "master-gao",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "INTP",
+    "b": "ISTP",
+    "score": 86,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "即兴风味试验场",
+    "picks": [
+      "budvar",
+      "paulaner",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "INTP",
+    "b": "ISFP",
+    "score": 82,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "即兴风味试验场",
+    "picks": [
+      "paulaner",
+      "master-gao",
+      "lindemans"
+    ],
+    "dish": "锅包肉"
+  },
+  {
+    "a": "INTP",
+    "b": "ESTP",
+    "score": 81,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "即兴风味试验场",
+    "picks": [
+      "great-leap",
+      "paulaner",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "INTP",
+    "b": "ESFP",
+    "score": 77,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "即兴风味试验场",
+    "picks": [
+      "paulaner",
+      "master-gao",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "ENTJ",
+    "b": "INTJ",
+    "score": 91,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "盲品课题组",
+    "picks": [
+      "great-leap",
+      "sapporo",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ENTJ",
+    "b": "INTP",
+    "score": 84,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "盲品课题组",
+    "picks": [
+      "paulaner",
+      "sapporo",
+      "cantillon"
+    ],
+    "dish": "清蒸青口"
+  },
+  {
+    "a": "ENTJ",
+    "b": "ENTJ",
+    "score": 99,
+    "common": 4,
+    "bonus": 3,
+    "archetype": "全同频双子星",
+    "title": "盲品课题组",
+    "picks": [
+      "great-leap",
+      "sapporo",
+      "rochefort"
+    ],
+    "dish": "红烧牛腩"
+  },
+  {
+    "a": "ENTJ",
+    "b": "ENTP",
+    "score": 89,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "盲品课题组",
+    "picks": [
+      "great-leap",
+      "sapporo",
+      "fonteinen"
+    ],
+    "dish": "生煎包"
+  },
+  {
+    "a": "ENTJ",
+    "b": "INFJ",
+    "score": 87,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "kirin",
+      "sapporo",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "ENTJ",
+    "b": "INFP",
+    "score": 81,
+    "common": 1,
+    "bonus": 3,
+    "archetype": "反差探险家",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "rochefort",
+      "sapporo",
+      "guinness"
+    ],
+    "dish": "黑椒牛柳"
+  },
+  {
+    "a": "ENTJ",
+    "b": "ENFJ",
+    "score": 92,
+    "common": 3,
+    "bonus": 2,
+    "archetype": "同频不同调",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "great-leap",
+      "sapporo",
+      "franziskaner"
+    ],
+    "dish": "香煎鸡排"
+  },
+  {
+    "a": "ENTJ",
+    "b": "ENFP",
+    "score": 85,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "paulaner",
+      "sapporo",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ENTJ",
+    "b": "ISTJ",
+    "score": 81,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "经典复刻实验室",
+    "picks": [
+      "budvar",
+      "sapporo",
+      "weihenstephan"
+    ],
+    "dish": "烤猪肘"
+  },
+  {
+    "a": "ENTJ",
+    "b": "ISFJ",
+    "score": 77,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "经典复刻实验室",
+    "picks": [
+      "kirin",
+      "sapporo",
+      "murphy"
+    ],
+    "dish": "酱牛肉"
+  },
+  {
+    "a": "ENTJ",
+    "b": "ESTJ",
+    "score": 86,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "经典复刻实验室",
+    "picks": [
+      "sapporo",
+      "great-leap",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "ENTJ",
+    "b": "ESFJ",
+    "score": 82,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "经典复刻实验室",
+    "picks": [
+      "weihenstephan",
+      "sapporo",
+      "paulaner"
+    ],
+    "dish": "德式烤肠"
+  },
+  {
+    "a": "ENTJ",
+    "b": "ISTP",
+    "score": 74,
+    "common": 1,
+    "bonus": 0,
+    "archetype": "反差探险家",
+    "title": "即兴风味试验场",
+    "picks": [
+      "budvar",
+      "sapporo",
+      "master-gao"
+    ],
+    "dish": "香辣鸡翅"
+  },
+  {
+    "a": "ENTJ",
+    "b": "ISFP",
+    "score": 71,
+    "common": 0,
+    "bonus": 3,
+    "archetype": "极性碰撞局",
+    "title": "即兴风味试验场",
+    "picks": [
+      "great-leap",
+      "sapporo",
+      "lindemans"
+    ],
+    "dish": "锅包肉"
+  },
+  {
+    "a": "ENTJ",
+    "b": "ESTP",
+    "score": 79,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "即兴风味试验场",
+    "picks": [
+      "budvar",
+      "sapporo",
+      "sierra"
+    ],
+    "dish": "烤五花肉"
+  },
+  {
+    "a": "ENTJ",
+    "b": "ESFP",
+    "score": 75,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "即兴风味试验场",
+    "picks": [
+      "paulaner",
+      "sapporo",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "ENTP",
+    "b": "INTJ",
+    "score": 84,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "盲品课题组",
+    "picks": [
+      "great-leap",
+      "urquell",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ENTP",
+    "b": "INTP",
+    "score": 91,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "盲品课题组",
+    "picks": [
+      "great-leap",
+      "urquell",
+      "cantillon"
+    ],
+    "dish": "清蒸青口"
+  },
+  {
+    "a": "ENTP",
+    "b": "ENTJ",
+    "score": 89,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "盲品课题组",
+    "picks": [
+      "great-leap",
+      "urquell",
+      "rochefort"
+    ],
+    "dish": "红烧牛腩"
+  },
+  {
+    "a": "ENTP",
+    "b": "ENTP",
+    "score": 99,
+    "common": 4,
+    "bonus": 3,
+    "archetype": "全同频双子星",
+    "title": "盲品课题组",
+    "picks": [
+      "great-leap",
+      "urquell",
+      "fonteinen"
+    ],
+    "dish": "生煎包"
+  },
+  {
+    "a": "ENTP",
+    "b": "INFJ",
+    "score": 80,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "weihenstephan",
+      "urquell",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "ENTP",
+    "b": "INFP",
+    "score": 87,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "paulaner",
+      "urquell",
+      "guinness"
+    ],
+    "dish": "黑椒牛柳"
+  },
+  {
+    "a": "ENTP",
+    "b": "ENFJ",
+    "score": 85,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "great-leap",
+      "urquell",
+      "franziskaner"
+    ],
+    "dish": "香煎鸡排"
+  },
+  {
+    "a": "ENTP",
+    "b": "ENFP",
+    "score": 92,
+    "common": 3,
+    "bonus": 2,
+    "archetype": "同频不同调",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "great-leap",
+      "urquell",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ENTP",
+    "b": "ISTJ",
+    "score": 77,
+    "common": 1,
+    "bonus": 3,
+    "archetype": "反差探险家",
+    "title": "经典复刻实验室",
+    "picks": [
+      "weihenstephan",
+      "urquell",
+      "budvar"
+    ],
+    "dish": "锅贴"
+  },
+  {
+    "a": "ENTP",
+    "b": "ISFJ",
+    "score": 68,
+    "common": 0,
+    "bonus": 0,
+    "archetype": "极性碰撞局",
+    "title": "经典复刻实验室",
+    "picks": [
+      "franziskaner",
+      "urquell",
+      "murphy"
+    ],
+    "dish": "酱牛肉"
+  },
+  {
+    "a": "ENTP",
+    "b": "ESTJ",
+    "score": 79,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "经典复刻实验室",
+    "picks": [
+      "urquell",
+      "great-leap",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "ENTP",
+    "b": "ESFJ",
+    "score": 75,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "经典复刻实验室",
+    "picks": [
+      "weihenstephan",
+      "urquell",
+      "paulaner"
+    ],
+    "dish": "德式烤肠"
+  },
+  {
+    "a": "ENTP",
+    "b": "ISTP",
+    "score": 81,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "即兴风味试验场",
+    "picks": [
+      "budvar",
+      "urquell",
+      "master-gao"
+    ],
+    "dish": "香辣鸡翅"
+  },
+  {
+    "a": "ENTP",
+    "b": "ISFP",
+    "score": 77,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "即兴风味试验场",
+    "picks": [
+      "great-leap",
+      "urquell",
+      "lindemans"
+    ],
+    "dish": "锅包肉"
+  },
+  {
+    "a": "ENTP",
+    "b": "ESTP",
+    "score": 86,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "即兴风味试验场",
+    "picks": [
+      "great-leap",
+      "urquell",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "ENTP",
+    "b": "ESFP",
+    "score": 82,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "即兴风味试验场",
+    "picks": [
+      "great-leap",
+      "urquell",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "INFJ",
+    "b": "INTJ",
+    "score": 92,
+    "common": 3,
+    "bonus": 2,
+    "archetype": "同频不同调",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "weihenstephan",
+      "kirin",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "INFJ",
+    "b": "INTP",
+    "score": 85,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "paulaner",
+      "kirin",
+      "cantillon"
+    ],
+    "dish": "清蒸青口"
+  },
+  {
+    "a": "INFJ",
+    "b": "ENTJ",
+    "score": 87,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "kirin",
+      "weihenstephan",
+      "rochefort"
+    ],
+    "dish": "红烧牛腩"
+  },
+  {
+    "a": "INFJ",
+    "b": "ENTP",
+    "score": 80,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "weihenstephan",
+      "kirin",
+      "fonteinen"
+    ],
+    "dish": "生煎包"
+  },
+  {
+    "a": "INFJ",
+    "b": "INFJ",
+    "score": 99,
+    "common": 4,
+    "bonus": 3,
+    "archetype": "全同频双子星",
+    "title": "果园里的秘密放映会",
+    "picks": [
+      "paulaner",
+      "kirin",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "INFJ",
+    "b": "INFP",
+    "score": 89,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "果园里的秘密放映会",
+    "picks": [
+      "chimay",
+      "kirin",
+      "guinness"
+    ],
+    "dish": "黑椒牛柳"
+  },
+  {
+    "a": "INFJ",
+    "b": "ENFJ",
+    "score": 91,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "果园里的秘密放映会",
+    "picks": [
+      "franziskaner",
+      "kirin",
+      "great-leap"
+    ],
+    "dish": "藤椒鸡"
+  },
+  {
+    "a": "INFJ",
+    "b": "ENFP",
+    "score": 84,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "果园里的秘密放映会",
+    "picks": [
+      "paulaner",
+      "kirin",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "INFJ",
+    "b": "ISTJ",
+    "score": 82,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "老街晚风小馆",
+    "picks": [
+      "weihenstephan",
+      "kirin",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "INFJ",
+    "b": "ISFJ",
+    "score": 86,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "老街晚风小馆",
+    "picks": [
+      "kirin",
+      "weihenstephan",
+      "murphy"
+    ],
+    "dish": "酱牛肉"
+  },
+  {
+    "a": "INFJ",
+    "b": "ESTJ",
+    "score": 77,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "老街晚风小馆",
+    "picks": [
+      "kirin",
+      "weihenstephan",
+      "sapporo"
+    ],
+    "dish": "照烧鸡腿"
+  },
+  {
+    "a": "INFJ",
+    "b": "ESFJ",
+    "score": 81,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "老街晚风小馆",
+    "picks": [
+      "weihenstephan",
+      "kirin",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "INFJ",
+    "b": "ISTP",
+    "score": 75,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "落日露台电台",
+    "picks": [
+      "kirin",
+      "weihenstephan",
+      "guinness"
+    ],
+    "dish": "黑椒牛柳"
+  },
+  {
+    "a": "INFJ",
+    "b": "ISFP",
+    "score": 79,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "落日露台电台",
+    "picks": [
+      "franziskaner",
+      "kirin",
+      "lindemans"
+    ],
+    "dish": "锅包肉"
+  },
+  {
+    "a": "INFJ",
+    "b": "ESTP",
+    "score": 71,
+    "common": 0,
+    "bonus": 3,
+    "archetype": "极性碰撞局",
+    "title": "落日露台电台",
+    "picks": [
+      "kirin",
+      "weihenstephan",
+      "sierra"
+    ],
+    "dish": "烤五花肉"
+  },
+  {
+    "a": "INFJ",
+    "b": "ESFP",
+    "score": 74,
+    "common": 1,
+    "bonus": 0,
+    "archetype": "反差探险家",
+    "title": "落日露台电台",
+    "picks": [
+      "weihenstephan",
+      "kirin",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "INFP",
+    "b": "INTJ",
+    "score": 85,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "paulaner",
+      "guinness",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "INFP",
+    "b": "INTP",
+    "score": 92,
+    "common": 3,
+    "bonus": 2,
+    "archetype": "同频不同调",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "paulaner",
+      "guinness",
+      "cantillon"
+    ],
+    "dish": "清蒸青口"
+  },
+  {
+    "a": "INFP",
+    "b": "ENTJ",
+    "score": 81,
+    "common": 1,
+    "bonus": 3,
+    "archetype": "反差探险家",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "rochefort",
+      "guinness",
+      "sapporo"
+    ],
+    "dish": "照烧鸡腿"
+  },
+  {
+    "a": "INFP",
+    "b": "ENTP",
+    "score": 87,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "paulaner",
+      "guinness",
+      "fonteinen"
+    ],
+    "dish": "生煎包"
+  },
+  {
+    "a": "INFP",
+    "b": "INFJ",
+    "score": 89,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "果园里的秘密放映会",
+    "picks": [
+      "chimay",
+      "guinness",
+      "weihenstephan"
+    ],
+    "dish": "烤猪肘"
+  },
+  {
+    "a": "INFP",
+    "b": "INFP",
+    "score": 99,
+    "common": 4,
+    "bonus": 3,
+    "archetype": "全同频双子星",
+    "title": "果园里的秘密放映会",
+    "picks": [
+      "rochefort",
+      "guinness",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "INFP",
+    "b": "ENFJ",
+    "score": 84,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "果园里的秘密放映会",
+    "picks": [
+      "franziskaner",
+      "guinness",
+      "great-leap"
+    ],
+    "dish": "藤椒鸡"
+  },
+  {
+    "a": "INFP",
+    "b": "ENFP",
+    "score": 91,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "果园里的秘密放映会",
+    "picks": [
+      "paulaner",
+      "guinness",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "INFP",
+    "b": "ISTJ",
+    "score": 75,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "老街晚风小馆",
+    "picks": [
+      "budvar",
+      "guinness",
+      "weihenstephan"
+    ],
+    "dish": "烤猪肘"
+  },
+  {
+    "a": "INFP",
+    "b": "ISFJ",
+    "score": 79,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "老街晚风小馆",
+    "picks": [
+      "murphy",
+      "guinness",
+      "franziskaner"
+    ],
+    "dish": "香煎鸡排"
+  },
+  {
+    "a": "INFP",
+    "b": "ESTJ",
+    "score": 71,
+    "common": 0,
+    "bonus": 3,
+    "archetype": "极性碰撞局",
+    "title": "老街晚风小馆",
+    "picks": [
+      "budvar",
+      "guinness",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "INFP",
+    "b": "ESFJ",
+    "score": 74,
+    "common": 1,
+    "bonus": 0,
+    "archetype": "反差探险家",
+    "title": "老街晚风小馆",
+    "picks": [
+      "paulaner",
+      "guinness",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "INFP",
+    "b": "ISTP",
+    "score": 82,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "落日露台电台",
+    "picks": [
+      "guinness",
+      "chimay",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "INFP",
+    "b": "ISFP",
+    "score": 86,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "落日露台电台",
+    "picks": [
+      "paulaner",
+      "guinness",
+      "lindemans"
+    ],
+    "dish": "锅包肉"
+  },
+  {
+    "a": "INFP",
+    "b": "ESTP",
+    "score": 77,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "落日露台电台",
+    "picks": [
+      "budvar",
+      "guinness",
+      "sierra"
+    ],
+    "dish": "烤五花肉"
+  },
+  {
+    "a": "INFP",
+    "b": "ESFP",
+    "score": 81,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "落日露台电台",
+    "picks": [
+      "paulaner",
+      "guinness",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "ENFJ",
+    "b": "INTJ",
+    "score": 87,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "goose",
+      "franziskaner",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "ENFJ",
+    "b": "INTP",
+    "score": 80,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "great-leap",
+      "franziskaner",
+      "cantillon"
+    ],
+    "dish": "清蒸青口"
+  },
+  {
+    "a": "ENFJ",
+    "b": "ENTJ",
+    "score": 92,
+    "common": 3,
+    "bonus": 2,
+    "archetype": "同频不同调",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "great-leap",
+      "franziskaner",
+      "rochefort"
+    ],
+    "dish": "红烧牛腩"
+  },
+  {
+    "a": "ENFJ",
+    "b": "ENTP",
+    "score": 85,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "great-leap",
+      "franziskaner",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "ENFJ",
+    "b": "INFJ",
+    "score": 91,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "果园里的秘密放映会",
+    "picks": [
+      "franziskaner",
+      "great-leap",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "ENFJ",
+    "b": "INFP",
+    "score": 84,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "果园里的秘密放映会",
+    "picks": [
+      "franziskaner",
+      "great-leap",
+      "guinness"
+    ],
+    "dish": "黑椒牛柳"
+  },
+  {
+    "a": "ENFJ",
+    "b": "ENFJ",
+    "score": 99,
+    "common": 4,
+    "bonus": 3,
+    "archetype": "全同频双子星",
+    "title": "果园里的秘密放映会",
+    "picks": [
+      "goose",
+      "franziskaner",
+      "great-leap"
+    ],
+    "dish": "藤椒鸡"
+  },
+  {
+    "a": "ENFJ",
+    "b": "ENFP",
+    "score": 89,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "果园里的秘密放映会",
+    "picks": [
+      "goose",
+      "franziskaner",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ENFJ",
+    "b": "ISTJ",
+    "score": 77,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "老街晚风小馆",
+    "picks": [
+      "weihenstephan",
+      "franziskaner",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "ENFJ",
+    "b": "ISFJ",
+    "score": 81,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "老街晚风小馆",
+    "picks": [
+      "franziskaner",
+      "great-leap",
+      "murphy"
+    ],
+    "dish": "酱牛肉"
+  },
+  {
+    "a": "ENFJ",
+    "b": "ESTJ",
+    "score": 82,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "老街晚风小馆",
+    "picks": [
+      "great-leap",
+      "franziskaner",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "ENFJ",
+    "b": "ESFJ",
+    "score": 86,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "老街晚风小馆",
+    "picks": [
+      "weihenstephan",
+      "franziskaner",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "ENFJ",
+    "b": "ISTP",
+    "score": 71,
+    "common": 0,
+    "bonus": 3,
+    "archetype": "极性碰撞局",
+    "title": "落日露台电台",
+    "picks": [
+      "goose",
+      "franziskaner",
+      "guinness"
+    ],
+    "dish": "黑椒牛柳"
+  },
+  {
+    "a": "ENFJ",
+    "b": "ISFP",
+    "score": 74,
+    "common": 1,
+    "bonus": 0,
+    "archetype": "反差探险家",
+    "title": "落日露台电台",
+    "picks": [
+      "franziskaner",
+      "great-leap",
+      "lindemans"
+    ],
+    "dish": "锅包肉"
+  },
+  {
+    "a": "ENFJ",
+    "b": "ESTP",
+    "score": 75,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "落日露台电台",
+    "picks": [
+      "great-leap",
+      "franziskaner",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "ENFJ",
+    "b": "ESFP",
+    "score": 79,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "落日露台电台",
+    "picks": [
+      "goose",
+      "franziskaner",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "ENFP",
+    "b": "INTJ",
+    "score": 81,
+    "common": 1,
+    "bonus": 3,
+    "archetype": "反差探险家",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "goose",
+      "paulaner",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "ENFP",
+    "b": "INTP",
+    "score": 87,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "paulaner",
+      "goose",
+      "cantillon"
+    ],
+    "dish": "清蒸青口"
+  },
+  {
+    "a": "ENFP",
+    "b": "ENTJ",
+    "score": 85,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "paulaner",
+      "goose",
+      "sapporo"
+    ],
+    "dish": "照烧鸡腿"
+  },
+  {
+    "a": "ENFP",
+    "b": "ENTP",
+    "score": 92,
+    "common": 3,
+    "bonus": 2,
+    "archetype": "同频不同调",
+    "title": "参数与诗的同桌会",
+    "picks": [
+      "great-leap",
+      "paulaner",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "ENFP",
+    "b": "INFJ",
+    "score": 84,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "果园里的秘密放映会",
+    "picks": [
+      "paulaner",
+      "goose",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "ENFP",
+    "b": "INFP",
+    "score": 91,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "果园里的秘密放映会",
+    "picks": [
+      "paulaner",
+      "goose",
+      "guinness"
+    ],
+    "dish": "黑椒牛柳"
+  },
+  {
+    "a": "ENFP",
+    "b": "ENFJ",
+    "score": 89,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "果园里的秘密放映会",
+    "picks": [
+      "goose",
+      "paulaner",
+      "great-leap"
+    ],
+    "dish": "藤椒鸡"
+  },
+  {
+    "a": "ENFP",
+    "b": "ENFP",
+    "score": 99,
+    "common": 4,
+    "bonus": 3,
+    "archetype": "全同频双子星",
+    "title": "果园里的秘密放映会",
+    "picks": [
+      "goose",
+      "paulaner",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ENFP",
+    "b": "ISTJ",
+    "score": 68,
+    "common": 0,
+    "bonus": 0,
+    "archetype": "极性碰撞局",
+    "title": "老街晚风小馆",
+    "picks": [
+      "weihenstephan",
+      "paulaner",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "ENFP",
+    "b": "ISFJ",
+    "score": 74,
+    "common": 1,
+    "bonus": 0,
+    "archetype": "反差探险家",
+    "title": "老街晚风小馆",
+    "picks": [
+      "paulaner",
+      "goose",
+      "murphy"
+    ],
+    "dish": "酱牛肉"
+  },
+  {
+    "a": "ENFP",
+    "b": "ESTJ",
+    "score": 75,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "老街晚风小馆",
+    "picks": [
+      "goose",
+      "paulaner",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "ENFP",
+    "b": "ESFJ",
+    "score": 79,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "老街晚风小馆",
+    "picks": [
+      "paulaner",
+      "goose",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "ENFP",
+    "b": "ISTP",
+    "score": 77,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "落日露台电台",
+    "picks": [
+      "goose",
+      "paulaner",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "ENFP",
+    "b": "ISFP",
+    "score": 81,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "落日露台电台",
+    "picks": [
+      "franziskaner",
+      "paulaner",
+      "lindemans"
+    ],
+    "dish": "锅包肉"
+  },
+  {
+    "a": "ENFP",
+    "b": "ESTP",
+    "score": 82,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "落日露台电台",
+    "picks": [
+      "goose",
+      "paulaner",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "ENFP",
+    "b": "ESFP",
+    "score": 86,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "落日露台电台",
+    "picks": [
+      "goose",
+      "paulaner",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "ISTJ",
+    "b": "INTJ",
+    "score": 86,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "经典复刻实验室",
+    "picks": [
+      "weihenstephan",
+      "budvar",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ISTJ",
+    "b": "INTP",
+    "score": 79,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "经典复刻实验室",
+    "picks": [
+      "weihenstephan",
+      "budvar",
+      "cantillon"
+    ],
+    "dish": "清蒸青口"
+  },
+  {
+    "a": "ISTJ",
+    "b": "ENTJ",
+    "score": 81,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "经典复刻实验室",
+    "picks": [
+      "budvar",
+      "urquell",
+      "rochefort"
+    ],
+    "dish": "红烧牛腩"
+  },
+  {
+    "a": "ISTJ",
+    "b": "ENTP",
+    "score": 77,
+    "common": 1,
+    "bonus": 3,
+    "archetype": "反差探险家",
+    "title": "经典复刻实验室",
+    "picks": [
+      "weihenstephan",
+      "budvar",
+      "fonteinen"
+    ],
+    "dish": "生煎包"
+  },
+  {
+    "a": "ISTJ",
+    "b": "INFJ",
+    "score": 82,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "老街晚风小馆",
+    "picks": [
+      "weihenstephan",
+      "budvar",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "ISTJ",
+    "b": "INFP",
+    "score": 75,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "老街晚风小馆",
+    "picks": [
+      "budvar",
+      "urquell",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "ISTJ",
+    "b": "ENFJ",
+    "score": 77,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "老街晚风小馆",
+    "picks": [
+      "weihenstephan",
+      "budvar",
+      "franziskaner"
+    ],
+    "dish": "香煎鸡排"
+  },
+  {
+    "a": "ISTJ",
+    "b": "ENFP",
+    "score": 68,
+    "common": 0,
+    "bonus": 0,
+    "archetype": "极性碰撞局",
+    "title": "老街晚风小馆",
+    "picks": [
+      "weihenstephan",
+      "budvar",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ISTJ",
+    "b": "ISTJ",
+    "score": 99,
+    "common": 4,
+    "bonus": 3,
+    "archetype": "全同频双子星",
+    "title": "老地方固定席",
+    "picks": [
+      "budvar",
+      "urquell",
+      "weihenstephan"
+    ],
+    "dish": "烤猪肘"
+  },
+  {
+    "a": "ISTJ",
+    "b": "ISFJ",
+    "score": 92,
+    "common": 3,
+    "bonus": 2,
+    "archetype": "同频不同调",
+    "title": "老地方固定席",
+    "picks": [
+      "budvar",
+      "urquell",
+      "franziskaner"
+    ],
+    "dish": "香煎鸡排"
+  },
+  {
+    "a": "ISTJ",
+    "b": "ESTJ",
+    "score": 91,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "老地方固定席",
+    "picks": [
+      "urquell",
+      "budvar",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "ISTJ",
+    "b": "ESFJ",
+    "score": 87,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "老地方固定席",
+    "picks": [
+      "weihenstephan",
+      "budvar",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "ISTJ",
+    "b": "ISTP",
+    "score": 89,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "budvar",
+      "urquell",
+      "master-gao"
+    ],
+    "dish": "香辣鸡翅"
+  },
+  {
+    "a": "ISTJ",
+    "b": "ISFP",
+    "score": 85,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "weihenstephan",
+      "budvar",
+      "lindemans"
+    ],
+    "dish": "锅包肉"
+  },
+  {
+    "a": "ISTJ",
+    "b": "ESTP",
+    "score": 84,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "urquell",
+      "budvar",
+      "sierra"
+    ],
+    "dish": "烤五花肉"
+  },
+  {
+    "a": "ISTJ",
+    "b": "ESFP",
+    "score": 80,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "kirin",
+      "budvar",
+      "paulaner"
+    ],
+    "dish": "德式烤肠"
+  },
+  {
+    "a": "ISFJ",
+    "b": "INTJ",
+    "score": 82,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "经典复刻实验室",
+    "picks": [
+      "franziskaner",
+      "kirin",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "ISFJ",
+    "b": "INTP",
+    "score": 75,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "经典复刻实验室",
+    "picks": [
+      "paulaner",
+      "kirin",
+      "cantillon"
+    ],
+    "dish": "清蒸青口"
+  },
+  {
+    "a": "ISFJ",
+    "b": "ENTJ",
+    "score": 77,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "经典复刻实验室",
+    "picks": [
+      "kirin",
+      "franziskaner",
+      "rochefort"
+    ],
+    "dish": "红烧牛腩"
+  },
+  {
+    "a": "ISFJ",
+    "b": "ENTP",
+    "score": 68,
+    "common": 0,
+    "bonus": 0,
+    "archetype": "极性碰撞局",
+    "title": "经典复刻实验室",
+    "picks": [
+      "franziskaner",
+      "kirin",
+      "fonteinen"
+    ],
+    "dish": "生煎包"
+  },
+  {
+    "a": "ISFJ",
+    "b": "INFJ",
+    "score": 86,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "老街晚风小馆",
+    "picks": [
+      "kirin",
+      "franziskaner",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "ISFJ",
+    "b": "INFP",
+    "score": 79,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "老街晚风小馆",
+    "picks": [
+      "murphy",
+      "kirin",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "ISFJ",
+    "b": "ENFJ",
+    "score": 81,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "老街晚风小馆",
+    "picks": [
+      "franziskaner",
+      "kirin",
+      "great-leap"
+    ],
+    "dish": "藤椒鸡"
+  },
+  {
+    "a": "ISFJ",
+    "b": "ENFP",
+    "score": 74,
+    "common": 1,
+    "bonus": 0,
+    "archetype": "反差探险家",
+    "title": "老街晚风小馆",
+    "picks": [
+      "paulaner",
+      "kirin",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ISFJ",
+    "b": "ISTJ",
+    "score": 92,
+    "common": 3,
+    "bonus": 2,
+    "archetype": "同频不同调",
+    "title": "老地方固定席",
+    "picks": [
+      "budvar",
+      "kirin",
+      "weihenstephan"
+    ],
+    "dish": "烤猪肘"
+  },
+  {
+    "a": "ISFJ",
+    "b": "ISFJ",
+    "score": 99,
+    "common": 4,
+    "bonus": 3,
+    "archetype": "全同频双子星",
+    "title": "老地方固定席",
+    "picks": [
+      "kirin",
+      "franziskaner",
+      "murphy"
+    ],
+    "dish": "酱牛肉"
+  },
+  {
+    "a": "ISFJ",
+    "b": "ESTJ",
+    "score": 87,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "老地方固定席",
+    "picks": [
+      "kirin",
+      "franziskaner",
+      "sapporo"
+    ],
+    "dish": "照烧鸡腿"
+  },
+  {
+    "a": "ISFJ",
+    "b": "ESFJ",
+    "score": 91,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "老地方固定席",
+    "picks": [
+      "paulaner",
+      "kirin",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "ISFJ",
+    "b": "ISTP",
+    "score": 85,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "kirin",
+      "franziskaner",
+      "guinness"
+    ],
+    "dish": "黑椒牛柳"
+  },
+  {
+    "a": "ISFJ",
+    "b": "ISFP",
+    "score": 89,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "franziskaner",
+      "kirin",
+      "lindemans"
+    ],
+    "dish": "锅包肉"
+  },
+  {
+    "a": "ISFJ",
+    "b": "ESTP",
+    "score": 80,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "kirin",
+      "franziskaner",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "ISFJ",
+    "b": "ESFP",
+    "score": 87,
+    "common": 2,
+    "bonus": 3,
+    "archetype": "黄金镜像互补",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "kirin",
+      "franziskaner",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "ESTJ",
+    "b": "INTJ",
+    "score": 81,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "经典复刻实验室",
+    "picks": [
+      "urquell",
+      "tsingtao",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ESTJ",
+    "b": "INTP",
+    "score": 74,
+    "common": 1,
+    "bonus": 0,
+    "archetype": "反差探险家",
+    "title": "经典复刻实验室",
+    "picks": [
+      "budvar",
+      "tsingtao",
+      "cantillon"
+    ],
+    "dish": "清蒸青口"
+  },
+  {
+    "a": "ESTJ",
+    "b": "ENTJ",
+    "score": 86,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "经典复刻实验室",
+    "picks": [
+      "sapporo",
+      "tsingtao",
+      "rochefort"
+    ],
+    "dish": "红烧牛腩"
+  },
+  {
+    "a": "ESTJ",
+    "b": "ENTP",
+    "score": 79,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "经典复刻实验室",
+    "picks": [
+      "urquell",
+      "tsingtao",
+      "fonteinen"
+    ],
+    "dish": "生煎包"
+  },
+  {
+    "a": "ESTJ",
+    "b": "INFJ",
+    "score": 77,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "老街晚风小馆",
+    "picks": [
+      "kirin",
+      "tsingtao",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "ESTJ",
+    "b": "INFP",
+    "score": 71,
+    "common": 0,
+    "bonus": 3,
+    "archetype": "极性碰撞局",
+    "title": "老街晚风小馆",
+    "picks": [
+      "budvar",
+      "tsingtao",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "ESTJ",
+    "b": "ENFJ",
+    "score": 82,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "老街晚风小馆",
+    "picks": [
+      "great-leap",
+      "tsingtao",
+      "franziskaner"
+    ],
+    "dish": "香煎鸡排"
+  },
+  {
+    "a": "ESTJ",
+    "b": "ENFP",
+    "score": 75,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "老街晚风小馆",
+    "picks": [
+      "goose",
+      "tsingtao",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ESTJ",
+    "b": "ISTJ",
+    "score": 91,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "老地方固定席",
+    "picks": [
+      "urquell",
+      "tsingtao",
+      "weihenstephan"
+    ],
+    "dish": "烤猪肘"
+  },
+  {
+    "a": "ESTJ",
+    "b": "ISFJ",
+    "score": 87,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "老地方固定席",
+    "picks": [
+      "kirin",
+      "tsingtao",
+      "murphy"
+    ],
+    "dish": "酱牛肉"
+  },
+  {
+    "a": "ESTJ",
+    "b": "ESTJ",
+    "score": 99,
+    "common": 4,
+    "bonus": 3,
+    "archetype": "全同频双子星",
+    "title": "老地方固定席",
+    "picks": [
+      "sapporo",
+      "tsingtao",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "ESTJ",
+    "b": "ESFJ",
+    "score": 92,
+    "common": 3,
+    "bonus": 2,
+    "archetype": "同频不同调",
+    "title": "老地方固定席",
+    "picks": [
+      "tsingtao",
+      "sapporo",
+      "paulaner"
+    ],
+    "dish": "德式烤肠"
+  },
+  {
+    "a": "ESTJ",
+    "b": "ISTP",
+    "score": 84,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "urquell",
+      "tsingtao",
+      "guinness"
+    ],
+    "dish": "黑椒牛柳"
+  },
+  {
+    "a": "ESTJ",
+    "b": "ISFP",
+    "score": 80,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "kirin",
+      "tsingtao",
+      "franziskaner"
+    ],
+    "dish": "香煎鸡排"
+  },
+  {
+    "a": "ESTJ",
+    "b": "ESTP",
+    "score": 89,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "sapporo",
+      "tsingtao",
+      "sierra"
+    ],
+    "dish": "烤五花肉"
+  },
+  {
+    "a": "ESTJ",
+    "b": "ESFP",
+    "score": 85,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "kirin",
+      "tsingtao",
+      "goose"
+    ],
+    "dish": "蜜汁鸡翅"
+  },
+  {
+    "a": "ESFJ",
+    "b": "INTJ",
+    "score": 77,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "经典复刻实验室",
+    "picks": [
+      "weihenstephan",
+      "tsingtao",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ESFJ",
+    "b": "INTP",
+    "score": 71,
+    "common": 0,
+    "bonus": 3,
+    "archetype": "极性碰撞局",
+    "title": "经典复刻实验室",
+    "picks": [
+      "paulaner",
+      "tsingtao",
+      "cantillon"
+    ],
+    "dish": "清蒸青口"
+  },
+  {
+    "a": "ESFJ",
+    "b": "ENTJ",
+    "score": 82,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "经典复刻实验室",
+    "picks": [
+      "weihenstephan",
+      "tsingtao",
+      "rochefort"
+    ],
+    "dish": "红烧牛腩"
+  },
+  {
+    "a": "ESFJ",
+    "b": "ENTP",
+    "score": 75,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "经典复刻实验室",
+    "picks": [
+      "weihenstephan",
+      "tsingtao",
+      "fonteinen"
+    ],
+    "dish": "生煎包"
+  },
+  {
+    "a": "ESFJ",
+    "b": "INFJ",
+    "score": 81,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "老街晚风小馆",
+    "picks": [
+      "weihenstephan",
+      "tsingtao",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "ESFJ",
+    "b": "INFP",
+    "score": 74,
+    "common": 1,
+    "bonus": 0,
+    "archetype": "反差探险家",
+    "title": "老街晚风小馆",
+    "picks": [
+      "paulaner",
+      "tsingtao",
+      "guinness"
+    ],
+    "dish": "黑椒牛柳"
+  },
+  {
+    "a": "ESFJ",
+    "b": "ENFJ",
+    "score": 86,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "老街晚风小馆",
+    "picks": [
+      "weihenstephan",
+      "tsingtao",
+      "goose"
+    ],
+    "dish": "蜜汁鸡翅"
+  },
+  {
+    "a": "ESFJ",
+    "b": "ENFP",
+    "score": 79,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "老街晚风小馆",
+    "picks": [
+      "paulaner",
+      "tsingtao",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ESFJ",
+    "b": "ISTJ",
+    "score": 87,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "老地方固定席",
+    "picks": [
+      "weihenstephan",
+      "tsingtao",
+      "budvar"
+    ],
+    "dish": "锅贴"
+  },
+  {
+    "a": "ESFJ",
+    "b": "ISFJ",
+    "score": 91,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "老地方固定席",
+    "picks": [
+      "paulaner",
+      "tsingtao",
+      "murphy"
+    ],
+    "dish": "酱牛肉"
+  },
+  {
+    "a": "ESFJ",
+    "b": "ESTJ",
+    "score": 92,
+    "common": 3,
+    "bonus": 2,
+    "archetype": "同频不同调",
+    "title": "老地方固定席",
+    "picks": [
+      "tsingtao",
+      "paulaner",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "ESFJ",
+    "b": "ESFJ",
+    "score": 99,
+    "common": 4,
+    "bonus": 3,
+    "archetype": "全同频双子星",
+    "title": "老地方固定席",
+    "picks": [
+      "weihenstephan",
+      "tsingtao",
+      "paulaner"
+    ],
+    "dish": "德式烤肠"
+  },
+  {
+    "a": "ESFJ",
+    "b": "ISTP",
+    "score": 80,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "kirin",
+      "tsingtao",
+      "master-gao"
+    ],
+    "dish": "香辣鸡翅"
+  },
+  {
+    "a": "ESFJ",
+    "b": "ISFP",
+    "score": 84,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "weihenstephan",
+      "tsingtao",
+      "lindemans"
+    ],
+    "dish": "锅包肉"
+  },
+  {
+    "a": "ESFJ",
+    "b": "ESTP",
+    "score": 85,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "tsingtao",
+      "paulaner",
+      "sierra"
+    ],
+    "dish": "烤五花肉"
+  },
+  {
+    "a": "ESFJ",
+    "b": "ESFP",
+    "score": 89,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "weihenstephan",
+      "tsingtao",
+      "goose"
+    ],
+    "dish": "蜜汁鸡翅"
+  },
+  {
+    "a": "ISTP",
+    "b": "INTJ",
+    "score": 79,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "即兴风味试验场",
+    "picks": [
+      "urquell",
+      "asahi",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ISTP",
+    "b": "INTP",
+    "score": 86,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "即兴风味试验场",
+    "picks": [
+      "budvar",
+      "asahi",
+      "master-gao"
+    ],
+    "dish": "香辣鸡翅"
+  },
+  {
+    "a": "ISTP",
+    "b": "ENTJ",
+    "score": 74,
+    "common": 1,
+    "bonus": 0,
+    "archetype": "反差探险家",
+    "title": "即兴风味试验场",
+    "picks": [
+      "budvar",
+      "asahi",
+      "rochefort"
+    ],
+    "dish": "红烧牛腩"
+  },
+  {
+    "a": "ISTP",
+    "b": "ENTP",
+    "score": 81,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "即兴风味试验场",
+    "picks": [
+      "budvar",
+      "asahi",
+      "fonteinen"
+    ],
+    "dish": "生煎包"
+  },
+  {
+    "a": "ISTP",
+    "b": "INFJ",
+    "score": 75,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "落日露台电台",
+    "picks": [
+      "kirin",
+      "asahi",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "ISTP",
+    "b": "INFP",
+    "score": 82,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "落日露台电台",
+    "picks": [
+      "guinness",
+      "asahi",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "ISTP",
+    "b": "ENFJ",
+    "score": 71,
+    "common": 0,
+    "bonus": 3,
+    "archetype": "极性碰撞局",
+    "title": "落日露台电台",
+    "picks": [
+      "goose",
+      "asahi",
+      "franziskaner"
+    ],
+    "dish": "香煎鸡排"
+  },
+  {
+    "a": "ISTP",
+    "b": "ENFP",
+    "score": 77,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "落日露台电台",
+    "picks": [
+      "goose",
+      "asahi",
+      "paulaner"
+    ],
+    "dish": "德式烤肠"
+  },
+  {
+    "a": "ISTP",
+    "b": "ISTJ",
+    "score": 89,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "budvar",
+      "asahi",
+      "weihenstephan"
+    ],
+    "dish": "烤猪肘"
+  },
+  {
+    "a": "ISTP",
+    "b": "ISFJ",
+    "score": 85,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "kirin",
+      "asahi",
+      "murphy"
+    ],
+    "dish": "酱牛肉"
+  },
+  {
+    "a": "ISTP",
+    "b": "ESTJ",
+    "score": 84,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "urquell",
+      "asahi",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "ISTP",
+    "b": "ESFJ",
+    "score": 80,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "kirin",
+      "asahi",
+      "paulaner"
+    ],
+    "dish": "德式烤肠"
+  },
+  {
+    "a": "ISTP",
+    "b": "ISTP",
+    "score": 99,
+    "common": 4,
+    "bonus": 3,
+    "archetype": "全同频双子星",
+    "title": "巷口风味游击队",
+    "picks": [
+      "budvar",
+      "asahi",
+      "master-gao"
+    ],
+    "dish": "香辣鸡翅"
+  },
+  {
+    "a": "ISTP",
+    "b": "ISFP",
+    "score": 92,
+    "common": 3,
+    "bonus": 2,
+    "archetype": "同频不同调",
+    "title": "巷口风味游击队",
+    "picks": [
+      "kirin",
+      "asahi",
+      "lindemans"
+    ],
+    "dish": "锅包肉"
+  },
+  {
+    "a": "ISTP",
+    "b": "ESTP",
+    "score": 91,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "巷口风味游击队",
+    "picks": [
+      "budvar",
+      "asahi",
+      "sierra"
+    ],
+    "dish": "烤五花肉"
+  },
+  {
+    "a": "ISTP",
+    "b": "ESFP",
+    "score": 87,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "巷口风味游击队",
+    "picks": [
+      "kirin",
+      "asahi",
+      "paulaner"
+    ],
+    "dish": "德式烤肠"
+  },
+  {
+    "a": "ISFP",
+    "b": "INTJ",
+    "score": 75,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "即兴风味试验场",
+    "picks": [
+      "great-leap",
+      "franziskaner",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "ISFP",
+    "b": "INTP",
+    "score": 82,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "即兴风味试验场",
+    "picks": [
+      "paulaner",
+      "franziskaner",
+      "cantillon"
+    ],
+    "dish": "清蒸青口"
+  },
+  {
+    "a": "ISFP",
+    "b": "ENTJ",
+    "score": 71,
+    "common": 0,
+    "bonus": 3,
+    "archetype": "极性碰撞局",
+    "title": "即兴风味试验场",
+    "picks": [
+      "great-leap",
+      "franziskaner",
+      "rochefort"
+    ],
+    "dish": "红烧牛腩"
+  },
+  {
+    "a": "ISFP",
+    "b": "ENTP",
+    "score": 77,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "即兴风味试验场",
+    "picks": [
+      "great-leap",
+      "franziskaner",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "ISFP",
+    "b": "INFJ",
+    "score": 79,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "落日露台电台",
+    "picks": [
+      "franziskaner",
+      "great-leap",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "ISFP",
+    "b": "INFP",
+    "score": 86,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "落日露台电台",
+    "picks": [
+      "paulaner",
+      "franziskaner",
+      "guinness"
+    ],
+    "dish": "黑椒牛柳"
+  },
+  {
+    "a": "ISFP",
+    "b": "ENFJ",
+    "score": 74,
+    "common": 1,
+    "bonus": 0,
+    "archetype": "反差探险家",
+    "title": "落日露台电台",
+    "picks": [
+      "franziskaner",
+      "great-leap",
+      "goose"
+    ],
+    "dish": "蜜汁鸡翅"
+  },
+  {
+    "a": "ISFP",
+    "b": "ENFP",
+    "score": 81,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "落日露台电台",
+    "picks": [
+      "franziskaner",
+      "great-leap",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ISFP",
+    "b": "ISTJ",
+    "score": 85,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "weihenstephan",
+      "franziskaner",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "ISFP",
+    "b": "ISFJ",
+    "score": 89,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "franziskaner",
+      "great-leap",
+      "murphy"
+    ],
+    "dish": "酱牛肉"
+  },
+  {
+    "a": "ISFP",
+    "b": "ESTJ",
+    "score": 80,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "kirin",
+      "franziskaner",
+      "sapporo"
+    ],
+    "dish": "照烧鸡腿"
+  },
+  {
+    "a": "ISFP",
+    "b": "ESFJ",
+    "score": 84,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "weihenstephan",
+      "franziskaner",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "ISFP",
+    "b": "ISTP",
+    "score": 92,
+    "common": 3,
+    "bonus": 2,
+    "archetype": "同频不同调",
+    "title": "巷口风味游击队",
+    "picks": [
+      "kirin",
+      "franziskaner",
+      "guinness"
+    ],
+    "dish": "黑椒牛柳"
+  },
+  {
+    "a": "ISFP",
+    "b": "ISFP",
+    "score": 99,
+    "common": 4,
+    "bonus": 3,
+    "archetype": "全同频双子星",
+    "title": "巷口风味游击队",
+    "picks": [
+      "franziskaner",
+      "great-leap",
+      "lindemans"
+    ],
+    "dish": "锅包肉"
+  },
+  {
+    "a": "ISFP",
+    "b": "ESTP",
+    "score": 87,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "巷口风味游击队",
+    "picks": [
+      "great-leap",
+      "franziskaner",
+      "tsingtao"
+    ],
+    "dish": "炭烤羊肉串"
+  },
+  {
+    "a": "ISFP",
+    "b": "ESFP",
+    "score": 91,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "巷口风味游击队",
+    "picks": [
+      "weihenstephan",
+      "franziskaner",
+      "asahi"
+    ],
+    "dish": "盐烤鸡翅"
+  },
+  {
+    "a": "ESTP",
+    "b": "INTJ",
+    "score": 74,
+    "common": 1,
+    "bonus": 0,
+    "archetype": "反差探险家",
+    "title": "即兴风味试验场",
+    "picks": [
+      "great-leap",
+      "tsingtao",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ESTP",
+    "b": "INTP",
+    "score": 81,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "即兴风味试验场",
+    "picks": [
+      "great-leap",
+      "tsingtao",
+      "master-gao"
+    ],
+    "dish": "香辣鸡翅"
+  },
+  {
+    "a": "ESTP",
+    "b": "ENTJ",
+    "score": 79,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "即兴风味试验场",
+    "picks": [
+      "budvar",
+      "tsingtao",
+      "rochefort"
+    ],
+    "dish": "红烧牛腩"
+  },
+  {
+    "a": "ESTP",
+    "b": "ENTP",
+    "score": 86,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "即兴风味试验场",
+    "picks": [
+      "great-leap",
+      "tsingtao",
+      "fonteinen"
+    ],
+    "dish": "生煎包"
+  },
+  {
+    "a": "ESTP",
+    "b": "INFJ",
+    "score": 71,
+    "common": 0,
+    "bonus": 3,
+    "archetype": "极性碰撞局",
+    "title": "落日露台电台",
+    "picks": [
+      "kirin",
+      "tsingtao",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "ESTP",
+    "b": "INFP",
+    "score": 77,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "落日露台电台",
+    "picks": [
+      "budvar",
+      "tsingtao",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "ESTP",
+    "b": "ENFJ",
+    "score": 75,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "落日露台电台",
+    "picks": [
+      "great-leap",
+      "tsingtao",
+      "franziskaner"
+    ],
+    "dish": "香煎鸡排"
+  },
+  {
+    "a": "ESTP",
+    "b": "ENFP",
+    "score": 82,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "落日露台电台",
+    "picks": [
+      "goose",
+      "tsingtao",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ESTP",
+    "b": "ISTJ",
+    "score": 84,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "urquell",
+      "tsingtao",
+      "weihenstephan"
+    ],
+    "dish": "烤猪肘"
+  },
+  {
+    "a": "ESTP",
+    "b": "ISFJ",
+    "score": 80,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "kirin",
+      "tsingtao",
+      "murphy"
+    ],
+    "dish": "酱牛肉"
+  },
+  {
+    "a": "ESTP",
+    "b": "ESTJ",
+    "score": 89,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "sapporo",
+      "tsingtao",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "ESTP",
+    "b": "ESFJ",
+    "score": 85,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "tsingtao",
+      "asahi",
+      "paulaner"
+    ],
+    "dish": "德式烤肠"
+  },
+  {
+    "a": "ESTP",
+    "b": "ISTP",
+    "score": 91,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "巷口风味游击队",
+    "picks": [
+      "budvar",
+      "tsingtao",
+      "master-gao"
+    ],
+    "dish": "香辣鸡翅"
+  },
+  {
+    "a": "ESTP",
+    "b": "ISFP",
+    "score": 87,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "巷口风味游击队",
+    "picks": [
+      "great-leap",
+      "tsingtao",
+      "lindemans"
+    ],
+    "dish": "锅包肉"
+  },
+  {
+    "a": "ESTP",
+    "b": "ESTP",
+    "score": 99,
+    "common": 4,
+    "bonus": 3,
+    "archetype": "全同频双子星",
+    "title": "巷口风味游击队",
+    "picks": [
+      "tsingtao",
+      "asahi",
+      "sierra"
+    ],
+    "dish": "烤五花肉"
+  },
+  {
+    "a": "ESTP",
+    "b": "ESFP",
+    "score": 92,
+    "common": 3,
+    "bonus": 2,
+    "archetype": "同频不同调",
+    "title": "巷口风味游击队",
+    "picks": [
+      "kirin",
+      "tsingtao",
+      "goose"
+    ],
+    "dish": "蜜汁鸡翅"
+  },
+  {
+    "a": "ESFP",
+    "b": "INTJ",
+    "score": 68,
+    "common": 0,
+    "bonus": 0,
+    "archetype": "极性碰撞局",
+    "title": "即兴风味试验场",
+    "picks": [
+      "goose",
+      "asahi",
+      "tree-house"
+    ],
+    "dish": "菠萝咕咾肉"
+  },
+  {
+    "a": "ESFP",
+    "b": "INTP",
+    "score": 77,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "即兴风味试验场",
+    "picks": [
+      "paulaner",
+      "asahi",
+      "master-gao"
+    ],
+    "dish": "香辣鸡翅"
+  },
+  {
+    "a": "ESFP",
+    "b": "ENTJ",
+    "score": 75,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "即兴风味试验场",
+    "picks": [
+      "paulaner",
+      "asahi",
+      "rochefort"
+    ],
+    "dish": "红烧牛腩"
+  },
+  {
+    "a": "ESFP",
+    "b": "ENTP",
+    "score": 82,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "即兴风味试验场",
+    "picks": [
+      "great-leap",
+      "asahi",
+      "fonteinen"
+    ],
+    "dish": "生煎包"
+  },
+  {
+    "a": "ESFP",
+    "b": "INFJ",
+    "score": 74,
+    "common": 1,
+    "bonus": 0,
+    "archetype": "反差探险家",
+    "title": "落日露台电台",
+    "picks": [
+      "weihenstephan",
+      "asahi",
+      "chimay"
+    ],
+    "dish": "梅菜扣肉"
+  },
+  {
+    "a": "ESFP",
+    "b": "INFP",
+    "score": 81,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "落日露台电台",
+    "picks": [
+      "paulaner",
+      "asahi",
+      "guinness"
+    ],
+    "dish": "黑椒牛柳"
+  },
+  {
+    "a": "ESFP",
+    "b": "ENFJ",
+    "score": 79,
+    "common": 2,
+    "bonus": 0,
+    "archetype": "黄金镜像互补",
+    "title": "落日露台电台",
+    "picks": [
+      "goose",
+      "asahi",
+      "franziskaner"
+    ],
+    "dish": "香煎鸡排"
+  },
+  {
+    "a": "ESFP",
+    "b": "ENFP",
+    "score": 86,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "落日露台电台",
+    "picks": [
+      "goose",
+      "asahi",
+      "paulaner"
+    ],
+    "dish": "德式烤肠"
+  },
+  {
+    "a": "ESFP",
+    "b": "ISTJ",
+    "score": 80,
+    "common": 1,
+    "bonus": 2,
+    "archetype": "反差探险家",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "kirin",
+      "asahi",
+      "weihenstephan"
+    ],
+    "dish": "烤猪肘"
+  },
+  {
+    "a": "ESFP",
+    "b": "ISFJ",
+    "score": 87,
+    "common": 2,
+    "bonus": 3,
+    "archetype": "黄金镜像互补",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "kirin",
+      "asahi",
+      "murphy"
+    ],
+    "dish": "酱牛肉"
+  },
+  {
+    "a": "ESFP",
+    "b": "ESTJ",
+    "score": 85,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "kirin",
+      "asahi",
+      "urquell"
+    ],
+    "dish": "烤猪颈肉"
+  },
+  {
+    "a": "ESFP",
+    "b": "ESFJ",
+    "score": 89,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "熟客与隐藏菜单",
+    "picks": [
+      "weihenstephan",
+      "asahi",
+      "paulaner"
+    ],
+    "dish": "德式烤肠"
+  },
+  {
+    "a": "ESFP",
+    "b": "ISTP",
+    "score": 87,
+    "common": 2,
+    "bonus": 2,
+    "archetype": "黄金镜像互补",
+    "title": "巷口风味游击队",
+    "picks": [
+      "kirin",
+      "asahi",
+      "master-gao"
+    ],
+    "dish": "香辣鸡翅"
+  },
+  {
+    "a": "ESFP",
+    "b": "ISFP",
+    "score": 91,
+    "common": 3,
+    "bonus": 0,
+    "archetype": "同频不同调",
+    "title": "巷口风味游击队",
+    "picks": [
+      "weihenstephan",
+      "asahi",
+      "lindemans"
+    ],
+    "dish": "锅包肉"
+  },
+  {
+    "a": "ESFP",
+    "b": "ESTP",
+    "score": 92,
+    "common": 3,
+    "bonus": 2,
+    "archetype": "同频不同调",
+    "title": "巷口风味游击队",
+    "picks": [
+      "kirin",
+      "asahi",
+      "sierra"
+    ],
+    "dish": "烤五花肉"
+  },
+  {
+    "a": "ESFP",
+    "b": "ESFP",
+    "score": 99,
+    "common": 4,
+    "bonus": 3,
+    "archetype": "全同频双子星",
+    "title": "巷口风味游击队",
+    "picks": [
+      "goose",
+      "asahi",
+      "paulaner"
+    ],
+    "dish": "德式烤肠"
+  }
+]

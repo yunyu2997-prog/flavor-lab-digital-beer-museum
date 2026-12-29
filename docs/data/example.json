@@ -1,0 +1,194 @@
+{
+  "note": "合成示例。键值已解析便于阅读，不含真实浏览器记录。请勿用整份文件导入酒柜。",
+  "decodedLocalStorage": {
+    "beer-museum:mbti": {
+      "version": 2,
+      "code": "ESTJ",
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ],
+      "questionIds": [
+        "invite",
+        "grill",
+        "menu",
+        "fridge",
+        "record",
+        "bakery",
+        "first",
+        "finish",
+        "picnic",
+        "journey",
+        "gift",
+        "night"
+      ]
+    },
+    "beer-museum:entered": "1",
+    "beer-museum:cellar": {
+      "version": 1,
+      "records": {
+        "urquell": {
+          "status": 2,
+          "rating": 4,
+          "scene": "烧烤局",
+          "note": "示例笔记，麦香清爽。",
+          "updatedAt": "2026-01-15"
+        },
+        "asahi": {
+          "status": 1,
+          "updatedAt": "2026-01-16"
+        }
+      }
+    },
+    "beer-museum:milestones": {
+      "version": 1,
+      "unlocked": [
+        "ticket"
+      ]
+    },
+    "beer-museum:brewlog": {
+      "version": 1,
+      "batchCount": 1,
+      "unlocked": [
+        "west-coast-ipa"
+      ],
+      "regions": [
+        "pilsen"
+      ],
+      "successfulRegions": [
+        "pilsen"
+      ],
+      "counts": {
+        "west-coast-ipa": 1
+      },
+      "best": {
+        "west-coast-ipa": {
+          "batchNumber": 1,
+          "recipe": {
+            "region": "pilsen",
+            "roast": 112,
+            "mash": 65,
+            "addition": 0,
+            "temp": 19,
+            "finish": 0
+          },
+          "styleId": "west-coast-ipa",
+          "flavors": [
+            "青橙",
+            "椴花蜜",
+            "谷物甜香"
+          ],
+          "isRare": false,
+          "templateIndex": 1,
+          "customName": ""
+        }
+      },
+      "recent": [
+        {
+          "batchNumber": 1,
+          "recipe": {
+            "region": "pilsen",
+            "roast": 112,
+            "mash": 65,
+            "addition": 0,
+            "temp": 19,
+            "finish": 0
+          },
+          "styleId": "west-coast-ipa",
+          "flavors": [
+            "青橙",
+            "椴花蜜",
+            "谷物甜香"
+          ],
+          "isRare": false,
+          "templateIndex": 1,
+          "customName": ""
+        }
+      ],
+      "achievements": [
+        "first-brew"
+      ]
+    },
+    "beer-museum:cheers:pilsner": "1",
+    "beer-museum:brand:urquell": "1",
+    "beer-museum:muted": "0"
+  },
+  "derived": {
+    "quiz": {
+      "code": "ESTJ",
+      "percentages": [
+        55,
+        66,
+        66,
+        66
+      ],
+      "totals": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ],
+      "fingerprint": {
+        "crisp": 41,
+        "fruity": 40,
+        "hoppy": 33,
+        "roast": 22,
+        "sour": 6,
+        "rich": 44
+      },
+      "questionIds": [
+        "invite",
+        "grill",
+        "menu",
+        "fridge",
+        "record",
+        "bakery",
+        "first",
+        "finish",
+        "picnic",
+        "journey",
+        "gift",
+        "night"
+      ]
+    },
+    "cellar": {
+      "score": 4,
+      "lit": 1,
+      "wanted": 1,
+      "repeat": 0,
+      "regions": [
+        "pilsner"
+      ],
+      "continents": [
+        "欧洲"
+      ],
+      "bargain": 2,
+      "abbey": 0
+    },
+    "passport": "我的数字啤酒博物馆观展护照\n到访 1 个风味产区 · 干杯 1 次\n本命发酵工艺 · 下发酵拉格\n偏爱产区 · 捷克 · 皮尔森\n代表展杯 · 捷克皮尔森\n推荐打卡 · 皮尔森欧克（Pilsner Urquell）\n代表作 · Pilsner Urquell"
+  }
+}

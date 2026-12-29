@@ -1,0 +1,930 @@
+/* Gallery 03 · 开杯酒标与酿酒师手册。公用弹窗保留原生焦点与 Esc 行为。 */
+.mbti-dialog:is(.mbti-brew-release, .mbti-brew-journal) {
+  --ink-rule: #dca85838;
+  width: min(976px, 94vw);
+  max-height: 93svh;
+  background: #141619;
+  border-color: #9e784754;
+}
+:is(.mbti-brew-release, .mbti-brew-journal) > .mbti-dialog-body {
+  --room: clamp(22px, 2.2vw, 34px);
+}
+:is(.mbti-brew-release, .mbti-brew-journal) > .mbti-dialog-body > .mbti-dialog-head {
+  padding-block: 19px;
+}
+:is(.mbti-brew-release, .mbti-brew-journal) .mbti-dialog-head h2 {
+  font-size: clamp(22px, 1.83vw, 30px);
+  color: #f5e6d1;
+  letter-spacing: 0.04em;
+}
+.brew-temporary {
+  font-size: 13px;
+  color: #edc07b;
+  margin-top: 9px;
+}
+.brew-wait {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 20px;
+  height: min(496px, 58svh);
+  color: var(--gold);
+  background: radial-gradient(ellipse at center, #9e642522, transparent 63%);
+}
+.brew-wait p {
+  letter-spacing: 0.14em;
+}
+.brew-wait > div {
+  position: relative;
+}
+.brew-wait i {
+  position: absolute;
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  border: 1px solid #f8d69d;
+  left: 4px;
+  top: 0;
+  animation: malt-burst 0.48s ease-out both;
+}
+.brew-wait i:nth-of-type(2) {
+  left: 17px;
+  animation-delay: 0.05s;
+  width: 10px;
+  height: 10px;
+}
+.brew-wait i:nth-of-type(3) {
+  left: 30px;
+  animation-delay: 0.12s;
+}
+@keyframes malt-burst {
+  to {
+    opacity: 0;
+    transform: translate(4px, -51px) scale(1.7);
+  }
+}
+@keyframes brew-print {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+.brew-outcome {
+  animation: brew-print 0.26s ease-out;
+}
+.brew-ticket {
+  display: grid;
+  grid-template-columns: minmax(0, 43fr) minmax(0, 57fr);
+  border: 1px solid var(--ink-rule);
+  border-radius: 12px;
+  background: #191a1c;
+  overflow: clip;
+}
+.brew-label {
+  isolation: isolate;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  padding: 19px 15px 28px;
+  min-width: 0;
+  background: radial-gradient(ellipse at 50% 43%, #492f1f 0%, #241d18 46%, #181717 78%);
+  border-right: 1px solid var(--ink-rule);
+}
+.brew-label:before {
+  content: '';
+  position: absolute;
+  inset: 9px;
+  z-index: -1;
+  border-radius: 5px;
+  border: 1px solid #e7b46440;
+  background: radial-gradient(#dda86e17 0.85px, transparent 1.1px) 0 0/9px 9px;
+  mask-image: linear-gradient(#000, #0008 40%, #000 80%);
+}
+.brew-label.rare {
+  background: radial-gradient(ellipse at 46% 44%, #62401e, #362513 55%, #1e1916);
+}
+.brew-label.rare:before {
+  border-color: #d1a96a91;
+  box-shadow:
+    inset 0 0 0 3px #101114,
+    inset 0 0 0 4px #daa8564d;
+}
+.brew-ribbons,
+.brew-ribbons span,
+.brew-label figcaption span,
+.brew-body,
+.brew-stats dd,
+.brew-flavors div,
+.brew-luck,
+.brew-manifest,
+.brew-release-actions,
+.brew-rename,
+.brew-rename label,
+.brew-rename button,
+.back-to-journal,
+.brew-manifest button {
+  display: flex;
+  align-items: center;
+}
+.brew-ribbons {
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.brew-ribbons span {
+  gap: 5px;
+  min-height: 24px;
+  background: #b7893024;
+  color: #ffda91;
+  border: 1px solid #c1914959;
+  border-radius: 4px;
+  padding: 3px 9px;
+  font-weight: 550;
+  letter-spacing: 0.035em;
+  font-size: 12px;
+}
+.brew-ribbons .gold-brew {
+  color: #3e260c;
+  background: linear-gradient(110deg, #f7d189, #dda653);
+}
+.brew-engraving {
+  display: block;
+  width: min(100%, 38svh, 333px);
+  margin-block: 6px;
+  overflow: visible;
+}
+.brew-label figcaption {
+  padding: 0 5px;
+  max-width: 100%;
+}
+.brew-label figcaption strong {
+  display: block;
+  font:
+    600 clamp(15px, 1.23vw, 21px) / 1.48 Georgia,
+    Gallery,
+    'Songti SC',
+    SimSun,
+    serif;
+  color: #f9e5bd;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.brew-label figcaption .personal-name {
+  font-family: Georgia, 'Songti SC', SimSun, serif;
+}
+.brew-label figcaption span {
+  font-size: 12px;
+  color: #ccac80;
+  gap: 6px;
+  justify-content: center;
+  margin-top: 8px;
+}
+.brew-verdict {
+  padding: clamp(20px, 2.23vw, 35px);
+  align-self: center;
+  min-width: 0;
+}
+.brew-kind {
+  font:
+    13px/1.5 Georgia,
+    serif;
+  color: #d4a868;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+.brew-verdict h3 {
+  margin-block: 7px 9px;
+  font-size: clamp(24px, 2.13vw, 35px);
+  color: #fff1d9;
+  letter-spacing: 0.015em;
+}
+.brew-body {
+  font-size: 13px;
+  color: #cabfb1;
+  gap: 9px;
+}
+.brew-body i {
+  height: 3px;
+  width: 3px;
+  background: currentColor;
+  border-radius: 50%;
+}
+.brew-body em {
+  color: var(--gold);
+  font-style: normal;
+  border-left: 1px solid var(--ink-rule);
+  padding-left: 10px;
+  margin-left: 4px;
+}
+.brew-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-block: 20px 18px;
+  padding-block: 14px;
+  border-block: 1px solid var(--ink-rule);
+}
+.brew-stats > div {
+  padding-left: 20%;
+}
+.brew-stats > div + div {
+  border-left: 1px solid var(--ink-rule);
+}
+.brew-stats > div:first-child {
+  padding: 0;
+}
+.brew-stats dt {
+  font-size: 12px;
+  color: #aaa79f;
+  white-space: nowrap;
+}
+.brew-stats dd {
+  font:
+    500 26px/1.2 Georgia,
+    serif;
+  color: #f4d9ac;
+  margin-top: 4px;
+  gap: 10px;
+}
+.brew-stats dd i {
+  height: 14px;
+  width: 14px;
+  border-radius: 50%;
+  border: 1px solid #ffe3bb80;
+}
+.brew-flavors {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 8px 16px;
+  font-size: 13px;
+  align-items: center;
+  color: var(--sub);
+}
+.brew-flavors b {
+  border: 1px solid #f9e5c625;
+  font-weight: 450;
+  color: #e9e0d5;
+  padding: 3px 10px;
+  border-radius: 5px;
+  width: fit-content;
+}
+.brew-flavors > b {
+  background: #e5a03719;
+  border-color: #e5a03745;
+  color: #f2bd6d;
+  font-weight: 600;
+}
+.brew-flavors div {
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.brew-review,
+.brew-luck {
+  font-size: 14px;
+  color: #d3cdc5;
+  line-height: 1.78;
+  margin-top: 14px;
+  text-wrap: pretty;
+}
+.brew-manifest > span {
+  text-wrap: balance;
+}
+.brew-luck {
+  align-items: flex-start;
+  gap: 9px;
+  color: #efc07b;
+  font-size: 13px;
+  margin-top: 10px;
+}
+.brew-luck svg {
+  margin-top: 3px;
+}
+.brew-rename {
+  margin-top: 19px;
+  gap: 9px;
+}
+.brew-rename label {
+  min-width: 0;
+  flex: 1;
+  gap: 9px;
+  color: #bba587;
+  padding: 0 11px;
+  height: 40px;
+  border-radius: 6px;
+  border: 1px solid #ffffff21;
+  background: #101114c9;
+}
+.brew-rename label:focus-within {
+  border-color: var(--gold);
+}
+.brew-rename input {
+  min-width: 0;
+  width: 100%;
+  color: #f4e8d6;
+  font-size: 14px;
+  outline: 0;
+}
+.brew-rename input::placeholder {
+  color: #9b9996;
+}
+.brew-rename button,
+.brew-replicate {
+  padding: 9px 12px;
+  font-size: 13px;
+  gap: 6px;
+  border-radius: 6px;
+  border: 1px solid #e5a03766;
+  color: #edbc76;
+  white-space: nowrap;
+}
+.brew-rename button:disabled {
+  color: #aca59b;
+  cursor: default;
+  border-color: #ffffff24;
+}
+.brew-rename button:enabled:hover {
+  background: #e5a03716;
+}
+.brew-manifest {
+  justify-content: space-between;
+  gap: 18px;
+  color: #bdb4a9;
+  font-size: 13px;
+  padding-block: 16px;
+  border-bottom: 1px solid #ffffff14;
+}
+.brew-manifest button,
+.back-to-journal {
+  font-size: 13px;
+  gap: 6px;
+  color: #e4c08d;
+  white-space: nowrap;
+}
+.brew-manifest button:hover,
+.back-to-journal:hover {
+  color: #ffdead;
+}
+.brew-release-actions {
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+.brew-release-actions .back-to-journal {
+  margin-right: auto;
+  min-height: 36px;
+}
+.brew-release-actions .m-primary,
+.brew-release-actions .m-secondary {
+  min-height: 44px;
+  white-space: nowrap;
+}
+.mbti-dialog.mbti-brew-journal {
+  width: min(1080px, 94vw);
+}
+.journal-tabs,
+.journal-tabs button,
+.brew-trophies > div,
+.brew-history li,
+.open-brew,
+.brew-replicate,
+.shelf-index,
+.shelf-index em,
+.shelf-link,
+.history-flags {
+  display: flex;
+  align-items: center;
+}
+.journal-tabs {
+  gap: clamp(18px, 3.2vw, 52px);
+  border-bottom: 1px solid var(--ink-rule);
+}
+.journal-tabs button {
+  gap: 8px;
+  padding: 6px 0 14px;
+  color: #bbb7ae;
+  font-size: 15px;
+  border-bottom: 2px solid transparent;
+}
+.journal-tabs button[aria-pressed='true'] {
+  color: #ffc975;
+  border-color: #f3b661;
+}
+.journal-tabs button:hover {
+  color: #ecbe76;
+}
+.brew-book-note {
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 16px 0;
+  color: #bcb7ad;
+}
+.brew-shelf,
+.brew-trophies {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.brew-shelf button,
+.brew-trophies > div {
+  position: relative;
+  background: #181a1e;
+  border: 1px solid #e8d1b117;
+  border-radius: 9px;
+  padding: 14px;
+}
+.brew-shelf button {
+  display: grid;
+  grid-template-columns: 57px minmax(0, 1fr);
+  text-align: left;
+  align-items: center;
+  gap: 12px;
+}
+.brew-shelf button > svg {
+  width: 100%;
+  height: auto;
+  transition: transform 0.23s ease;
+}
+.brew-shelf button:hover > svg {
+  transform: translateY(-3px);
+}
+.brew-shelf button > span {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+}
+.brew-shelf .discovered,
+.brew-trophies .earned {
+  border-color: #d7a65952;
+  background: linear-gradient(120deg, #342719, #1d1c1c 73%);
+}
+.brew-shelf button:hover {
+  border-color: #dfb77099;
+}
+.shelf-index,
+.shelf-index em {
+  justify-content: space-between;
+  color: #aaa79f;
+  font-size: 12px;
+  gap: 6px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+}
+.shelf-index em,
+.discovered .shelf-index {
+  color: #e4b46a;
+}
+.brew-shelf strong,
+.brew-trophies h3,
+.open-brew strong {
+  display: block;
+  margin: 5px 0;
+  font-size: 16px;
+  font-weight: 550;
+  color: #e7e0d5;
+}
+.brew-shelf small,
+.brew-trophies p,
+.open-brew small {
+  display: block;
+  color: #b8b2a9;
+  font-size: 12.5px;
+  line-height: 1.62;
+}
+.brew-shelf .discovered strong,
+.earned h3 {
+  color: #ffe2ad;
+}
+.shelf-link {
+  padding-top: 8px;
+  margin-top: auto;
+  font-size: 12px;
+  gap: 5px;
+  color: #bf9e73;
+}
+.brew-shelf button:hover .shelf-link,
+.discovered .shelf-link {
+  color: #f8c673;
+}
+.brew-trophies {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.brew-trophies > div {
+  gap: 15px;
+  padding: 24px 20px;
+  color: #888680;
+}
+.brew-trophies .earned {
+  color: #eab969;
+}
+.brew-trophies > div > svg {
+  margin-left: auto;
+}
+.brewer-medal {
+  position: relative;
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  color: inherit;
+  border: 1px solid currentColor;
+  background: radial-gradient(ellipse, #fff2d217 20%, transparent);
+}
+.brewer-medal:before,
+.brewer-medal:after {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border: 1px dotted currentColor;
+  border-radius: 50%;
+}
+.brewer-medal:after {
+  inset: -3px auto auto 50%;
+  transform: translateX(-50%) rotate(45deg);
+  background: currentColor;
+  width: 6px;
+  height: 6px;
+  border: 0;
+  border-radius: 1px;
+}
+.award-toast .brewer-medal {
+  color: var(--gold);
+  width: 48px;
+  height: 48px;
+}
+.award-toast .brewer-medal svg {
+  width: 24px;
+}
+.brew-history li {
+  gap: 20px;
+  padding: 12px 0;
+  justify-content: space-between;
+}
+.brew-history li + li {
+  border-top: 1px solid var(--fine);
+}
+.open-brew {
+  text-align: left;
+  gap: 15px;
+  min-width: 0;
+  flex: 1;
+}
+.open-brew > svg {
+  width: 60px;
+  height: 85px;
+  flex: none;
+}
+.open-brew > span {
+  min-width: 0;
+}
+.open-brew:hover strong {
+  color: var(--gold);
+}
+.open-brew strong {
+  overflow-wrap: anywhere;
+}
+.history-flags {
+  color: #d9b47c;
+  gap: 6px;
+  font-size: 13px;
+}
+.empty-brews {
+  display: grid;
+  place-items: center;
+  gap: 18px;
+  padding: 50px 0 36px;
+}
+.empty-brews > svg {
+  color: var(--gold);
+}
+@media (max-width: 990px) {
+  .brew-shelf {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .brew-shelf button {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 10px;
+    padding: 12px;
+  }
+  .brew-ticket {
+    grid-template-columns: minmax(0, 39fr) minmax(0, 61fr);
+  }
+  .brew-engraving {
+    width: 100%;
+  }
+  .brew-release-actions {
+    gap: 7px;
+  }
+  .brew-release-actions .m-primary,
+  .brew-release-actions .m-secondary {
+    font-size: 13px;
+    gap: 6px;
+    padding-inline: 10px;
+  }
+  .brew-stats > div {
+    padding-left: 15%;
+  }
+  .brew-label figcaption span {
+    letter-spacing: 0;
+    font-size: 11px;
+  }
+}
+@media (max-height: 818px) and (min-width: 781px) {
+  :is(.mbti-brew-release, .mbti-brew-journal) > .mbti-dialog-body {
+    --room: 20px;
+  }
+  :is(.mbti-brew-release, .mbti-brew-journal) > .mbti-dialog-body > .mbti-dialog-head {
+    padding-block: 12px;
+  }
+  .brew-engraving {
+    width: min(100%, 36svh);
+  }
+  .brew-verdict {
+    padding-block: 18px;
+  }
+  .brew-manifest {
+    padding-block: 10px;
+  }
+  .brew-release-actions {
+    margin-top: 13px;
+  }
+  .brew-stats {
+    padding-block: 10px;
+    margin-block: 12px;
+  }
+  .brew-review {
+    margin-top: 10px;
+  }
+  .brew-rename {
+    margin-top: 14px;
+  }
+}
+@media (max-width: 780px) {
+  :is(.mbti-brew-release, .mbti-brew-journal) > .mbti-dialog-body {
+    --room: 16px;
+  }
+  :is(.mbti-brew-release, .mbti-brew-journal) > .mbti-dialog-body > .mbti-dialog-head {
+    padding-block: 12px;
+  }
+  .brew-ticket {
+    display: block;
+  }
+  .brew-label {
+    border: 0;
+    border-bottom: 1px solid var(--ink-rule);
+    padding: 15px 16px 18px;
+  }
+  .brew-label:before {
+    inset: 6px;
+  }
+  .brew-engraving {
+    width: min(232px, 47vw, 26svh);
+    margin-block: 2px;
+  }
+  .brew-verdict {
+    padding: 17px 17px 15px;
+  }
+  .brew-review,
+  .brew-luck {
+    font-size: 13.5px;
+    line-height: 1.64;
+    margin-top: 11px;
+  }
+  .brew-rename {
+    margin-top: 13px;
+    gap: 6px;
+  }
+  .brew-rename input {
+    font-size: 16px;
+  }
+  .brew-flavors {
+    font-size: 12.5px;
+    gap: 6px 9px;
+  }
+  .brew-flavors b {
+    padding: 3px 7px;
+  }
+  .brew-manifest {
+    padding-block: 11px;
+    font-size: 12px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .brew-manifest button {
+    min-height: 33px;
+  }
+  .brew-release-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 12px;
+  }
+  .brew-release-actions .m-primary,
+  .brew-release-actions .back-to-journal,
+  .brew-release-actions .m-secondary:last-child:nth-child(3) {
+    grid-column: 1/-1;
+  }
+  .brew-release-actions .back-to-journal {
+    order: 1;
+    justify-content: center;
+    width: 100%;
+  }
+  .brew-release-actions .m-primary {
+    font-size: 15px;
+  }
+  .brew-release-actions .m-secondary {
+    font-size: 13px;
+    padding-inline: 6px;
+  }
+  .brew-stats {
+    padding-block: 10px;
+    margin-block: 12px;
+  }
+  .brew-stats > div {
+    padding-left: 11%;
+  }
+  .brew-stats dd {
+    font-size: 23px;
+  }
+  .brew-verdict h3 {
+    font-size: 23px;
+    margin: 3px 0;
+  }
+  .brew-kind {
+    font-size: 12px;
+  }
+  .brew-trophies {
+    grid-template-columns: 1fr;
+  }
+  .brew-trophies > div {
+    padding: 12px 16px;
+  }
+  .brew-shelf button {
+    grid-template-columns: 38px minmax(0, 1fr);
+  }
+  .brew-shelf strong {
+    font-size: 14.5px;
+  }
+  .brew-book-note {
+    font-size: 12.5px;
+    margin: 11px 0;
+  }
+  .journal-tabs {
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .journal-tabs button {
+    font-size: 14px;
+  }
+  .brew-history li {
+    gap: 7px;
+  }
+}
+@media (max-width: 600px) {
+  .brew-shelf {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .brew-shelf button {
+    grid-template-columns: 47px minmax(0, 1fr);
+    gap: 13px;
+  }
+  .brew-shelf small {
+    font-size: 12px;
+  }
+  .shelf-link {
+    padding-top: 4px;
+  }
+  .brew-history li {
+    display: grid;
+    gap: 6px;
+  }
+  .open-brew {
+    gap: 10px;
+  }
+  .open-brew > svg {
+    width: 48px;
+    height: 68px;
+  }
+  .open-brew strong {
+    font-size: 15px;
+  }
+  .brew-replicate {
+    justify-self: start;
+    margin-left: 58px;
+    padding: 7px 11px;
+  }
+  .journal-tabs button svg {
+    display: none;
+  }
+  .journal-tabs button {
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  .brew-ribbons span {
+    font-size: 11.5px;
+    padding: 3px 5px;
+  }
+  .brew-rename button {
+    padding-inline: 8px;
+    font-size: 12px;
+  }
+  .brew-rename input {
+    font-size: 14px;
+  }
+}
+@media (max-width: 400px) {
+  :is(.mbti-brew-release, .mbti-brew-journal) > .mbti-dialog-body {
+    --room: 12px;
+  }
+  .brew-verdict {
+    padding: 13px;
+  }
+  .brew-rename label {
+    padding-inline: 8px;
+  }
+  .brew-rename button svg,
+  .brew-release-actions .m-secondary svg {
+    display: none;
+  }
+  .brew-stats dt {
+    font-size: 11px;
+  }
+  .brew-stats dd {
+    font-size: 22px;
+  }
+  .brew-flavors {
+    font-size: 12px;
+  }
+  .brew-flavors b {
+    padding-inline: 6px;
+  }
+  .journal-tabs button {
+    font-size: 12px;
+  }
+  .brew-trophies > div {
+    gap: 11px;
+    padding: 10px;
+  }
+  .brewer-medal {
+    width: 45px;
+    height: 45px;
+  }
+  .brew-trophies h3 {
+    font-size: 15px;
+    margin-top: 0;
+  }
+  .brew-release-actions .m-secondary {
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .brew-shelf button > svg {
+    transition: none;
+  }
+  .brew-outcome,
+  .brew-wait i {
+    animation: none;
+  }
+}
+/* 提醒留在原生 dialog 所在的顶层，贴近屏幕下缘，避开再酿、对比与下载。 */
+.mbti-dialog:has(> .award-toast .brewer-medal) {
+  max-height: min(92svh, calc(100svh - 100px));
+}
+.award-toast:has(.brewer-medal) {
+  bottom: max(6px, env(safe-area-inset-bottom));
+  gap: 10px;
+  padding: 6px 15px 6px 9px;
+  border-radius: 8px;
+}
+.award-toast .brewer-medal {
+  width: 28px;
+  height: 28px;
+}
+.award-toast .brewer-medal svg {
+  width: 15px;
+}
+.award-toast .brewer-medal + div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.award-toast .brewer-medal + div strong {
+  font-size: 15px;
+  line-height: 1.35;
+}
+@media (max-width: 600px) {
+  .award-toast .brewer-medal + div small {
+    display: none;
+  }
+  .award-toast .brewer-medal + div strong {
+    font-size: 13px;
+  }
+  .mbti-dialog:has(> .award-toast .brewer-medal) {
+    max-height: calc(100svh - 118px);
+  }
+}

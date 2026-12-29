@@ -1,0 +1,285 @@
+.tavern::before {
+  background:
+    radial-gradient(ellipse 28% 41% at 48% 48%, #8c4f2066 0%, #6c3d2530 65%, transparent 98%),
+    radial-gradient(ellipse 30% 72% at 48% 23%, #87663619 0%, transparent 93%);
+}
+.tavern-field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.tavern-field .product-group {
+  width: min(100%, calc((var(--area) - 263px) * 1.23));
+}
+.tavern-field .models {
+  aspect-ratio: 6.8/5.53;
+}
+.tavern-field .vessel-targets {
+  inset: 6% 5.35% 0;
+}
+.tavern-field .vessel-targets small {
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+}
+.tavern-field .vessel-targets button[aria-pressed='true'] small {
+  color: #d6af77;
+}
+.tavern-field .center-hint {
+  margin-top: clamp(24px, 4vh, 49px);
+}
+.static-flight {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+/* 三个杯垫的圆心和高度与 TapRoom 的正交投影对齐。 */
+.static-samples {
+  position: absolute;
+  inset: 38% 5.35% 8.3%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: minmax(0, 1fr);
+}
+.static-samples img {
+  filter: drop-shadow(3px 4px 6px #0008);
+}
+.bar-heading {
+  text-align: center;
+  margin-bottom: clamp(8px, 1.9vh, 20px);
+}
+.bar-heading h2 {
+  font-size: clamp(22px, 1.82vw, 31px);
+  letter-spacing: 0.084em;
+}
+.bar-heading h2::before,
+.bar-heading h2::after {
+  content: '';
+  vertical-align: middle;
+  height: 1px;
+  width: 38px;
+  margin: 0 16px;
+  background: linear-gradient(90deg, transparent, #dc9942ab);
+  display: inline-block;
+}
+.bar-heading h2::after {
+  transform: rotate(180deg);
+}
+.bar-heading p {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #b3aaa0;
+  letter-spacing: 0.058em;
+}
+.taste-options {
+  gap: 10px;
+  margin-top: 17px;
+}
+.taste-options button {
+  min-height: clamp(40px, 5.66vh, 56px);
+  gap: 9px;
+  font-size: clamp(13px, 1.016vw, 17px);
+}
+.taste-options svg {
+  color: #cf9a59;
+}
+.my-cheers {
+  margin-top: clamp(20px, 3.6vh, 45px);
+  border-top: 1px solid var(--fine);
+  padding-top: var(--rhythm);
+}
+.my-cheers .part-heading h2 {
+  font-size: 16px;
+}
+.my-cheers .subnote {
+  margin-top: 11px;
+}
+.my-cheers .subnote a {
+  color: var(--gold);
+  margin-inline: 4px;
+}
+.history-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #c4c2bd;
+  margin-top: 7px;
+  font-size: 14px;
+  padding: 10px 0;
+  width: 100%;
+  gap: 8px;
+  text-align: left;
+}
+.history-toggle i {
+  display: inline-block;
+  border-radius: 24px;
+  width: 36px;
+  height: 21px;
+  background: #434347;
+  position: relative;
+  flex-shrink: 0;
+}
+.history-toggle i::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  top: 3px;
+  width: 15px;
+  height: 15px;
+  left: 3px;
+  background: #ebe1d2;
+  transition: transform 0.22s;
+}
+.history-toggle[aria-checked='true'] i {
+  background: #c58227;
+}
+.history-toggle[aria-checked='true'] i::after {
+  transform: translateX(15px);
+}
+.tasting-text {
+  color: #c5c2bd;
+  line-height: 1.9;
+  font-size: clamp(14px, 1.04vw, 17px);
+  letter-spacing: 0.019em;
+  margin: 12px 0 var(--rhythm);
+  min-height: 5.7em;
+  text-wrap: pretty;
+}
+.journey {
+  padding: var(--rhythm) 0;
+  display: grid;
+  gap: 14px;
+  border-top: 1px solid var(--fine);
+}
+.journey a {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: clamp(13px, 0.99vw, 16px);
+  color: #afaeac;
+  padding: 3px 0;
+}
+.journey a b {
+  margin-left: auto;
+  font-weight: 500;
+  color: #e3dfd9;
+}
+.journey a svg {
+  width: 17px;
+  height: 17px;
+  color: #cc9b59;
+}
+.journey a:hover,
+.journey a:hover b {
+  color: var(--gold);
+}
+@media (min-width: 1024px) and (max-width: 1240px) {
+  .taste-options {
+    gap: 8px;
+  }
+  .taste-options button {
+    font-size: 13px;
+    gap: 5px;
+  }
+  .taste-options svg {
+    width: 15px;
+  }
+  .history-toggle,
+  .tavern-field .vessel-targets small {
+    font-size: 12px;
+  }
+  .journey a {
+    gap: 6px;
+    font-size: 13px;
+  }
+}
+@media (min-width: 1024px) and (max-height: 780px) {
+  .tavern-field .product-group {
+    width: min(100%, calc((var(--area) - 227px) * 1.23));
+  }
+  .tavern-field .center-hint {
+    margin-top: 22px;
+  }
+  .taste-options {
+    gap: 8px;
+    margin-top: 11px;
+  }
+  .my-cheers {
+    margin-top: 18px;
+  }
+  .tasting-text {
+    margin-top: 8px;
+    line-height: 1.76;
+    min-height: 5.28em;
+  }
+  .journey {
+    gap: 10px;
+  }
+}
+@media (max-width: 1023px) {
+  .tavern-field {
+    order: 1;
+  }
+  .taste-adjust {
+    order: 2;
+    width: min(100%, 580px);
+    border-top: 1px solid var(--fine);
+    padding-top: 22px;
+  }
+  .tavern-field .product-group {
+    width: 100%;
+    max-width: 534px;
+  }
+  .bar-heading h2 {
+    font-size: 20px;
+  }
+  .bar-heading p {
+    margin: 7px 0;
+    font-size: 12px;
+  }
+  .tavern-field .center-hint {
+    margin-top: 17px;
+  }
+  .tasting-text {
+    min-height: 0;
+  }
+  .taste-options {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 9px;
+  }
+  .taste-options button {
+    gap: 6px;
+    font-size: 13px;
+    height: 42px;
+  }
+}
+@media (max-width: 480px) {
+  .taste-options button {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .tavern-field .vessel-targets small {
+    font-size: 11px;
+  }
+  .tavern-field .vessel-targets button {
+    font-size: 13px;
+  }
+  .taste-options svg {
+    width: 15px;
+  }
+  .bar-heading h2 {
+    font-size: 18px;
+  }
+  .bar-heading h2::before,
+  .bar-heading h2::after {
+    width: 21px;
+    margin: 0 10px;
+  }
+}
+@media (max-width: 365px) {
+  .taste-options button {
+    gap: 4px;
+  }
+  .taste-options {
+    gap: 5px;
+  }
+}

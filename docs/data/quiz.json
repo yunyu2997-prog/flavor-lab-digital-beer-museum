@@ -1,0 +1,2533 @@
+{
+  "axes": [
+    {
+      "label": "社交能量场",
+      "letters": "EI",
+      "poles": [
+        "热场破冰",
+        "独处充电"
+      ],
+      "short": [
+        "热场破冰",
+        "独处充电"
+      ]
+    },
+    {
+      "label": "味觉感知力",
+      "letters": "SN",
+      "poles": [
+        "直给爽感",
+        "风味脑洞"
+      ],
+      "short": [
+        "直给爽感",
+        "风味脑洞"
+      ]
+    },
+    {
+      "label": "选品决策轴",
+      "letters": "TF",
+      "poles": [
+        "理性看标",
+        "情绪氛围"
+      ],
+      "short": [
+        "理性看标",
+        "情绪氛围"
+      ]
+    },
+    {
+      "label": "微醺秩序感",
+      "letters": "JP",
+      "poles": [
+        "稳妥章法",
+        "随性盲盒"
+      ],
+      "short": [
+        "稳妥章法",
+        "随性盲盒"
+      ]
+    }
+  ],
+  "levels": [
+    55,
+    66,
+    77,
+    87,
+    98
+  ],
+  "groups": [
+    {
+      "id": "NT",
+      "name": "分析家",
+      "ink": "#382A50",
+      "color": "#D3B7FA",
+      "foil": "#E7BD77"
+    },
+    {
+      "id": "NF",
+      "name": "外交家",
+      "ink": "#17463E",
+      "color": "#83D6B0",
+      "foil": "#E4BE73"
+    },
+    {
+      "id": "SJ",
+      "name": "守护者",
+      "ink": "#203D56",
+      "color": "#9BC9EE",
+      "foil": "#E8C886"
+    },
+    {
+      "id": "SP",
+      "name": "探险家",
+      "ink": "#542E1C",
+      "color": "#F1AD61",
+      "foil": "#DD935B"
+    }
+  ],
+  "roles": [
+    "日常口粮",
+    "进阶惊喜",
+    "压箱宝藏"
+  ],
+  "tasteLabels": {
+    "crisp": "清爽",
+    "fruity": "果香",
+    "hoppy": "酒花苦",
+    "roast": "烘焙",
+    "sour": "酸爽",
+    "rich": "醇厚"
+  },
+  "tasteKeys": [
+    "crisp",
+    "fruity",
+    "hoppy",
+    "roast",
+    "sour",
+    "rich"
+  ],
+  "defaultDeck": [
+    "invite",
+    "grill",
+    "menu",
+    "fridge",
+    "record",
+    "bakery",
+    "first",
+    "finish",
+    "picnic",
+    "journey",
+    "gift",
+    "night"
+  ],
+  "questionBank": [
+    {
+      "id": "invite",
+      "axis": 0,
+      "art": "invite",
+      "scene": "聚会 · 刚到饭局",
+      "prompt": "朋友组局喊你来，一进门半桌都不熟，你先干嘛？",
+      "options": [
+        {
+          "weight": 1,
+          "icon": "cheers",
+          "title": "先找邻座搭句话破冰",
+          "detail": "“你杯里这橘子味的看着不错，好喝吗？”",
+          "brief": "“你那杯橘子味的，好喝吗？”",
+          "taste": {
+            "fruity": 2,
+            "crisp": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "moon",
+          "title": "速速缩进角落当静音观察员",
+          "detail": "给自己点杯醇厚微甜的慢慢抿，电量留着回家充。",
+          "brief": "慢慢抿一杯，电量留着回家充",
+          "taste": {
+            "roast": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "users",
+          "title": "三分钟变身全场点单气氛组",
+          "detail": "“谁爱喝酸的、谁怕苦？报一下我一起点了！”",
+          "brief": "“谁爱喝酸的？我一起点！”",
+          "taste": {
+            "sour": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "smile",
+          "title": "先和认识的熟人贴贴",
+          "detail": "端着清爽解渴的慢慢喝，等聊熟了再自然插话。",
+          "brief": "喝点清爽的，聊熟了再插话",
+          "taste": {
+            "crisp": 2,
+            "rich": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "grill",
+      "axis": 1,
+      "art": "grill",
+      "scene": "夜宵 · 烤串滋滋响",
+      "prompt": "刚端上来一盘滋滋冒油的烤串，你最想配一口什么喝的？",
+      "options": [
+        {
+          "weight": -1,
+          "icon": "lemon",
+          "title": "带点西柚或橘子香的冰饮",
+          "detail": "果香压一压油腻，闻着就像夏夜路边摊的晚风。",
+          "brief": "闻起来就像路边摊的晚风",
+          "taste": {
+            "fruity": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "wind",
+          "title": "越冰越爽、气泡噼里啪啦的",
+          "detail": "一口肉一口冰气泡冲下去，爽快解腻才是王道！",
+          "brief": "一口烤肉，一口冰气泡",
+          "taste": {
+            "crisp": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "wheat",
+          "title": "微甜顺口、带点焦香谷物味的",
+          "detail": "不用花里胡哨，踏实解渴、不抢烤串香味就行。",
+          "brief": "解渴，又不抢肉香",
+          "taste": {
+            "roast": 2,
+            "crisp": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "compass",
+          "title": "猎奇一把：青柠或话梅般的清爽酸",
+          "detail": "“烤肉配微酸”听着反常识，但想想已经分泌口水了。",
+          "brief": "光是想想嘴里就冒酸水了",
+          "taste": {
+            "sour": 2,
+            "fruity": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu",
+      "axis": 2,
+      "art": "menu",
+      "scene": "点单 · 纠结时刻",
+      "prompt": "店里饮品单密密麻麻二十多款，你第一眼扫向哪里？",
+      "options": [
+        {
+          "weight": 3,
+          "icon": "chart",
+          "title": "先看酒精度、甜度、苦度标尺",
+          "detail": "筛掉太甜或太冲的，挑一款数值最均衡的才稳。",
+          "brief": "太甜太冲的，先划掉",
+          "taste": {
+            "hoppy": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "heart",
+          "title": "直接问老板“今天最推荐哪杯”",
+          "detail": "听他顺口一夸哪杯果香很温柔，我就直接被种草。",
+          "brief": "一句“果香很温柔”就能打动我",
+          "taste": {
+            "fruity": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "flower",
+          "title": "看名字谁最戳我当下的心情",
+          "detail": "写着“落日微风”或“逃离周一”的，盲点都不亏！",
+          "brief": "今天就喝那杯“逃离周一”",
+          "taste": {
+            "crisp": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "book",
+          "title": "翻一翻配料表和风味小字",
+          "detail": "看到写着“烤坚果、黑巧、微微回甘”，立刻心里有数。",
+          "brief": "烤坚果、黑巧，越读越有底",
+          "taste": {
+            "roast": 2,
+            "crisp": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "fridge",
+      "axis": 3,
+      "art": "fridge",
+      "scene": "便利店 · 下班路上",
+      "prompt": "忙完一天冲进便利店，想买常喝的那款却刚好卖空了。",
+      "options": [
+        {
+          "weight": -3,
+          "icon": "shuffle",
+          "title": "太好了，顺理成章开个盲盒！",
+          "detail": "全靠颜值挑，包装上画着大芒果或小猫的直接带走。",
+          "brief": "包装上有芒果或小猫就它了",
+          "taste": {
+            "fruity": 2,
+            "sour": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "wheat",
+          "title": "在旁边挑个口味最接近的平替",
+          "detail": "同样是清爽好入口的，至少保证今晚不会踩雷。",
+          "brief": "今晚也得清爽好入口",
+          "taste": {
+            "crisp": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "compass",
+          "title": "正好试试收藏夹里那款小众味",
+          "detail": "早就好奇“微苦带柚子香”是什么体验，择日不如撞日。",
+          "brief": "馋那口柚子微苦很久了",
+          "taste": {
+            "hoppy": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "check",
+          "title": "换一家买，今晚就要喝到它",
+          "detail": "配炸鸡还是得老搭档，临时换味总觉得少了灵魂。",
+          "brief": "炸鸡还是得配老搭档",
+          "taste": {
+            "crisp": 2,
+            "hoppy": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "record",
+      "axis": 0,
+      "art": "record",
+      "scene": "周末 · 散场之后",
+      "prompt": "看完一场超棒的演唱会或电影，散场后你最想干嘛？",
+      "options": [
+        {
+          "weight": -3,
+          "icon": "headphones",
+          "title": "回家洗个澡，关灯独享余韵",
+          "detail": "配一杯像黑巧或烤面包一样暖乎乎的，自己消化快乐。",
+          "brief": "黑巧和烤面包香，留给自己",
+          "taste": {
+            "roast": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "users",
+          "title": "拉人转场吃宵夜，不聊透不回家",
+          "detail": "兴奋得睡不着，恨不得抓着全场复盘每一个高光瞬间！",
+          "brief": "每个高光都要再聊一遍",
+          "taste": {
+            "hoppy": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "moon",
+          "title": "和一两个最铁的朋友找安静小店",
+          "detail": "点点绵密顺滑的小甜饮，窝在沙发上慢慢唠嗑。",
+          "brief": "窝进沙发，点杯绵密的小甜饮",
+          "taste": {
+            "rich": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "cheers",
+          "title": "去热闹的街边小馆喝一杯收尾",
+          "detail": "听听邻桌的烟火气，冰爽微酸的刚好给耳朵降降温。",
+          "brief": "一口微酸，给耳朵降降温",
+          "taste": {
+            "crisp": 2,
+            "sour": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "axis": 1,
+      "art": "bakery",
+      "scene": "下午茶 · 闻香一刻",
+      "prompt": "如果把你最爱的饮品口感比作日常味道，最像哪一种？",
+      "options": [
+        {
+          "weight": 1,
+          "icon": "toast",
+          "title": "刚出炉的软欧包和烤坚果香",
+          "detail": "暖暖的、厚厚的，喝进嘴里很踏实、有满足感。",
+          "brief": "暖乎乎，喝完心里很踏实",
+          "taste": {
+            "rich": 2,
+            "roast": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "flower",
+          "title": "切开熟透的香蕉或蜜桃乌龙",
+          "detail": "甜香扑面而来，喝一口感觉整个人都被温柔抱住。",
+          "brief": "甜香像一个温柔的拥抱",
+          "taste": {
+            "fruity": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "sun",
+          "title": "刚下完暴雨的青柠果园",
+          "detail": "脑海里直接飘出电影画面：青草、脆桃和灵动的酸甜。",
+          "brief": "青草、脆桃，还有灵动的酸",
+          "taste": {
+            "fruity": 2,
+            "sour": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "bubble",
+          "title": "零糖气泡水加一片鲜柠檬",
+          "detail": "干脆利落、气泡细腻、喉咙一爽，没那么多虚头巴脑。",
+          "brief": "气泡细细的，好喝不拖沓",
+          "taste": {
+            "crisp": 2,
+            "sour": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "axis": 2,
+      "art": "first",
+      "scene": "第一口 · 真实反应",
+      "prompt": "朋友喝了一口你推荐的饮品，皱眉说“有点苦诶”，你会怎么接？",
+      "options": [
+        {
+          "weight": -1,
+          "icon": "smile",
+          "title": "“快吃口薯条压一压，马上真香！”",
+          "detail": "一边把好吃的推过去，一边观察他表情有没有变好。",
+          "brief": "把盘子往前推，看看他笑没笑",
+          "taste": {
+            "crisp": 2,
+            "roast": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "chart",
+          "title": "“是像美式咖啡苦，还是柚子皮苦？”",
+          "detail": "忍不住想拆解一下，到底是哪一层味道踩中了他的雷区。",
+          "brief": "我得找出是哪一层苦",
+          "taste": {
+            "hoppy": 2,
+            "roast": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "book",
+          "title": "“别急，你多含两秒，后面会回甜”",
+          "detail": "客观拆解一下风味层次，苦甜平衡才是它耐喝的地方。",
+          "brief": "等苦味过去，甜味才出来",
+          "taste": {
+            "rich": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "heart",
+          "title": "“咱俩换杯吧！这杯我帮你解决”",
+          "detail": "喝东西开心最重要，立马把果香顺口的那杯让给他。",
+          "brief": "我把果香那杯让给他",
+          "taste": {
+            "fruity": 2,
+            "crisp": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "axis": 3,
+      "art": "finish",
+      "scene": "试喝 · 三杯排排坐",
+      "prompt": "桌上并排摆了三杯颜色由浅到深的试喝装，你先拿哪杯？",
+      "options": [
+        {
+          "weight": 3,
+          "icon": "check",
+          "title": "规规矩矩从最清淡的喝起",
+          "detail": "怕重口味把舌头盖住，讲究人必须由浅入深！",
+          "brief": "别让浓味抢了前排",
+          "taste": {
+            "crisp": 2,
+            "roast": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "shuffle",
+          "title": "哪杯最好看、最香就先抢哪杯",
+          "detail": "酸甜莓果色都在向我招手了，谁还管什么顺序呀。",
+          "brief": "莓果色那杯已经在招手了",
+          "taste": {
+            "sour": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "book",
+          "title": "先喝最像我平时口味的那杯",
+          "detail": "心里先有个打分基准，再对比另外两杯谁更惊艳。",
+          "brief": "心里先有把打分的尺",
+          "taste": {
+            "crisp": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "cloud",
+          "title": "看手边吃什么，轮着一口口混搭",
+          "detail": "吃口炸鸡配清爽的，吃口甜点配浓的，随吃随换才爽。",
+          "brief": "炸鸡搭清爽，甜点搭醇厚",
+          "taste": {
+            "rich": 2,
+            "sour": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "picnic",
+      "axis": 0,
+      "art": "picnic",
+      "scene": "野餐 · 周末草坪",
+      "prompt": "周末和大家去公园野餐露营，你最自然会认领什么角色？",
+      "options": [
+        {
+          "weight": 3,
+          "icon": "users",
+          "title": "自带“味觉盲盒”的游戏发起人",
+          "detail": "买几款果味微苦的小众饮品，拉着全场蒙眼猜味道！",
+          "brief": "拉着全场蒙眼猜果味",
+          "taste": {
+            "fruity": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "sandwich",
+          "title": "默默照顾好熟人口味的后勤官",
+          "detail": "记得闺蜜不爱冰的、哥们爱绵密口感，悄悄备好递过去。",
+          "brief": "谁不爱冰的，我都记得",
+          "taste": {
+            "rich": 2,
+            "crisp": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "sun",
+          "title": "负责采购百搭饮品的靠谱搭子",
+          "detail": "挑一箱清爽微酸、谁喝都顺口的，坐下来边喝边唠。",
+          "brief": "清爽微酸，一桌人都好配",
+          "taste": {
+            "crisp": 2,
+            "sour": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "headphones",
+          "title": "远离人群的松弛摄影师",
+          "detail": "找棵树荫摆好饮料和烘焙小点心，安静听风拍大片。",
+          "brief": "树荫下拍点心，顺便听风",
+          "taste": {
+            "roast": 2,
+            "rich": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "journey",
+      "axis": 1,
+      "art": "journey",
+      "scene": "旅行 · 陌生夜市",
+      "prompt": "在外地旅游逛到一家宝藏小店，老板强推“本地限定款”，你最在意？",
+      "options": [
+        {
+          "weight": -3,
+          "icon": "compass",
+          "title": "背后有什么奇特的本地故事",
+          "detail": "哪怕是有点酸爽古怪的老手艺，也要替味蕾打个卡。",
+          "brief": "为古怪又酸爽的老手艺打卡",
+          "taste": {
+            "sour": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "wheat",
+          "title": "本地人一般配什么小吃一起吃",
+          "detail": "跟着老饕抄作业，经典吃法永远最靠谱、最过瘾。",
+          "brief": "跟着本地老饕点就对了",
+          "taste": {
+            "crisp": 2,
+            "roast": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "chart",
+          "title": "直接问清甜不甜、苦不苦、冰不冰",
+          "detail": "先摸清具体口感再下单，拒绝被情怀忽悠踩雷。",
+          "brief": "先问口感，别被故事带跑",
+          "taste": {
+            "hoppy": 2,
+            "crisp": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "flower",
+          "title": "有没有让人一闻难忘的特色香气",
+          "detail": "带点花香、柑橘或微麻辛香，以后一闻就能想起这座城。",
+          "brief": "想让柑橘香替我记住这座城",
+          "taste": {
+            "fruity": 2,
+            "hoppy": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "gift",
+      "axis": 2,
+      "art": "gift",
+      "scene": "送礼 · 挑选心意",
+      "prompt": "要给朋友带一瓶喝的当生日小礼物，你靠什么拍板？",
+      "options": [
+        {
+          "weight": 1,
+          "icon": "book",
+          "title": "翻聊天记录，按他提过的口味选",
+          "detail": "记得他爱喝美式和黑巧，挑款焦香醇厚、不甜腻的准没错。",
+          "brief": "他爱黑巧，挑焦香准没错",
+          "taste": {
+            "roast": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "heart",
+          "title": "挑一瓶有咱俩专属回忆梗的",
+          "detail": "比如名字像一起去过的海边，或者酸甜得像那年夏天。",
+          "brief": "像一起去过的那片海",
+          "taste": {
+            "sour": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "check",
+          "title": "先查口碑评分、日期和冷链新鲜度",
+          "detail": "花钱就要买实打实的好品质，包装花哨不如里子能打。",
+          "brief": "里子比包装更要紧",
+          "taste": {
+            "hoppy": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "smile",
+          "title": "想想他最近累不累、需要什么安慰",
+          "detail": "刚加完一周班，绵密顺口、像拥抱一样治愈的比烈酒更贴心。",
+          "brief": "加班一周，送他一杯拥抱",
+          "taste": {
+            "rich": 2,
+            "crisp": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "axis": 3,
+      "art": "night",
+      "scene": "深夜 · 宅家收尾",
+      "prompt": "难得遇到一杯超级惊艳的好味道，喝完你会怎么记住它？",
+      "options": [
+        {
+          "weight": -1,
+          "icon": "moon",
+          "title": "发条有氛围感的朋友圈配句文案",
+          "detail": "“今晚像喝到一口烤得焦香的焦糖布丁，被治愈了。”",
+          "brief": "“今晚喝到了一口焦糖布丁”",
+          "taste": {
+            "roast": 2,
+            "crisp": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "check",
+          "title": "拍照建备忘录：品牌、打分、优缺点",
+          "detail": "酸甜度、冰镇几分钟最好喝全记下来，下次照单回购！",
+          "brief": "冰几分钟最好喝也得记",
+          "taste": {
+            "sour": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "shuffle",
+          "title": "拍个瓶盖随缘存相册，全靠下次偶遇",
+          "detail": "记太细多累呀，下次在冰柜重逢认出它才叫惊喜！",
+          "brief": "下次在冰柜认出来才惊喜",
+          "taste": {
+            "hoppy": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "book",
+          "title": "顺手记下今天配了什么下酒菜",
+          "detail": "“这杯绵密口感配红烧肉绝了”，直接存进我的宝藏菜单。",
+          "brief": "“这杯配红烧肉绝了！”",
+          "taste": {
+            "rich": 2,
+            "roast": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "hotpot",
+      "axis": 0,
+      "art": "grill",
+      "scene": "火锅局 · 气氛正酣",
+      "prompt": "十人火锅局热气腾腾，满桌聊得正嗨，你一般在哪儿？",
+      "options": [
+        {
+          "weight": 3,
+          "icon": "flame",
+          "title": "坐 C 位当气氛组段子手",
+          "detail": "全场笑点我来接，一口冰爽气泡配火锅才够痛快！",
+          "brief": "我来接梗，冰气泡负责解辣",
+          "taste": {
+            "crisp": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "smile",
+          "title": "跟左右两边低声唠家常",
+          "detail": "不抢麦也不冷场，小口抿着酸甜果饮慢慢涮肉。",
+          "brief": "慢慢涮肉，小口抿果饮",
+          "taste": {
+            "fruity": 2,
+            "sour": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "cheers",
+          "title": "顺手帮大家分菜、接话捧场",
+          "detail": "享受热热闹闹的烟火气，点杯焦香解辣的边吃边笑。",
+          "brief": "边吃边笑，我也乐在其中",
+          "taste": {
+            "roast": 2,
+            "crisp": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "moon",
+          "title": "埋头专心涮我的毛肚和鸭血",
+          "detail": "偶尔微笑举下杯，内心只想安安静静吃顿好饭。",
+          "brief": "偶尔举个杯，别煮老了",
+          "taste": {
+            "rich": 2,
+            "roast": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "milktea",
+      "axis": 1,
+      "art": "bakery",
+      "scene": "下午茶 · 点单瞬间",
+      "prompt": "平时点奶茶或咖啡，哪种新品最容易让你立刻下单？",
+      "options": [
+        {
+          "weight": 3,
+          "icon": "check",
+          "title": "经典升级版：更醇、更冰、更清爽",
+          "detail": "熟悉的茶底或拿铁做到极致，闭眼喝都不会错。",
+          "brief": "熟悉的茶底也能喝出惊喜",
+          "taste": {
+            "crisp": 2,
+            "roast": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "compass",
+          "title": "脑洞跨界款：话梅美式或芭乐气泡",
+          "detail": "名字越像黑暗料理越想尝，万一打开新世界大门呢！",
+          "brief": "万一这杯打开了新世界呢",
+          "taste": {
+            "sour": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "toast",
+          "title": "看得见真材实料的烤坚果、黑糖",
+          "detail": "浓厚踏实的焦糖谷物香，一口下去就知道用料扎实。",
+          "brief": "焦糖谷物香骗不了舌头",
+          "taste": {
+            "roast": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "flower",
+          "title": "季节限定花果香：桂花、白桃、柑橘",
+          "detail": "喜欢那种轻盈跳脱的香气，喝完嘴里像留着一阵风。",
+          "brief": "轻轻一口，嘴里像留着风",
+          "taste": {
+            "fruity": 2,
+            "hoppy": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "axis": 2,
+      "art": "fridge",
+      "scene": "超市 · 货架扫货",
+      "prompt": "逛超市路过冰柜，两瓶从没喝过的摆在一起，你怎么二选一？",
+      "options": [
+        {
+          "weight": -3,
+          "icon": "flower",
+          "title": "颜值即正义，酒标好看就带回家",
+          "detail": "配色温柔、插画可爱的摆在桌上，心情都能好一半。",
+          "brief": "插画可爱，摆着就心情好",
+          "taste": {
+            "fruity": 2,
+            "sour": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "chart",
+          "title": "翻转瓶身对比配料表和产地日期",
+          "detail": "配料越干净、日期越新鲜，性价比一眼就能算明白。",
+          "brief": "配料简单，日期也得新鲜",
+          "taste": {
+            "crisp": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "smile",
+          "title": "看哪瓶听起来更像今天想要的感觉",
+          "detail": "今天想轻松点，顺口解腻的那瓶感觉更适合陪我。",
+          "brief": "今天就想轻松一点",
+          "taste": {
+            "crisp": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "book",
+          "title": "悄悄搜一下大家对口感的真实评价",
+          "detail": "确认一下到底偏苦还是偏醇厚，避免花冤枉钱。",
+          "brief": "先问大家偏苦还是偏醇厚",
+          "taste": {
+            "roast": 2,
+            "rich": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "ice",
+      "axis": 3,
+      "art": "first",
+      "scene": "喝法 · 冰镇仪式",
+      "prompt": "买了一罐冰饮料或小酒回家，你对“怎么喝”有多讲究？",
+      "options": [
+        {
+          "weight": 3,
+          "icon": "check",
+          "title": "提前冰好专用杯，倒出刚好两指泡沫",
+          "detail": "温度和杯型到位了，清爽和香气才能发挥十成十。",
+          "brief": "杯型和温度都不能马虎",
+          "taste": {
+            "crisp": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "shuffle",
+          "title": "拉环一扯直接对瓶吹，怎么爽怎么来",
+          "detail": "边走边喝、随时加冰块，讲究太多反而少了自由感！",
+          "brief": "想加冰就加，不用讲究",
+          "taste": {
+            "fruity": 2,
+            "sour": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "toast",
+          "title": "配好小零食再开罐，绝不草率开喝",
+          "detail": "让醇厚烘焙香和下酒小菜同步上场，仪式感刚刚好。",
+          "brief": "烘焙香和小菜一起上桌",
+          "taste": {
+            "roast": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "smile",
+          "title": "看今天心情，有时认真倒杯有时随手喝",
+          "detail": "兴致来了会加片柠檬搞混搭，累了就直接开喝。",
+          "brief": "有兴致就切片柠檬",
+          "taste": {
+            "sour": 2,
+            "crisp": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "ktv",
+      "axis": 0,
+      "art": "record",
+      "scene": "KTV · 下半场",
+      "prompt": "聚会转场去 KTV，包厢里合唱声震天响，你的真实状态是？",
+      "options": [
+        {
+          "weight": -3,
+          "icon": "headphones",
+          "title": "缩在沙发最边上刷手机当观众",
+          "detail": "点杯温润醇厚的慢慢喝，数着还有多久能回家。",
+          "brief": "慢慢喝，悄悄看时间",
+          "taste": {
+            "rich": 2,
+            "roast": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "cheers",
+          "title": "帮大家倒饮料、顺便跟唱副歌",
+          "detail": "不算麦霸但挺享受热闹，冰凉爽口的随时续上。",
+          "brief": "冰饮管够，副歌一定跟上",
+          "taste": {
+            "crisp": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "cloud",
+          "title": "躲去走廊或小角落透气聊天",
+          "detail": "找个同样想清静的朋友，分一杯清爽微酸的歇歇耳朵。",
+          "brief": "找个同伴一起歇歇耳朵",
+          "taste": {
+            "sour": 2,
+            "crisp": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "users",
+          "title": "连点五首嗨歌带动全场大合唱",
+          "detail": "嗓子哑了来一口微苦回甘的，今晚不嗨到两点不算完！",
+          "brief": "一口回甘，接着唱",
+          "taste": {
+            "hoppy": 2,
+            "fruity": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "summer",
+      "axis": 1,
+      "art": "picnic",
+      "scene": "盛夏 · 满头大汗",
+      "prompt": "三十八度的夏天刚冲进空调房，第一口冰饮你最想要什么体感？",
+      "options": [
+        {
+          "weight": -1,
+          "icon": "lemon",
+          "title": "冰爽里带一缕清晰的西柚微苦",
+          "detail": "先解暑再留香，后调回甘比单纯解渴更有层次。",
+          "brief": "暑气退了，舌尖还留着香",
+          "taste": {
+            "hoppy": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "wind",
+          "title": "一口透心凉、干脆不粘嘴",
+          "detail": "气泡直接冲到天灵盖，别整太复杂，痛快最重要！",
+          "brief": "气泡冲上来，痛快就够了",
+          "taste": {
+            "crisp": 2,
+            "sour": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "sun",
+          "title": "像咬破一颗冰镇酸梅或青苹果",
+          "detail": "酸甜激灵一下唤醒味蕾，瞬间脑补出海风和蝉鸣。",
+          "brief": "一口酸甜就想起蝉鸣",
+          "taste": {
+            "sour": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "wheat",
+          "title": "柔和顺口、带着熟悉麦香的冰镇感",
+          "detail": "不刺激胃也不齁甜，大口喝下去浑身都舒坦。",
+          "brief": "凉得舒服，不涩也不腻",
+          "taste": {
+            "rich": 2,
+            "crisp": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "axis": 2,
+      "art": "menu",
+      "scene": "探店 · 网红拔草",
+      "prompt": "网上吹爆的一款神仙饮品，你买来喝完觉得也就那样，你会？",
+      "options": [
+        {
+          "weight": 3,
+          "icon": "chart",
+          "title": "冷静分析：香精感太重，甜酸失衡",
+          "detail": "给它客观打个及格分，顺手把避坑点记下来。",
+          "brief": "打个及格分，顺手记个雷",
+          "taste": {
+            "sour": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "heart",
+          "title": "“算啦，就当买个好心情和拍照道具”",
+          "detail": "店里灯光挺好看、和朋友聊得也开心，不亏！",
+          "brief": "灯光好看，朋友也聊得投机",
+          "taste": {
+            "fruity": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "book",
+          "title": "反思是不是温度不对或配餐没搭好",
+          "detail": "觉得或许冰透一点、换个清爽吃法味道会好些。",
+          "brief": "也许再冰一会儿就好喝了",
+          "taste": {
+            "crisp": 2,
+            "roast": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "smile",
+          "title": "笑着跟朋友吐槽一句“咱俩被种草骗了”",
+          "detail": "吐槽本身就挺好玩，赶紧换杯顺口的焦香款安慰一下。",
+          "brief": "笑完换杯焦香的安慰自己",
+          "taste": {
+            "roast": 2,
+            "rich": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "axis": 3,
+      "art": "invite",
+      "scene": "周五 · 临时起意",
+      "prompt": "原本计划好周五早睡，朋友晚上九点突然问“出来喝一杯吗”？",
+      "options": [
+        {
+          "weight": -3,
+          "icon": "shuffle",
+          "title": "五分钟换鞋出门，计划就是用来打破的！",
+          "detail": "说走就走的微醺最快乐，今晚冲着新鲜果香去。",
+          "brief": "说走就走，奔着新鲜果香去",
+          "taste": {
+            "fruity": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "check",
+          "title": "果断婉拒，顺手把局约到明晚七点",
+          "detail": "今晚的早睡安排不能乱，明天留足时间慢慢喝清爽的。",
+          "brief": "今晚得早睡，明天慢慢聊",
+          "taste": {
+            "crisp": 2,
+            "roast": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "book",
+          "title": "看看明天有没有早事，能准点回家就去",
+          "detail": "心里算好十一点前撤退，喝一杯温润醇厚的刚好助眠。",
+          "brief": "先算好几点该回家",
+          "taste": {
+            "rich": 2,
+            "roast": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "cheers",
+          "title": "犹豫三秒：“离我近吗？有好吃的我就来！”",
+          "detail": "带点随性又留点底线，酸甜解腻的宵夜局实在难拒绝。",
+          "brief": "酸甜解腻的夜宵最难拒绝",
+          "taste": {
+            "sour": 2,
+            "crisp": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "friday",
+      "axis": 0,
+      "art": "night",
+      "scene": "周五 · 终于下班",
+      "prompt": "熬完最累的一周，周五晚上八点，哪种方式最让你回血？",
+      "options": [
+        {
+          "weight": -1,
+          "icon": "heart",
+          "title": "约一个最懂我的老友安静吃顿饭",
+          "detail": "不用端着社交，点两杯果香顺口的吐槽完就舒坦。",
+          "brief": "点杯果味的，好好吐个槽",
+          "taste": {
+            "fruity": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "users",
+          "title": "群里吼一声：今晚有局的报数！",
+          "detail": "人越多越解压，冰饮撞杯的声音就是周末的发令枪。",
+          "brief": "碰杯声就是周末的发令枪",
+          "taste": {
+            "crisp": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "moon",
+          "title": "手机静音，回家开灯独享小确幸",
+          "detail": "烤点小零食配一杯烘焙醇香，彻底消失到明天中午。",
+          "brief": "烤点零食，消失到明天",
+          "taste": {
+            "roast": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "sun",
+          "title": "去街角小店凑个两三人的小局",
+          "detail": "见见熟悉的面孔，来口酸甜冒泡的切换成放假模式。",
+          "brief": "一口酸甜，切到放假模式",
+          "taste": {
+            "sour": 2,
+            "crisp": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "snack",
+      "axis": 1,
+      "art": "fridge",
+      "scene": "追剧 · 深夜嘴馋",
+      "prompt": "深夜窝沙发追剧，哪一组“吃喝搭子”最让你忍不住想试试？",
+      "options": [
+        {
+          "weight": -3,
+          "icon": "shuffle",
+          "title": "芝士蛋糕配一杯微酸果香饮",
+          "detail": "甜腻遇上灵动果酸，这种意想不到的碰撞太迷人了。",
+          "brief": "果酸刚好切开奶油的甜",
+          "taste": {
+            "sour": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "toast",
+          "title": "咸酥花生配浓香微苦的深色饮品",
+          "detail": "老派下酒菜的黄金组合，越嚼越香、越喝越上头。",
+          "brief": "越嚼越香，老搭档最合拍",
+          "taste": {
+            "roast": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "flame",
+          "title": "刚炸好的脆鸡配冰镇爽口气泡",
+          "detail": "咔嚓一口脆皮、吨吨一口冰爽，快乐简单又直接！",
+          "brief": "脆皮咔嚓，冰气泡接上",
+          "taste": {
+            "crisp": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "cloud",
+          "title": "麻辣鸭脖配带点蜜桃甜香的冷饮",
+          "detail": "想试试甜美果香能不能和香辣打成一场绝妙配合。",
+          "brief": "想看蜜桃能不能驯服辣味",
+          "taste": {
+            "fruity": 2,
+            "rich": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "recommend",
+      "axis": 2,
+      "art": "invite",
+      "scene": "求助 · 帮友挑饮",
+      "prompt": "平时不太喝酒的朋友让你帮忙选一瓶，你第一步会问什么？",
+      "options": [
+        {
+          "weight": 3,
+          "icon": "chart",
+          "title": "“平时喝黑咖还是甜奶茶？能接受微苦吗？”",
+          "detail": "先用日常味觉标尺做排除法，精准锁定最稳的区间。",
+          "brief": "用熟悉的味道做排除法",
+          "taste": {
+            "hoppy": 2,
+            "crisp": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "heart",
+          "title": "“你今晚想微醺放松，还是想开心庆祝？”",
+          "detail": "先懂他的情绪需求，再挑一杯氛围最合拍的果香小酒。",
+          "brief": "先问心情，再选果香",
+          "taste": {
+            "fruity": 2,
+            "sour": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "check",
+          "title": "“今晚吃什么菜？重油重辣还是清淡？”",
+          "detail": "饮品得为餐桌服务，按配菜逻辑挑绝不会出错。",
+          "brief": "这一杯得给桌上的菜帮忙",
+          "taste": {
+            "crisp": 2,
+            "roast": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "smile",
+          "title": "“别有压力，先尝一口我这杯柔和的！”",
+          "detail": "怕他紧张踩雷，先从绵密温和、零负担的入门款带起。",
+          "brief": "从温和绵密的味道开始",
+          "taste": {
+            "rich": 2,
+            "fruity": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "stock",
+      "axis": 3,
+      "art": "fridge",
+      "scene": "冰箱 · 囤货画风",
+      "prompt": "打开你家冰箱门，放饮料的那一格大概率是什么画面？",
+      "options": [
+        {
+          "weight": 3,
+          "icon": "check",
+          "title": "整箱常喝款排排站，快见底就提前补货",
+          "detail": "雷打不动的清爽口粮，随时伸手就能拿到最安心。",
+          "brief": "一伸手就有，特别安心",
+          "taste": {
+            "crisp": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "compass",
+          "title": "一半常备款，一半最近猎奇囤的稀奇瓶子",
+          "detail": "稳妥和新鲜感各占一半，焦香和果味换着翻牌子。",
+          "brief": "焦香和果味换着来",
+          "taste": {
+            "roast": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "shuffle",
+          "title": "全是不重样的孤品，连我自己都忘了哪买的",
+          "detail": "每次开冰箱都像抽卡，酸甜苦醇全看今天摸到谁！",
+          "brief": "开冰箱像抽卡，全看手气",
+          "taste": {
+            "sour": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "wheat",
+          "title": "按清爽和浓厚分好区，贴心留了待客位",
+          "detail": "朋友来家里做客，绵密顺口的和清淡解腻的都有着落。",
+          "brief": "来客人也能各取所好",
+          "taste": {
+            "rich": 2,
+            "crisp": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "barseat",
+      "axis": 0,
+      "art": "first",
+      "scene": "小馆 · 推门选座",
+      "prompt": "走进一家氛围很舒服的街边小馆，哪张座位最吸引你？",
+      "options": [
+        {
+          "weight": 1,
+          "icon": "smile",
+          "title": "吧台中间，能顺便和调饮师聊两句",
+          "detail": "看他摇杯做饮品挺有意思，顺口问问哪杯微苦最特别。",
+          "brief": "问问调饮师哪杯微苦最特别",
+          "taste": {
+            "hoppy": 2,
+            "crisp": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "headphones",
+          "title": "靠窗最里头的双人小角落",
+          "detail": "背对人群看着街景发呆，点杯焦香醇厚的独处一小时。",
+          "brief": "看街景，慢慢喝完这一杯",
+          "taste": {
+            "roast": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "cheers",
+          "title": "最热闹的户外大长桌",
+          "detail": "吹着晚风看人来人往，随时能和拼桌的路人聊成朋友。",
+          "brief": "拼桌也能聊成朋友",
+          "taste": {
+            "crisp": 2,
+            "sour": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "book",
+          "title": "灯光偏暗、有绿植隔开的卡座",
+          "detail": "半私密最有安全感，慢慢品一杯果香饮品松弛神经。",
+          "brief": "有自己的小角落最自在",
+          "taste": {
+            "fruity": 2,
+            "rich": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "describe",
+      "axis": 1,
+      "art": "first",
+      "scene": "夸夸 · 安利时刻",
+      "prompt": "喝到一杯超喜欢的饮品，你跟朋友安利时会怎么夸？",
+      "options": [
+        {
+          "weight": 3,
+          "icon": "bubble",
+          "title": "“超冰超爽、一点不涩、贼解腻！”",
+          "detail": "直接说清楚口感好在哪，听完就能明白值不值得买。",
+          "brief": "好在哪，一句就能听懂",
+          "taste": {
+            "crisp": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "flower",
+          "title": "“喝完像穿着白衬衫坐在海边吹风”",
+          "detail": "味道说不清，但那个氛围画面我已经替你铺好了！",
+          "brief": "很难形容，干脆给他个画面",
+          "taste": {
+            "fruity": 2,
+            "sour": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "lemon",
+          "title": "“闻着像剥开大橙子，尾调带点松木香”",
+          "detail": "爱把味道拆成各种植物和水果联想，边闻边猜超好玩。",
+          "brief": "边闻边猜，越猜越好玩",
+          "taste": {
+            "hoppy": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "wheat",
+          "title": "“泡沫特别绵密，咽下去满嘴焦糖面包香”",
+          "detail": "用大家熟悉的烘焙食物打比方，实在又好懂。",
+          "brief": "拿熟悉的烤面包打个比方",
+          "taste": {
+            "roast": 2,
+            "rich": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "axis": 2,
+      "art": "gift",
+      "scene": "消费 · 值与不值",
+      "prompt": "两杯看起来差不多的饮品，一杯 28 元、一杯 68 元，什么能说服你买贵的？",
+      "options": [
+        {
+          "weight": 1,
+          "icon": "book",
+          "title": "原料工艺确实更考究，风味层次拉满",
+          "detail": "喝一口就能尝出焦香和回甘的差距，贵得明明白白。",
+          "brief": "一入口就能尝出工艺差别",
+          "taste": {
+            "roast": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "moon",
+          "title": "纪念日或奖励自己，就想来点仪式感",
+          "detail": "哪怕贵一点，只要那一刻觉得被好好宠爱了就值！",
+          "brief": "这一刻值得好好宠自己",
+          "taste": {
+            "fruity": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "check",
+          "title": "稀缺新鲜批次，或者别处喝不到的风味",
+          "detail": "衡量一下稀缺度和真实口碑，性价比合理才会掏钱。",
+          "brief": "先看看有多少人真心推荐",
+          "taste": {
+            "hoppy": 2,
+            "sour": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "cheers",
+          "title": "店里气氛太赞、朋友正好都想试试",
+          "detail": "大家一起分着尝鲜的快乐，本来就比差价更珍贵。",
+          "brief": "一起分着尝鲜才好玩",
+          "taste": {
+            "crisp": 2,
+            "sour": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "second",
+      "axis": 3,
+      "art": "finish",
+      "scene": "续杯 · 第二轮",
+      "prompt": "第一杯刚刚见底，微醺正舒服，第二杯你打算怎么点？",
+      "options": [
+        {
+          "weight": 1,
+          "icon": "wheat",
+          "title": "按节奏稍微加深一点点风味",
+          "detail": "刚喝完清爽的，第二杯换个焦香醇厚的刚刚好接上。",
+          "brief": "从清爽慢慢过渡到醇厚",
+          "taste": {
+            "roast": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "shuffle",
+          "title": "跨度拉满！刚喝甜的这杯就来个狠酸的",
+          "detail": "每一杯都要截然不同，反差越大今晚越值回票价！",
+          "brief": "下一杯最好完全不同",
+          "taste": {
+            "sour": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "check",
+          "title": "再来一模一样的一杯，好喝就别折腾",
+          "detail": "已经验证过超对味，稳稳续杯绝不冒险踩雷。",
+          "brief": "已经对味了，就不冒险",
+          "taste": {
+            "crisp": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "flower",
+          "title": "问邻桌那杯好看的是啥，顺手也来一杯",
+          "detail": "跟着现场灵感走，说不定顺手就遇到今晚最佳果香。",
+          "brief": "灵感就在隔壁那一桌",
+          "taste": {
+            "fruity": 2,
+            "rich": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "dropin",
+      "axis": 0,
+      "art": "gift",
+      "scene": "宅家 · 临时敲门",
+      "prompt": "周末正瘫在沙发上，朋友提着烤串突然说“到你楼下了”，你第一反应是？",
+      "options": [
+        {
+          "weight": 3,
+          "icon": "flame",
+          "title": "太棒了！再多喊两个朋友凑一桌",
+          "detail": "立刻从冰箱抱出全套冰饮，居家夜市马上开张！",
+          "brief": "搬出冰饮，家里秒变夜市",
+          "taste": {
+            "crisp": 2,
+            "sour": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "moon",
+          "title": "嘴上说快上来，内心电量瞬间报警",
+          "detail": "赶紧收拾客厅，盼着吃完这顿能早点恢复独处清静。",
+          "brief": "手在收拾，心在倒数",
+          "taste": {
+            "roast": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "sandwich",
+          "title": "有点意外，但就咱们俩还挺自在",
+          "detail": "倒两杯绵密顺口的，边看老电影边慢慢啃串。",
+          "brief": "开部老电影，慢慢啃串",
+          "taste": {
+            "rich": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "cheers",
+          "title": "刚好我也饿了，进来边吃边聊！",
+          "detail": "顺手开罐带点柚子微苦的解腻，聊两小时正好散场。",
+          "brief": "来杯柚香的，聊到吃完",
+          "taste": {
+            "hoppy": 2,
+            "fruity": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "fruit",
+      "axis": 1,
+      "art": "picnic",
+      "scene": "集市 · 路过果摊",
+      "prompt": "逛集市路过水果和香料摊，哪种气味飘过来最能瞬间勾住你？",
+      "options": [
+        {
+          "weight": 1,
+          "icon": "wheat",
+          "title": "旁边炒货店飘来的烤板栗与麦香",
+          "detail": "暖烘烘的烟火气最踏实，一闻就觉得安心又治愈。",
+          "brief": "暖烘烘的烟火气真踏实",
+          "taste": {
+            "roast": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "lemon",
+          "title": "刚切开的百香果、青柚和薄荷叶",
+          "detail": "明亮活泼的果香带点清冽草木感，瞬间提神醒脑。",
+          "brief": "果香里透着清凉的草木气",
+          "taste": {
+            "fruity": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "wind",
+          "title": "冰块里镇着的鲜切青柠与西瓜",
+          "detail": "干净清爽、直截了当的夏日气息，闻着就解渴。",
+          "brief": "夏天的味道，闻着就解渴",
+          "taste": {
+            "crisp": 2,
+            "sour": 1
+          }
+        },
+        {
+          "weight": -3,
+          "icon": "compass",
+          "title": "混着老木盒、话梅干和野生浆果的奇香",
+          "detail": "越是说不上来像什么的神秘气味，越想凑近闻个明白。",
+          "brief": "越说不清，越想凑近闻闻",
+          "taste": {
+            "sour": 2,
+            "rich": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "vibe",
+      "axis": 2,
+      "art": "night",
+      "scene": "情绪 · 加班归来",
+      "prompt": "刚应付完一件让人头大的糟心事，今晚这杯怎么选才算对得起自己？",
+      "options": [
+        {
+          "weight": -3,
+          "icon": "heart",
+          "title": "来杯香气治愈、一口就想叹气的温柔款",
+          "detail": "果香和绵密泡沫把我包起来，委屈统统退散！",
+          "brief": "让绵密的泡沫把我包住",
+          "taste": {
+            "fruity": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "wind",
+          "title": "来杯冰镇杀口、清清爽爽提神的",
+          "detail": "物理降温让脑子重启，烦心事别带进明天的效率里。",
+          "brief": "一口降温，让脑子重启",
+          "taste": {
+            "crisp": 2,
+            "hoppy": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "moon",
+          "title": "挑一杯有故事感、能陪我发呆的醇厚款",
+          "detail": "慢慢喝着黑巧焦糖香，听首歌把坏情绪一点点消化掉。",
+          "brief": "听首歌，配点黑巧焦糖香",
+          "taste": {
+            "roast": 2,
+            "rich": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "chart",
+          "title": "理性复盘一下，顺便挑款酸爽解乏的",
+          "detail": "把明天的方案列好，用明亮的酸甜味给自己画个句号。",
+          "brief": "列好计划，用酸甜收个尾",
+          "taste": {
+            "sour": 2,
+            "crisp": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "travelbuy",
+      "axis": 3,
+      "art": "journey",
+      "scene": "旅途 · 带回味道",
+      "prompt": "旅游最后一天在特产店看到一墙当地特色小瓶，你会怎么买？",
+      "options": [
+        {
+          "weight": -3,
+          "icon": "compass",
+          "title": "凭直觉抓几瓶名字最奇特的塞进箱子",
+          "detail": "不管能不能喝惯，把酸爽和新奇果香打包回家再说！",
+          "brief": "把没见过的果香带回家",
+          "taste": {
+            "sour": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": 3,
+          "icon": "check",
+          "title": "按清单精准买齐口碑前三，算好行李重量",
+          "detail": "经典清爽款和焦香代表各带一瓶，绝不超重不冲动。",
+          "brief": "清爽和焦香各选一瓶",
+          "taste": {
+            "crisp": 2,
+            "roast": 1
+          }
+        },
+        {
+          "weight": -1,
+          "icon": "smile",
+          "title": "先现场试喝一口，喜欢哪瓶临时加购",
+          "detail": "计划赶不上味蕾心动，遇到惊艳的微苦果香立刻拿下。",
+          "brief": "遇到惊艳的微苦果香再买",
+          "taste": {
+            "hoppy": 2,
+            "fruity": 1
+          }
+        },
+        {
+          "weight": 1,
+          "icon": "book",
+          "title": "挑一套礼盒装，自己和朋友的份一次搞定",
+          "detail": "省心体面又整齐，醇厚顺口的大多数人都能接受。",
+          "brief": "自己一份，朋友一份",
+          "taste": {
+            "rich": 2,
+            "roast": 1
+          }
+        }
+      ]
+    }
+  ],
+  "personalities": [
+    {
+      "code": "INTJ",
+      "group": "分析家",
+      "groupId": "NT",
+      "title": "参数冷链品控官",
+      "tagline": "新鲜度这件事，我先看罐底再谈缘分。",
+      "drinkingPersona": "你会把产地、日期和冷藏条件串成一条线。先用清晰的草本苦韵校准味觉，再顺着酒花寻找新鲜的柑橘和松针。",
+      "bestMatch": {
+        "code": "ENFP",
+        "reason": "你把好批次挑出来，对方负责把“柑橘酯香”翻译成一整座果园。"
+      },
+      "avoidStyle": "避开存放经历不明的高价浑浊 IPA。先问冷藏条件，选新鲜的小罐。",
+      "recommendedBrands": [
+        "urquell",
+        "sierra",
+        "tree-house"
+      ],
+      "reasons": [
+        "用萨兹的干净苦韵建立一个稳定参照。",
+        "对照罐装日期，找松针和橘皮的分界。",
+        "状态好的 Julius 值得拆解它柔润的果汁感。"
+      ],
+      "motif": "compass",
+      "color": "#D2B7FB",
+      "ink": "#382A50",
+      "foil": "#E7BD77"
+    },
+    {
+      "code": "INTP",
+      "group": "分析家",
+      "groupId": "NT",
+      "title": "酒花变量研究员",
+      "tagline": "我的下酒菜，是一组对照实验。",
+      "drinkingPersona": "你能对一个问题琢磨很久。为什么同样是果香，一杯来自酒花，另一杯却像苹果和湿木头？小份横向对比最让你好奇。",
+      "bestMatch": {
+        "code": "ESFJ",
+        "reason": "对方会端来一盘正好能验证你配餐猜想的热菜，也会提醒你先闻香。"
+      },
+      "avoidStyle": "名字带水果不代表甜。选传统贵兹前看清酿法，先尝小份确认酸度。",
+      "recommendedBrands": [
+        "paulaner",
+        "master-gao",
+        "cantillon"
+      ],
+      "reasons": [
+        "从酵母带来的香蕉和丁香开始辨香。",
+        "换到柑橘酒花，看看苦尾如何改变果香。",
+        "用干草、青苹果和桶香研究自然发酵。"
+      ],
+      "motif": "hop",
+      "color": "#C4B0F6",
+      "ink": "#382A50",
+      "foil": "#E7BD77"
+    },
+    {
+      "code": "ENTJ",
+      "group": "分析家",
+      "groupId": "NT",
+      "title": "酒单总策展人",
+      "tagline": "你们负责报口味，我负责让整桌都满意。",
+      "drinkingPersona": "你能从一长排酒头里迅速挑出聚餐的主线。先用清爽款配前菜，再给重口味留出有骨架的烘烤香。",
+      "bestMatch": {
+        "code": "ISFP",
+        "reason": "你擅长安排顺序，对方能发现最容易被忽略的柔和尾韵。"
+      },
+      "avoidStyle": "全桌只点高苦双倍 IPA 容易盖住菜味。安排一款清淡拉格，先征求口味。",
+      "recommendedBrands": [
+        "sapporo",
+        "great-leap",
+        "rochefort"
+      ],
+      "reasons": [
+        "清脆谷物感让前菜和海鲜都有位置。",
+        "蜂蜜与花椒能给烤物带来一个话题。",
+        "用小杯和黑巧克力，把深色麦芽留到甜点。"
+      ],
+      "motif": "barrel",
+      "color": "#C9B4EE",
+      "ink": "#382A50",
+      "foil": "#E7BD77"
+    },
+    {
+      "code": "ENTP",
+      "group": "分析家",
+      "groupId": "NT",
+      "title": "盲品反转辩手",
+      "tagline": "你说酸得皱眉，我说这杯配锅贴正好。",
+      "drinkingPersona": "你善于把新口味变成一桌人的小实验。辛香、树脂和自然酸都能聊，最开心的是同一杯酒冒出两种解释。",
+      "bestMatch": {
+        "code": "ISTJ",
+        "reason": "对方能把你一闪而过的奇妙搭配记下来，下一次还能原样复现。"
+      },
+      "avoidStyle": "别把堆满香精和糖浆的甜酸款当成传统酸啤。先读背标，再找自然酸的层次。",
+      "recommendedBrands": [
+        "urquell",
+        "great-leap",
+        "fonteinen"
+      ],
+      "reasons": [
+        "一杯经典苦味拉格，正好拿来做盲品基准。",
+        "让大家猜一猜柑橘气息和麻感从哪来。",
+        "酸苹果与谷物的反差，足够聊完一顿晚饭。"
+      ],
+      "motif": "apple",
+      "color": "#DABDF8",
+      "ink": "#382A50",
+      "foil": "#E7BD77"
+    },
+    {
+      "code": "INFJ",
+      "group": "外交家",
+      "groupId": "NF",
+      "title": "余韵收藏家",
+      "tagline": "有些味道，等安静下来才听得清。",
+      "drinkingPersona": "比起热闹的举杯时刻，你更珍惜一次细致的交谈。偏爱不急着散去的果香和麦香，喜欢在杯温变化中找到第二层味道。",
+      "bestMatch": {
+        "code": "ESTP",
+        "reason": "对方替你走到热闹的摊位前，你替对方留下收口那一点蜜香。"
+      },
+      "avoidStyle": "冰得发麻的重烘焙款会藏起细节。先少量倒杯，让它慢慢回温。",
+      "recommendedBrands": [
+        "kirin",
+        "weihenstephan",
+        "chimay"
+      ],
+      "reasons": [
+        "第一道麦汁的柔和甜感能衬出清淡小菜。",
+        "比较丁香与柔软香蕉香先后出现的时刻。",
+        "等杯温上来，焦糖和深色果干慢慢铺开。"
+      ],
+      "motif": "flower",
+      "color": "#99D7BE",
+      "ink": "#17463E",
+      "foil": "#E4BE73"
+    },
+    {
+      "code": "INFP",
+      "group": "外交家",
+      "groupId": "NF",
+      "title": "深夜修道院诗人",
+      "tagline": "我给这杯酒的评分是，像一场没下完的雨。",
+      "drinkingPersona": "你会记住灯光、音乐和酒杯边的一行泡沫。偏爱绵密口感和带故事的深色麦香，安静下来才能把余味写完整。",
+      "bestMatch": {
+        "code": "ENTJ",
+        "reason": "对方替你从长酒单里挑出线索，你给一款老酒起个让人记得住的名字。"
+      },
+      "avoidStyle": "超干高苦 IPA 可能打断甜点的温柔。想要绵软感，先找氮气泡沫或干果香。",
+      "recommendedBrands": [
+        "guinness",
+        "chimay",
+        "westvleteren"
+      ],
+      "reasons": [
+        "看米色泡层沉静下来，细闻烤大麦香。",
+        "把蓝帽的李干和焦糖留给安静的夜晚。",
+        "遇到可靠来源时，慢慢辨认无花果和烤面包边。"
+      ],
+      "motif": "moon",
+      "color": "#8FD5B0",
+      "ink": "#17463E",
+      "foil": "#E4BE73"
+    },
+    {
+      "code": "ENFJ",
+      "group": "外交家",
+      "groupId": "NF",
+      "title": "全桌气氛调香师",
+      "tagline": "我记得谁怕苦，也记得谁不爱被劝酒。",
+      "drinkingPersona": "你在意每个人是否自在。愿意用温和的小麦先打开话题，再按桌上人的反应介绍一点新鲜果香。",
+      "bestMatch": {
+        "code": "ISTP",
+        "reason": "一个读懂大家的表情，一个看准酒杯和温度，点单刚好省心。"
+      },
+      "avoidStyle": "重酸和强烈烟熏都容易让第一次尝试的人紧张。先让大家闻香，按意愿选小份。",
+      "recommendedBrands": [
+        "franziskaner",
+        "great-leap",
+        "goose"
+      ],
+      "reasons": [
+        "柔和的香蕉与橙皮香，让初次尝试也轻松。",
+        "让熟悉的花椒和陌生的艾尔搭上线。",
+        "用桃子和芒果气息试探大家对酒花的兴趣。"
+      ],
+      "motif": "sun",
+      "color": "#A2DCB2",
+      "ink": "#17463E",
+      "foil": "#E4BE73"
+    },
+    {
+      "code": "ENFP",
+      "group": "外交家",
+      "groupId": "NF",
+      "title": "热带果园暴风眼",
+      "tagline": "刚说好点老样子，隔壁飘来了一阵芒果香。",
+      "drinkingPersona": "你从一缕香气就能开启一场聊天。越是没见过的水果联想越容易让你停下，喜欢把新发现分给朋友闻。",
+      "bestMatch": {
+        "code": "INTJ",
+        "reason": "你负责寻找意外，对方会确认那罐满是果香的 IPA 还够不够新鲜。"
+      },
+      "avoidStyle": "别被果汁般的外观骗过。浓郁酒花也可能有高苦度，先看名称和酒精度再点。",
+      "recommendedBrands": [
+        "paulaner",
+        "goose",
+        "tree-house"
+      ],
+      "reasons": [
+        "熟香蕉的甜香，适合给聚会一个轻松开头。",
+        "把桃子、芒果和柑橘摆在同一张香气地图上。",
+        "鲜橙与软桃的柔和口感，留给真正喜欢果香的你。"
+      ],
+      "motif": "peach",
+      "color": "#78DAB1",
+      "ink": "#17463E",
+      "foil": "#E4BE73"
+    },
+    {
+      "code": "ISTJ",
+      "group": "守护者",
+      "groupId": "SJ",
+      "title": "麦芽档案管理员",
+      "tagline": "有人记纪念日，我连好喝那批的日期也记得。",
+      "drinkingPersona": "你熟悉杯子里该有的样子。喜欢麦芽、苦韵和泡沫边界分明，常把同一款不同批次的感受记在一起。",
+      "bestMatch": {
+        "code": "ENTP",
+        "reason": "你有一套稳定的味觉标尺，对方总能带来一个打破预期的样本。"
+      },
+      "avoidStyle": "临时拿不熟悉的桶陈酸啤配全桌菜风险不小。留一款经典皮尔森做参照。",
+      "recommendedBrands": [
+        "budvar",
+        "urquell",
+        "weihenstephan"
+      ],
+      "reasons": [
+        "新鲜面包般的甜香和干草尾韵十分好认。",
+        "同属捷克拉格，比较草本苦味如何收尾。",
+        "从经典小麦里寻找稳定清晰的酵母风味。"
+      ],
+      "motif": "book",
+      "color": "#A9CBEB",
+      "ink": "#203D56",
+      "foil": "#E8C886"
+    },
+    {
+      "code": "ISFJ",
+      "group": "守护者",
+      "groupId": "SJ",
+      "title": "家常菜黄金搭档",
+      "tagline": "冰箱里总有给你留的那一格。",
+      "drinkingPersona": "你记得家人爱吃的那道菜，也记得哪种味道会喧宾夺主。麦香细腻、轻苦、气泡温和的款式更容易被你留下。",
+      "bestMatch": {
+        "code": "ESFP",
+        "reason": "你准备熟悉的菜，对方带来清新的果香，家常晚饭也有小惊喜。"
+      },
+      "avoidStyle": "高苦树脂感配清蒸菜会抢鲜。挑熟悉的麦芽香，温度别低到喝不出味。",
+      "recommendedBrands": [
+        "kirin",
+        "franziskaner",
+        "murphy"
+      ],
+      "reasons": [
+        "搭一碗鳗鱼饭，麦香刚好托住酱汁。",
+        "小麦的柔滑感很适合家里的煎烤小菜。",
+        "奶油般的泡沫配蘑菇，焦糖香会更柔和。"
+      ],
+      "motif": "wheat",
+      "color": "#94CBED",
+      "ink": "#203D56",
+      "foil": "#E8C886"
+    },
+    {
+      "code": "ESTJ",
+      "group": "守护者",
+      "groupId": "SJ",
+      "title": "聚餐排档总管",
+      "tagline": "桌号我发了，冰柜第二层就是老位置。",
+      "drinkingPersona": "你习惯把菜和酒一起安排好。干爽的口感、清楚的配料和稳定的出品，比花哨的酒名更能赢得你的信任。",
+      "bestMatch": {
+        "code": "INFP",
+        "reason": "你让餐桌有条不紊，对方为平常的晚饭补上一点意想不到的香气。"
+      },
+      "avoidStyle": "高酒精深色强艾尔不适合当清淡的配菜拉格。按酒标选度数，按菜量挑规格。",
+      "recommendedBrands": [
+        "tsingtao",
+        "sapporo",
+        "urquell"
+      ],
+      "reasons": [
+        "经典淡拉格能衬托一桌不同火候的烤串。",
+        "简洁的谷物苦尾，搭盐烤鸡肉尤其利落。",
+        "让草本苦韵和烤猪颈肉来一次稳妥合作。"
+      ],
+      "motif": "toast",
+      "color": "#9EBDDE",
+      "ink": "#203D56",
+      "foil": "#E8C886"
+    },
+    {
+      "code": "ESFJ",
+      "group": "守护者",
+      "groupId": "SJ",
+      "title": "老友饭局粘合剂",
+      "tagline": "先问大家想吃什么，酒单自然就有答案。",
+      "drinkingPersona": "你会把怕苦的人和喜欢浓香的人都照顾到。熟悉的麦香是安全感，一小杯温和的果香又能让聚餐有新意。",
+      "bestMatch": {
+        "code": "INTP",
+        "reason": "你安排菜，对方解释香蕉香的来历，冷场的三分钟也有了话题。"
+      },
+      "avoidStyle": "别只凭漂亮的水果插画替大家点单。传统贵兹可能很酸，先问口味再分杯。",
+      "recommendedBrands": [
+        "tsingtao",
+        "paulaner",
+        "weihenstephan"
+      ],
+      "reasons": [
+        "淡淡麦甜搭配热炒，给桌上的菜留足空间。",
+        "松软泡沫和熟香蕉香，很适合朋友小聚。",
+        "细腻丁香与面包香让熟悉的味道更有层次。"
+      ],
+      "motif": "cloud",
+      "color": "#B0D1ED",
+      "ink": "#203D56",
+      "foil": "#E8C886"
+    },
+    {
+      "code": "ISTP",
+      "group": "探险家",
+      "groupId": "SP",
+      "title": "冷泡拆解师",
+      "tagline": "别急着给结论，让我先看看这层泡。",
+      "drinkingPersona": "你擅长用手边的东西做小实验。从出杯角度到泡沫触感，喜欢直接、干净又能摸清原理的风味。",
+      "bestMatch": {
+        "code": "ENFJ",
+        "reason": "对方愿意把你刚发现的冷知识讲给整桌人听，也能照顾到不同口味。"
+      },
+      "avoidStyle": "普通黑啤未必能做出氮气瀑布。想看细泡翻涌，先找 Draught 标识。",
+      "recommendedBrands": [
+        "asahi",
+        "guinness",
+        "master-gao"
+      ],
+      "reasons": [
+        "拿干净利落的收口当起点。",
+        "仔细看贴壁细泡和中间上升流。",
+        "换一款带树脂感的 IPA，分辨苦味与涩感。"
+      ],
+      "motif": "coffee",
+      "color": "#E6AD70",
+      "ink": "#542E1C",
+      "foil": "#DD935B"
+    },
+    {
+      "code": "ISFP",
+      "group": "探险家",
+      "groupId": "SP",
+      "title": "落日微醺摄影师",
+      "tagline": "杯子转十五度，晚霞就落进去了。",
+      "drinkingPersona": "你不急着为味道分类。杯壁上的水珠、金黄酒色和一点轻盈果酸，比背下一串参数更能唤起你的记忆。",
+      "bestMatch": {
+        "code": "ENTJ",
+        "reason": "对方迅速缩小范围，你能从两款相近的酒里挑出与此刻最搭的那杯。"
+      },
+      "avoidStyle": "浓烈的焦苦和炭烤味可能把清新的水果香盖住。挑浅色小麦或轻盈花香款。",
+      "recommendedBrands": [
+        "franziskaner",
+        "great-leap",
+        "lindemans"
+      ],
+      "reasons": [
+        "让蓬松的泡头和柔和橘香留在镜头里。",
+        "花椒带来的轻麻和蜂蜜香有不错的反差。",
+        "愿意尝酸时，用清脆的青苹果感配一份奶酪。"
+      ],
+      "motif": "citrus",
+      "color": "#F3BC78",
+      "ink": "#542E1C",
+      "foil": "#DD935B"
+    },
+    {
+      "code": "ESTP",
+      "group": "探险家",
+      "groupId": "SP",
+      "title": "冰镇撸串永动机",
+      "tagline": "串可以再等两分钟，酒得先冰上。",
+      "drinkingPersona": "你偏爱利落的第一口。看着烤架上的油花决定搭配，喜欢把脆爽气泡和略带苦韵的收口放在一起比较。",
+      "bestMatch": {
+        "code": "INFJ",
+        "reason": "你找到了下班后的宝藏摊位，对方记得哪一款能让孜然的香气更突出。"
+      },
+      "avoidStyle": "黏甜的高酒精双倍 IPA 配重辣容易抢味。先试清脆拉格，想加苦韵再点小杯。",
+      "recommendedBrands": [
+        "tsingtao",
+        "asahi",
+        "sierra"
+      ],
+      "reasons": [
+        "清淡麦香和羊肉串的焦边是老朋友。",
+        "换到炸鸡时，试试更干脆的收口。",
+        "想给五花肉添点变化，橘皮和松针香很合拍。"
+      ],
+      "motif": "fire",
+      "color": "#F9B458",
+      "ink": "#542E1C",
+      "foil": "#DD935B"
+    },
+    {
+      "code": "ESFP",
+      "group": "探险家",
+      "groupId": "SP",
+      "title": "露台派对点唱机",
+      "tagline": "这杯的前奏有气泡，副歌是橘子。",
+      "drinkingPersona": "你跟着现场的节奏选酒。爽快的气泡和容易分享的水果香特别对味，朋友一句“你闻闻这个”就能让你转身。",
+      "bestMatch": {
+        "code": "ISFJ",
+        "reason": "对方总带着能配上新风味的小菜，让你临时发起的野餐也像精心准备过。"
+      },
+      "avoidStyle": "高苦重烘烤风格可能压住水果和海鲜。先从清爽谷物香过渡到果香小麦。",
+      "recommendedBrands": [
+        "asahi",
+        "paulaner",
+        "goose"
+      ],
+      "reasons": [
+        "脆爽气泡适合配第一盘炸物。",
+        "奶油般泡头和熟果香，让露台多一点甜香。",
+        "轻柔的酒花苦味里，试着找出芒果和桃子。"
+      ],
+      "motif": "music",
+      "color": "#F5A56C",
+      "ink": "#542E1C",
+      "foil": "#DD935B"
+    }
+  ],
+  "flavorVectors": {
+    "urquell": [
+      5,
+      1,
+      3,
+      1,
+      0,
+      2
+    ],
+    "budvar": [
+      4,
+      1,
+      2,
+      2,
+      0,
+      3
+    ],
+    "asahi": [
+      5,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "sapporo": [
+      5,
+      1,
+      2,
+      1,
+      0,
+      1
+    ],
+    "kirin": [
+      4,
+      1,
+      1,
+      1,
+      0,
+      3
+    ],
+    "tsingtao": [
+      5,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "great-leap": [
+      3,
+      4,
+      2,
+      0,
+      1,
+      2
+    ],
+    "master-gao": [
+      2,
+      4,
+      5,
+      1,
+      0,
+      3
+    ],
+    "guinness": [
+      3,
+      0,
+      2,
+      5,
+      0,
+      4
+    ],
+    "murphy": [
+      2,
+      1,
+      1,
+      5,
+      0,
+      5
+    ],
+    "tree-house": [
+      2,
+      5,
+      3,
+      0,
+      0,
+      4
+    ],
+    "sierra": [
+      3,
+      5,
+      4,
+      0,
+      0,
+      3
+    ],
+    "goose": [
+      3,
+      5,
+      2,
+      0,
+      0,
+      3
+    ],
+    "rochefort": [
+      1,
+      3,
+      1,
+      4,
+      0,
+      5
+    ],
+    "chimay": [
+      1,
+      4,
+      1,
+      3,
+      0,
+      5
+    ],
+    "westvleteren": [
+      2,
+      4,
+      1,
+      4,
+      0,
+      5
+    ],
+    "paulaner": [
+      3,
+      4,
+      1,
+      1,
+      1,
+      4
+    ],
+    "franziskaner": [
+      3,
+      4,
+      1,
+      0,
+      1,
+      4
+    ],
+    "weihenstephan": [
+      4,
+      4,
+      1,
+      1,
+      1,
+      3
+    ],
+    "cantillon": [
+      4,
+      3,
+      0,
+      0,
+      5,
+      2
+    ],
+    "fonteinen": [
+      3,
+      4,
+      0,
+      1,
+      5,
+      3
+    ],
+    "lindemans": [
+      4,
+      3,
+      0,
+      1,
+      4,
+      2
+    ]
+  },
+  "occasions": [
+    {
+      "id": "grill",
+      "title": "烧烤聚会",
+      "icon": "flame",
+      "hint": "拉格配肉串，小麦配烤肠，酒花的苦尾留给重口味。",
+      "sets": [
+        [
+          "tsingtao",
+          "paulaner",
+          "urquell"
+        ],
+        [
+          "asahi",
+          "great-leap",
+          "master-gao"
+        ],
+        [
+          "kirin",
+          "sapporo",
+          "sierra"
+        ]
+      ]
+    },
+    {
+      "id": "solo",
+      "title": "下班独酌",
+      "icon": "moon",
+      "hint": "想清静就挑轻快的拉格，想慢下来就把黑啤倒进杯里，看细泡落下。",
+      "sets": [
+        [
+          "sapporo",
+          "guinness",
+          "budvar"
+        ],
+        [
+          "asahi",
+          "weihenstephan",
+          "murphy"
+        ],
+        [
+          "kirin",
+          "franziskaner",
+          "sierra"
+        ]
+      ]
+    },
+    {
+      "id": "date",
+      "title": "约会微醺",
+      "icon": "heart",
+      "hint": "优先选柔和、易配餐的风味。先点小杯交换尝味，酒精度以实物标签为准。",
+      "sets": [
+        [
+          "franziskaner",
+          "kirin",
+          "weihenstephan"
+        ],
+        [
+          "paulaner",
+          "great-leap",
+          "budvar"
+        ],
+        [
+          "tsingtao",
+          "murphy",
+          "sapporo"
+        ]
+      ]
+    },
+    {
+      "id": "discover",
+      "title": "随便逛逛",
+      "icon": "compass",
+      "hint": "把三种风格放在一起挑。点“换三款”继续发现馆藏，不会改动你的答题记录。",
+      "sets": [
+        [
+          "great-leap",
+          "lindemans",
+          "chimay"
+        ],
+        [
+          "goose",
+          "cantillon",
+          "rochefort"
+        ],
+        [
+          "tree-house",
+          "fonteinen",
+          "westvleteren"
+        ],
+        [
+          "master-gao",
+          "weihenstephan",
+          "guinness"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1601 @@
+@import './brewGame.css';
+:root {
+  --subnav: 60px;
+  --rail-top: calc(var(--bar) + var(--subnav));
+}
+.sub-gallery {
+  position: sticky;
+  top: var(--bar);
+  height: var(--subnav);
+  background: rgb(14 16 20 / 95%);
+  backdrop-filter: blur(17px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  z-index: 12;
+  border-bottom: 1px solid #ffffff0e;
+}
+.sub-gallery a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid transparent;
+  letter-spacing: 0.045em;
+  border-radius: 7px;
+  padding: 8px 18px;
+  color: #a5a5a6;
+  font-size: 14px;
+}
+.sub-gallery a[aria-current] {
+  background: #cf872217;
+  border-color: #dba55946;
+  color: var(--gold);
+}
+.sub-gallery a:hover {
+  color: #f4d99c;
+}
+.brew-hall .container-lab,
+.trend-hall .tavern {
+  min-height: calc(100svh - var(--rail-top));
+  --area: clamp(600px, calc(100svh - var(--rail-top)), 912px);
+}
+.brew-hall .deep-lines {
+  margin-top: 10px;
+}
+.brew-hall .deep-lines > div {
+  padding: 6px 0;
+}
+/* 同一幕里保留选址、设备、配方与开杯入口。卷动只切换操作步骤。 */
+.workshop {
+  --site-row: clamp(91px, 12.8svh, 120px);
+  --work-top: calc(var(--rail-top) + var(--site-row));
+  --height: calc(100svh - var(--work-top));
+  --brew-rule: #e6be7a36;
+  max-width: var(--max);
+  margin-inline: auto;
+  padding: 0 var(--gutter);
+}
+.brew-head,
+.brew-bench {
+  display: grid;
+  grid-template-columns: minmax(0, 50fr) minmax(0, 43fr);
+  column-gap: 7%;
+}
+.brew-bench {
+  align-items: start;
+}
+.brew-head {
+  z-index: 6;
+  position: sticky;
+  top: var(--rail-top);
+  align-items: center;
+  height: var(--site-row);
+  background: var(--color-coal);
+  border-bottom: 1px solid var(--brew-rule);
+}
+.brew-heading,
+.journal-open,
+.region-strip,
+.brew-sites p,
+.mini-turn,
+.seal-brew,
+.brew-recipe,
+.brew-clue,
+.brew-clue button,
+.brew-science summary {
+  display: flex;
+  align-items: center;
+}
+.brew-heading {
+  justify-content: space-between;
+  gap: 12px;
+}
+.brew-heading h1 {
+  font-size: clamp(26px, 2.3vw, 40px);
+  margin-top: 4px;
+  letter-spacing: 0.06em;
+}
+.journal-open {
+  gap: 8px;
+  border: 1px solid #d9af673d;
+  border-radius: 8px;
+  padding: 12px clamp(9px, 1vw, 20px);
+  font-size: clamp(12px, 0.95vw, 16px);
+  color: #e9d7b9;
+  background: #b97d2508;
+  white-space: nowrap;
+}
+.journal-open b {
+  font:
+    500 1.16em Georgia,
+    serif;
+  color: #f0bd74;
+  padding-left: 2px;
+}
+.journal-open svg,
+.brew-sites svg {
+  color: var(--gold);
+}
+.journal-open i {
+  height: 15px;
+  width: 1px;
+  margin: 0 4px;
+  background: var(--brew-rule);
+}
+.journal-open:hover,
+.brew-replicate:hover {
+  border-color: #e6b4699e;
+  background: #e5a03713;
+}
+.region-strip {
+  justify-content: space-between;
+  gap: 3px;
+}
+.region-strip button {
+  position: relative;
+  padding: 7px 0 9px;
+  font-size: clamp(13px, 1.05vw, 17px);
+  letter-spacing: 0.015em;
+  color: #c1bdb7;
+  white-space: nowrap;
+  line-height: 1.5;
+}
+.region-strip button:hover,
+.region-strip button[aria-pressed='true'] {
+  color: #ffca78;
+}
+.region-strip button[aria-pressed='true'] {
+  font-weight: 600;
+}
+.region-strip button:after {
+  content: '';
+  display: block;
+  position: absolute;
+  inset: auto 0 2px;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transition: transform 0.18s;
+}
+.region-strip button[aria-pressed='true']:after {
+  transform: scaleX(1);
+}
+.region-strip span + span {
+  display: none;
+}
+.brew-sites {
+  min-width: 0;
+}
+.brew-sites p {
+  color: var(--sub);
+  font-size: clamp(12px, 0.91vw, 15px);
+  line-height: 1.52;
+  margin-top: 6px;
+  gap: 6px;
+}
+.brew-sites strong {
+  font-weight: 500;
+  color: #e0c398;
+}
+.brew-mini {
+  position: sticky;
+  top: var(--work-top);
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  height: clamp(365px, var(--height), 1120px);
+  padding: clamp(8px, 1.45vh, 17px) 0 clamp(16px, 2.8vh, 36px);
+  isolation: isolate;
+  z-index: 3;
+}
+.mini-turn {
+  position: absolute;
+  left: 0;
+  bottom: 5%;
+  color: #a6a39f;
+  font-size: 12px;
+  gap: 6px;
+  pointer-events: none;
+}
+.brew-dock {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: clamp(10px, 1vw, 18px);
+  row-gap: 6px;
+  border-top: 1px solid var(--brew-rule);
+  padding-top: clamp(10px, 1.7vh, 22px);
+  margin-top: clamp(11px, 2.3vh, 25px);
+}
+.brew-sample {
+  width: 42px;
+  height: 59px;
+}
+.live-beer {
+  min-width: 0;
+}
+.live-beer span {
+  color: #c0ae94;
+  font-size: clamp(12px, 0.89vw, 14px);
+  line-height: 1.5;
+  letter-spacing: 0.045em;
+}
+.live-beer strong {
+  display: block;
+  color: #f9e6c7;
+  margin-top: 3px;
+  font-size: clamp(17px, 1.49vw, 25px);
+  letter-spacing: 0.025em;
+}
+.seal-brew {
+  font-size: clamp(14px, 1.12vw, 18px);
+  background: linear-gradient(106deg, #f5c472, #eba942);
+  border: 1px solid #ffc975;
+  border-radius: 8px;
+  color: #29190a;
+  font-weight: 650;
+  letter-spacing: 0.025em;
+  min-height: 48px;
+  gap: 9px;
+  padding: 12px clamp(15px, 1.9vw, 32px);
+  justify-content: center;
+  transition:
+    filter 0.18s,
+    transform 0.18s;
+  white-space: nowrap;
+}
+.seal-brew:enabled:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+}
+.seal-brew:enabled:active {
+  transform: scale(0.98);
+}
+.brew-recipe {
+  grid-column: 1/-1;
+  width: fit-content;
+  color: #bfb8ad;
+  font-size: clamp(12px, 0.954vw, 15px);
+  line-height: 1.6;
+  padding-block: 3px;
+  text-align: left;
+  gap: 7px;
+}
+.brew-recipe svg {
+  color: #d0a663;
+}
+.brew-recipe:hover,
+.brew-science summary:hover {
+  color: var(--gold);
+}
+.brew-recipe svg:last-child {
+  transform: rotate(180deg);
+}
+.mini-caption,
+.process-rail,
+.process-rail button,
+.process-rail span,
+.brew-index,
+.chapter-body h3,
+.brew-result h4,
+.next-step {
+  display: flex;
+  align-items: center;
+}
+.mini-machine {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  isolation: isolate;
+}
+.kiln-spots {
+  position: absolute;
+  inset: -8% -6%;
+  background: radial-gradient(ellipse at 52% 53%, #d9862636 0%, #96541c22 32%, transparent 62%);
+  pointer-events: none;
+  z-index: -2;
+}
+.mini-orbit {
+  position: absolute;
+  max-width: 96%;
+  max-height: min(90%, 42vw);
+  height: 91%;
+  aspect-ratio: 1;
+  top: 49%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 1px solid #daa65029;
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+.mini-orbit:before {
+  content: '';
+  position: absolute;
+  inset: 2%;
+  border-radius: 50%;
+  background: repeating-conic-gradient(#e4b56e59 0deg 0.18deg, transparent 0.2deg 3deg);
+  mask-image: radial-gradient(circle closest-side, transparent 97%, black 97.2%);
+}
+.mini-orbit:after {
+  content: '';
+  position: absolute;
+  top: -4px;
+  width: 7px;
+  height: 7px;
+  left: calc(50% - 3.5px);
+  background: #c39452;
+  transform: rotate(45deg);
+}
+.mini-screen {
+  position: absolute;
+  inset: -1.5% 1% 3%;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+}
+.mini-screen:active {
+  cursor: grabbing;
+}
+.mini-screen:focus-visible {
+  outline-offset: -2px;
+}
+.mini-reset {
+  position: absolute;
+  bottom: 8px;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--fine);
+  color: #a6a5a2;
+  background: #14151baa;
+}
+.mini-reset:hover {
+  color: var(--gold);
+}
+.mini-caption {
+  position: absolute;
+  top: 6%;
+  right: 0;
+  font-size: 13px;
+  color: #bdb7ab;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+  letter-spacing: 0.055em;
+  pointer-events: none;
+}
+.mini-caption strong {
+  font:
+    500 19px/1.25 Georgia,
+    'Microsoft YaHei',
+    serif;
+  color: var(--gold);
+  font-variant-numeric: lining-nums;
+}
+.process-rail {
+  position: relative;
+  justify-content: space-between;
+  gap: 9px;
+  margin-top: clamp(13px, 2.6vh, 32px);
+}
+.process-rail:before {
+  content: '';
+  position: absolute;
+  inset: 18px 9% auto;
+  height: 1px;
+  background: linear-gradient(90deg, #8f703f, #70635070);
+  z-index: -1;
+}
+.process-rail button {
+  flex-direction: column;
+  gap: 7px;
+  flex: 1;
+  letter-spacing: 0.08em;
+  font-size: 14px;
+  color: #b1ada7;
+}
+.process-rail span {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #494643;
+  border-radius: 50%;
+  justify-content: center;
+  background: #16171a;
+  color: #b5b0aa;
+  position: relative;
+}
+.process-rail .done span {
+  color: #d3a66b;
+  border-color: #946b36;
+}
+.process-rail button[aria-current],
+.process-rail button:hover {
+  color: var(--gold);
+}
+.process-rail button[aria-current] span {
+  color: #28180b;
+  background: #eab561;
+  border-color: #ffd598;
+  box-shadow: 0 0 0 4px #e4a2381c;
+}
+.brew-chapters {
+  min-width: 0;
+}
+.scroll-chapter {
+  min-height: var(--height);
+  display: flex;
+  align-items: center;
+  position: relative;
+  scroll-margin-top: var(--work-top);
+}
+.scroll-chapter + .scroll-chapter {
+  border-top: 1px solid #c28a4132;
+}
+.scroll-chapter:before {
+  content: '';
+  position: absolute;
+  width: 1px;
+  background: linear-gradient(transparent, #f8dec928 20% 80%, transparent);
+  inset: 0 auto 0 -8%;
+}
+.chapter-body {
+  padding: clamp(24px, 4vh, 56px) 0;
+  max-width: 620px;
+  margin: auto;
+  width: 100%;
+}
+.brew-index {
+  color: #cca36e;
+  font:
+    normal 15px/1.3 Georgia,
+    serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  gap: 12px;
+}
+.brew-index i {
+  display: inline-block;
+  height: 1px;
+  width: 35px;
+  background: currentColor;
+}
+.chapter-body h2 {
+  margin-top: 10px;
+  font-size: clamp(29px, 2.65vw, 44px);
+  letter-spacing: 0.04em;
+}
+.chapter-body h3 {
+  gap: 8px;
+  margin: clamp(12px, 2.7vh, 29px) 0 9px;
+  font-size: clamp(15px, 1.21vw, 20px);
+  font-weight: 500;
+  color: #edd2a7;
+}
+.chapter-body h3 svg {
+  color: var(--gold);
+}
+.chapter-body p {
+  font-size: clamp(14px, 1.085vw, 18px);
+  line-height: 1.86;
+  color: #c4c1bc;
+  text-align: justify;
+}
+.brew-adjust {
+  margin: clamp(15px, 2.8vh, 36px) 0 clamp(12px, 2.2vh, 25px);
+  border-radius: 13px;
+  background: linear-gradient(113deg, #ca8b400b, #16181c 86%), #15161a;
+  border: 1px solid #e3c29928;
+  padding: clamp(17px, 1.64vw, 27px);
+}
+.brew-adjust .scale-control {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.brew-adjust .scale-title {
+  font-size: 15px;
+}
+.brew-adjust .scale-title output {
+  font-size: 17px;
+  font-weight: 500;
+}
+.brew-adjust .ends {
+  font-size: 12px;
+}
+.brew-result {
+  margin-top: 19px;
+  border-top: 1px solid var(--fine);
+  padding-top: 15px;
+}
+.brew-result h4 {
+  color: #f2e0c3;
+  font-size: 16px;
+  gap: 12px;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+.brew-result h4 span {
+  color: #e2ae60;
+  font-size: 14px;
+  font-weight: 400;
+}
+.roast-spectrum {
+  margin: 22px 0 23px;
+  position: relative;
+  height: 19px;
+  border-radius: 3px;
+  background: linear-gradient(to right, #f5c962, #dc9139 14%, #b65b22 38%, #6f341a 66%, #2e1811 88%, #170d09);
+  box-shadow: inset 0 0 0 1px #fce8aa2b;
+}
+.roast-spectrum i {
+  position: absolute;
+  height: 30px;
+  width: 19px;
+  border-radius: 4px;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border: 1.8px solid #ffedc7;
+  box-shadow: 0 1px 4px #140e085e;
+}
+.chapter-body .chapter-note {
+  font-size: clamp(13px, 0.94vw, 15px);
+  line-height: 1.8;
+  color: #adaaa6;
+}
+.chapter-note span {
+  display: inline-block;
+  line-height: 1.8;
+  color: #e4ab5a;
+  padding-right: 8px;
+}
+.chapter-note span::after {
+  content: '·';
+  margin-left: 8px;
+}
+.next-step {
+  gap: 7px;
+  color: var(--gold);
+  width: fit-content;
+  margin-top: clamp(15px, 3.2vh, 38px);
+  font-size: 14px;
+  padding: 6px 0;
+}
+.next-step:hover {
+  color: #ffe1a9;
+}
+.chains {
+  margin: 19px 0;
+}
+.chains > div,
+.chains > div span,
+.chains small,
+.brew-choices,
+.brew-meters > div,
+.yeast-presets {
+  display: flex;
+  align-items: center;
+}
+.chains > div {
+  justify-content: space-evenly;
+  min-height: 31px;
+}
+.chains span {
+  color: #c67a40;
+  transform: rotate(17deg);
+}
+.chains span:nth-child(2n) {
+  transform: rotate(-20deg);
+}
+.chains span.short {
+  color: #f9d790;
+}
+.chains i {
+  display: inline-block;
+  width: clamp(8px, 0.95vw, 17px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow:
+    inset -2px -2px 1px #21150644,
+    inset 2px 2px 2px #fff3cc2e;
+}
+.chains small {
+  color: #bcb9b3;
+  justify-content: center;
+  gap: 6px;
+  font-size: 12px;
+  margin-top: 9px;
+}
+.chains small i {
+  width: 9px;
+  color: #f9d790;
+}
+.chains small i + i {
+  margin-left: 12px;
+  color: #c67a40;
+}
+.brew-choices,
+.yeast-presets {
+  gap: 7px;
+  margin-bottom: 19px;
+}
+.brew-choices button,
+.yeast-presets button {
+  flex: 1;
+  padding: 10px 2px;
+  border: 1px solid var(--fine);
+  border-radius: 7px;
+  font-size: 14px;
+  color: #c2beb8;
+}
+.brew-choices button[aria-pressed='true'],
+.yeast-presets button[aria-pressed='true'] {
+  background: #c781271c;
+  border-color: #e4a55077;
+  color: var(--gold);
+}
+.brew-choices button:hover,
+.yeast-presets button:hover {
+  color: var(--paper);
+}
+.brew-meters {
+  margin-top: 17px;
+  display: grid;
+  gap: 11px;
+}
+.brew-meters > div {
+  gap: 14px;
+  color: #c9c4b9;
+  font-size: 13px;
+}
+.brew-meters label {
+  width: 5.5em;
+}
+.brew-meters span {
+  flex: 1;
+  background: #ffffff12;
+  height: 5px;
+  border-radius: 3px;
+}
+.brew-meters i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  transition: width 0.38s ease;
+}
+.brew-meters small {
+  width: 2.2em;
+  text-align: right;
+  font-size: 12px;
+}
+.filled-comparison {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+.filled-comparison button {
+  opacity: 0.62;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 6px;
+  font-size: 13px;
+  color: #d4cabc;
+  transition: opacity 0.2s;
+}
+.filled-comparison button[aria-pressed='true'],
+.filled-comparison button:hover {
+  opacity: 1;
+}
+.filled-comparison button[aria-pressed='true'] {
+  color: var(--gold);
+}
+.filled-comparison img {
+  height: clamp(65px, 10vh, 108px);
+  filter: drop-shadow(0 6px 7px #121315);
+}
+.glucose-equation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+  margin-top: 13px;
+  color: #949395;
+  font-size: 13px;
+}
+.glucose-equation b,
+.glucose-equation i {
+  font-weight: 400;
+  font-style: normal;
+}
+.glucose-equation span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #c8c4bc;
+}
+.glucose-equation span:before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  background: #8ecbe8;
+  border-radius: 50%;
+}
+.glucose-equation span:nth-of-type(2):before {
+  background: #e7a235;
+}
+.glucose-equation span:nth-of-type(3):before {
+  background: #e8e8dc;
+}
+@media (max-width: 390px) {
+  .glucose-equation {
+    gap: 7px;
+    font-size: 12px;
+  }
+}
+/* 保留三台仪表的读数，长篇说明放在可展开的抽屉中。 */
+.brew-clue {
+  gap: 9px;
+  margin-top: 13px;
+  color: #efc586;
+  font-size: clamp(13px, 1.03vw, 16px);
+  line-height: 1.65;
+}
+.brew-clue button {
+  margin-left: auto;
+  justify-content: center;
+  min-width: 32px;
+  min-height: 34px;
+}
+.step-actions {
+  position: relative;
+}
+.brew-science summary {
+  gap: 7px;
+  width: fit-content;
+  cursor: pointer;
+  list-style: none;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #c6beb0;
+}
+.brew-science summary::-webkit-details-marker {
+  display: none;
+}
+.brew-science summary:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+.brew-science summary svg:last-child {
+  transition: transform 0.22s;
+}
+.brew-science[open] summary svg:last-child {
+  transform: rotate(180deg);
+}
+.brew-science > div {
+  margin-top: 8px;
+  border-top: 1px solid var(--fine);
+  padding: 1px 0 8px;
+}
+.brew-science p + p {
+  margin-top: 0.65em;
+}
+.brew-science h3 {
+  font-size: clamp(14px, 1.1vw, 18px);
+}
+.brew-science p {
+  font-size: clamp(13px, 1vw, 16px);
+}
+.step-actions .next-step {
+  position: absolute;
+  right: 0;
+  top: 0;
+  padding: 8px 0;
+  margin: 0;
+}
+.brew-result h4 {
+  margin: 0;
+}
+.brew-result .museum-link {
+  margin-top: 8px;
+}
+@media (min-width: 900px) and (max-width: 1199px) {
+  .brew-head,
+  .brew-bench {
+    column-gap: 5%;
+    grid-template-columns: minmax(0, 49fr) minmax(0, 46fr);
+  }
+  .journal-open {
+    gap: 6px;
+    padding: 10px 8px;
+  }
+  .journal-open i {
+    margin: 0 1px;
+  }
+  .journal-open svg:last-child {
+    display: none;
+  }
+  .brew-sites p {
+    font-size: 11.8px;
+    gap: 4px;
+  }
+  .mini-turn {
+    font-size: 11px;
+  }
+  .seal-brew {
+    padding-inline: 13px;
+    gap: 6px;
+    font-size: 13.5px;
+  }
+  .brew-dock {
+    column-gap: 8px;
+  }
+  .brew-sample {
+    width: 35px;
+    height: 51px;
+  }
+  .brew-recipe {
+    font-size: 11.5px;
+    gap: 4px;
+  }
+  .live-beer strong {
+    font-size: 16px;
+  }
+  .scroll-chapter:before {
+    left: -6%;
+  }
+}
+@media (min-width: 900px) and (max-width: 999px) {
+  .journal-open svg {
+    display: none;
+  }
+  .brew-heading h1 {
+    font-size: 23px;
+  }
+  .region-strip button {
+    font-size: 12.5px;
+  }
+  .brew-recipe svg {
+    display: none;
+  }
+  .brew-choices button {
+    font-size: 13px;
+  }
+}
+@media (min-width: 900px) and (max-height: 818px) {
+  .mini-caption {
+    font-size: 12px;
+    top: 3%;
+  }
+  .mini-caption strong {
+    font-size: 17px;
+  }
+  .chapter-body {
+    padding-block: 19px;
+  }
+  .chapter-body h3 {
+    margin: 12px 0 7px;
+  }
+  .brew-adjust {
+    margin-block: 14px 10px;
+    padding: 16px;
+  }
+  .brew-result {
+    margin-top: 12px;
+    padding-top: 12px;
+  }
+  .brew-dock {
+    margin-top: 12px;
+    padding-top: 10px;
+    row-gap: 4px;
+  }
+  .brew-mini {
+    padding-block: 11px 14px;
+  }
+  .process-rail {
+    margin-top: 9px;
+  }
+  .process-rail button {
+    gap: 4px;
+  }
+  .process-rail span {
+    width: 34px;
+    height: 34px;
+  }
+  .process-rail:before {
+    top: 16px;
+  }
+}
+@media (min-width: 900px) and (max-height: 685px) {
+  .workshop {
+    --site-row: 81px;
+  }
+  .brew-heading h1 {
+    font-size: 25px;
+  }
+  .brew-adjust {
+    padding: 13px;
+  }
+  .brew-sample {
+    width: 33px;
+    height: 47px;
+  }
+  .live-beer strong {
+    font-size: 17px;
+  }
+  .seal-brew {
+    min-height: 42px;
+    padding-block: 9px;
+  }
+  .chapter-body h2 {
+    font-size: 26px;
+    margin-top: 6px;
+  }
+  .chapter-body h3 {
+    font-size: 14px;
+  }
+  .process-rail button {
+    flex-direction: row;
+    justify-content: center;
+    background: var(--color-coal);
+    padding: 2px;
+  }
+  .process-rail:before {
+    display: none;
+  }
+  .mini-reset {
+    bottom: 0;
+  }
+  .mini-turn {
+    bottom: 6px;
+  }
+}
+@media (max-width: 899px) {
+  :root {
+    --subnav: 52px;
+  }
+  .workshop {
+    --work-top: var(--rail-top);
+    --dock: calc(92px + env(safe-area-inset-bottom, 0px));
+    max-width: 760px;
+  }
+  .sub-gallery {
+    gap: 8px;
+  }
+  .sub-gallery a {
+    padding: 8px 11px;
+    font-size: 13px;
+    gap: 6px;
+  }
+  .brew-head {
+    position: static;
+    display: block;
+    height: auto;
+    padding: 17px 0 12px;
+  }
+  .brew-heading h1 {
+    margin: 0;
+    font-size: clamp(20px, 4.8vw, 27px);
+  }
+  .brew-heading .eyebrow {
+    display: none;
+  }
+  .journal-open {
+    padding: 9px;
+    gap: 5px;
+  }
+  .journal-open i {
+    margin: 0 1px;
+  }
+  .journal-open svg:last-child {
+    display: none;
+  }
+  .brew-sites {
+    margin-top: 8px;
+  }
+  .brew-sites p {
+    margin-top: 4px;
+    line-height: 1.5;
+    font-size: 12px;
+  }
+  .region-strip button {
+    font-size: clamp(13px, 2.95vw, 15px);
+    padding-block: 10px;
+  }
+  .brew-bench {
+    display: block;
+  }
+  .brew-mini {
+    height: clamp(162px, 29svh, 284px);
+    padding: 0;
+    background: var(--color-coal);
+    margin-inline: calc(-1 * var(--gutter));
+    border-bottom: 1px solid var(--fine);
+  }
+  .mini-orbit,
+  .mini-reset {
+    display: none;
+  }
+  .mini-machine {
+    max-height: 100%;
+    position: relative;
+    overflow: clip;
+  }
+  .mini-screen {
+    inset: 0 27% 0 -1%;
+  }
+  .kiln-spots {
+    inset: 0;
+    background: radial-gradient(ellipse 42% 76% at 36% 50%, #a86c2640, transparent);
+  }
+  .mini-caption {
+    top: 30%;
+    right: 6%;
+    font-size: 13px;
+  }
+  .mini-caption strong {
+    font-size: 18px;
+  }
+  .mini-turn {
+    left: auto;
+    bottom: 23%;
+    right: 6%;
+    font-size: 11px;
+  }
+  .process-rail {
+    margin: 0 0 8px;
+    padding: 0 4%;
+  }
+  .process-rail:before {
+    inset: 14px 13% auto;
+  }
+  .process-rail button {
+    font-size: 12px;
+    gap: 2px;
+  }
+  .process-rail span {
+    width: 28px;
+    height: 28px;
+  }
+  .process-rail span svg {
+    width: 15px;
+  }
+  .brew-chapters {
+    padding-bottom: calc(var(--dock) + 14px);
+  }
+  .scroll-chapter {
+    min-height: 0;
+  }
+  .scroll-chapter:before {
+    display: none;
+  }
+  .chapter-body {
+    padding: 24px 0 28px;
+  }
+  .chapter-body h2 {
+    font-size: 26px;
+    margin: 6px 0;
+  }
+  .chapter-body h3 {
+    margin: 10px 0 5px;
+  }
+  .brew-adjust {
+    margin-block: 13px 9px;
+    padding: 16px;
+  }
+  .brew-result {
+    margin-top: 13px;
+    padding-top: 12px;
+  }
+  .brew-result h4 {
+    font-size: 15px;
+  }
+  .brew-result h4 span,
+  .brew-choices button,
+  .yeast-presets button {
+    font-size: 13px;
+  }
+  .chains i {
+    width: 10px;
+  }
+  .brew-dock {
+    z-index: 10;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    height: var(--dock);
+    padding: 9px max(var(--gutter), calc(50vw - 345px)) calc(7px + env(safe-area-inset-bottom, 0px));
+    background: #101216fa;
+    box-shadow: 0 -5px 28px #05050580;
+    column-gap: 8px;
+    row-gap: 3px;
+  }
+  .brew-sample {
+    width: 33px;
+    height: 46px;
+  }
+  .seal-brew {
+    font-size: 14px;
+    gap: 5px;
+    padding: 11px 14px;
+    min-height: 43px;
+  }
+  .brew-recipe {
+    font-size: 12px;
+    gap: 4px;
+    margin: auto;
+    min-height: 26px;
+    padding: 2px 0;
+  }
+  .live-beer span {
+    display: block;
+    font-size: 11.5px;
+  }
+  .live-beer strong {
+    font-size: 16px;
+    margin-top: 1px;
+  }
+  .workshop :is(.brew-adjust, .step-actions) :is(input, button, summary, a) {
+    scroll-margin-block: calc(31svh + var(--subnav)) calc(var(--dock) + 15px);
+  }
+}
+@media (max-width: 540px) {
+  .journal-open {
+    font-size: 11.5px;
+  }
+  .journal-open svg {
+    display: none;
+  }
+  .journal-open svg:first-child {
+    display: inline;
+    width: 14px;
+  }
+  .region-strip button:has(span + span) span:first-child {
+    display: none;
+  }
+  .region-strip span + span {
+    display: inline;
+  }
+  .brew-sites p {
+    align-items: flex-start;
+  }
+  .brew-sites svg {
+    margin-top: 2px;
+  }
+  .brew-recipe {
+    font-size: clamp(10.5px, 2.74vw, 12px);
+    gap: 3px;
+  }
+  .brew-recipe svg:last-child {
+    display: none;
+  }
+  .brew-dock {
+    column-gap: 6px;
+    padding-inline: 15px;
+  }
+  .seal-brew {
+    padding-inline: 12px;
+    font-size: 13px;
+  }
+  .brew-sample {
+    width: 29px;
+  }
+  .live-beer strong {
+    font-size: clamp(13px, 3.38vw, 16px);
+  }
+  .mini-caption,
+  .filled-comparison button {
+    font-size: 12px;
+  }
+  .mini-caption strong {
+    font-size: 16px;
+  }
+  .mini-screen {
+    inset: 0 30% 0 -3%;
+  }
+  .brew-science summary,
+  .step-actions .next-step {
+    font-size: 13px;
+  }
+  .brew-choices button {
+    font-size: 12px;
+  }
+}
+@media (max-width: 430px) {
+  .sub-gallery {
+    gap: 5px;
+  }
+  .sub-gallery a {
+    padding: 7px 6px;
+    font-size: clamp(11px, 3.4vw, 13px);
+    gap: 5px;
+  }
+  .brew-sites p {
+    font-size: 11.5px;
+  }
+  .region-strip button {
+    font-size: clamp(12px, 3.28vw, 14px);
+  }
+  .brew-dock {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .brew-sample {
+    display: none;
+  }
+  .live-beer strong {
+    font-size: clamp(13px, 3.75vw, 16px);
+  }
+  .brew-recipe {
+    font-size: clamp(10px, 2.86vw, 12px);
+  }
+  .seal-brew svg {
+    width: 16px;
+  }
+}
+@media (max-width: 375px) {
+  .journal-open svg:first-child,
+  .brew-recipe svg,
+  .seal-brew svg {
+    display: none;
+  }
+  .journal-open {
+    padding: 8px 5px;
+    font-size: 11px;
+  }
+  .journal-open b {
+    padding: 0;
+  }
+  .brew-heading {
+    gap: 5px;
+  }
+  .brew-heading h1 {
+    font-size: 19px;
+    letter-spacing: 0.02em;
+  }
+  .brew-recipe {
+    font-size: 10px;
+    line-height: 1.25;
+  }
+  .seal-brew {
+    padding-inline: 8px;
+    font-size: 12px;
+  }
+  .live-beer span {
+    font-size: 10.5px;
+  }
+  .live-beer strong {
+    font-size: 13px;
+  }
+  .brew-science summary,
+  .step-actions .next-step {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .brew-adjust {
+    padding: 13px;
+  }
+  .brew-sites p {
+    font-size: 11px;
+  }
+}
+@media (max-height: 540px) {
+  .sub-gallery {
+    position: relative;
+    top: auto;
+  }
+}
+@media (max-height: 620px) and (min-width: 900px) {
+  .workshop {
+    --work-top: var(--rail-top);
+  }
+  .brew-head {
+    position: static;
+  }
+}
+@media (max-height: 540px) and (min-width: 900px) {
+  .workshop {
+    --work-top: var(--bar);
+  }
+}
+@media (max-height: 700px) and (max-width: 899px) {
+  .brew-hall:has(.workshop) .sub-gallery {
+    position: relative;
+    top: auto;
+  }
+  .workshop {
+    --work-top: var(--bar);
+    --dock: calc(78px + env(safe-area-inset-bottom, 0px));
+  }
+  .brew-head {
+    padding-block: 10px 7px;
+  }
+  .brew-sites {
+    margin-top: 2px;
+  }
+  .brew-sites p {
+    margin-top: 2px;
+  }
+  .brew-dock {
+    padding-block: 5px calc(4px + env(safe-area-inset-bottom, 0px));
+    row-gap: 1px;
+    background: #101216;
+  }
+  .brew-mini {
+    height: clamp(130px, 23svh, 156px);
+  }
+  .process-rail {
+    margin-bottom: 5px;
+  }
+  .process-rail button {
+    flex-direction: row;
+    justify-content: center;
+    background: var(--color-coal);
+    font-size: 11px;
+  }
+  .process-rail:before {
+    display: none;
+  }
+  .process-rail span {
+    height: 24px;
+    width: 24px;
+  }
+  .mini-turn {
+    display: none;
+  }
+  .chapter-body {
+    padding-block: 13px;
+  }
+  .chapter-body h2 {
+    font-size: 22px;
+    margin-block: 5px;
+  }
+  .chapter-body h3 {
+    margin-top: 6px;
+    font-size: 13px;
+  }
+  .brew-adjust {
+    margin-block: 10px 6px;
+    padding: 12px;
+  }
+}
+@media (max-height: 540px) and (max-width: 899px) {
+  .brew-mini {
+    position: relative;
+    top: 0;
+    height: 168px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .seal-brew,
+  .region-strip button:after,
+  .brew-science summary svg:last-child {
+    transition: none;
+  }
+  .seal-brew:enabled:hover {
+    transform: none;
+  }
+}
+/* 手机横屏：设备和当前步骤分列，底部一行保留批次配方。 */
+@media (min-width: 560px) and (max-height: 540px) {
+  .workshop {
+    --work-top: var(--bar);
+    --dock: calc(65px + env(safe-area-inset-bottom, 0px));
+    --gutter: clamp(14px, 3.4vw, 54px);
+    max-width: var(--max);
+  }
+  .brew-hall:has(.workshop) .sub-gallery {
+    height: 44px;
+  }
+  .brew-head,
+  .brew-bench {
+    display: grid;
+    grid-template-columns: minmax(0, 40fr) minmax(0, 56fr);
+    column-gap: 4%;
+  }
+  .brew-head {
+    position: static;
+    height: auto;
+    padding-block: 8px;
+  }
+  .brew-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+  .brew-heading h1 {
+    font-size: 19px;
+    margin: 0;
+  }
+  .brew-heading .eyebrow,
+  .journal-open svg,
+  .mini-turn,
+  .mini-reset,
+  .mini-orbit {
+    display: none;
+  }
+  .journal-open {
+    margin: 0;
+    border: 0;
+    background: none;
+    gap: 6px;
+    font-size: 11.5px;
+    padding: 6px 0;
+  }
+  .journal-open i {
+    margin: 0;
+  }
+  .brew-sites {
+    margin: 0;
+  }
+  .brew-sites p {
+    font-size: 11.5px;
+    line-height: 1.4;
+    margin-top: 3px;
+  }
+  .region-strip button {
+    font-size: clamp(11.5px, 1.6vw, 14px);
+    padding: 5px 0 7px;
+  }
+  .region-strip button:has(span + span) span:first-child {
+    display: none;
+  }
+  .region-strip span + span {
+    display: inline;
+  }
+  .brew-mini {
+    position: sticky;
+    top: var(--bar);
+    padding: 0;
+    margin: 0;
+    height: calc(100svh - var(--work-top) - var(--dock));
+    border: 0;
+  }
+  .mini-machine {
+    position: relative;
+    overflow: clip;
+  }
+  .mini-screen {
+    inset: 0;
+  }
+  .kiln-spots {
+    inset: 0;
+    background: radial-gradient(ellipse at center, #c2763340, transparent 70%);
+  }
+  .mini-caption {
+    display: none;
+  }
+  .process-rail {
+    gap: 2px;
+    padding: 0;
+    margin: 0;
+  }
+  .process-rail:before,
+  .process-rail span {
+    display: none;
+  }
+  .process-rail button {
+    display: block;
+    justify-content: center;
+    padding: 8px 2px;
+    font-size: 12px;
+    border-bottom: 2px solid transparent;
+  }
+  .process-rail button[aria-current] {
+    border-bottom-color: var(--gold);
+  }
+  .brew-dock {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    height: var(--dock);
+    grid-template-columns: auto minmax(130px, max-content) minmax(0, 1fr) auto;
+    margin: 0;
+    gap: 10px;
+    padding: 6px var(--gutter) calc(6px + env(safe-area-inset-bottom, 0px));
+    background: #101216;
+  }
+  .brew-recipe {
+    grid-area: 1/3;
+    max-width: 100%;
+    padding-block: 0;
+    line-height: 1.52;
+    font-size: 11.5px;
+    text-wrap: balance;
+  }
+  .brew-recipe svg:last-child {
+    display: none;
+  }
+  .live-beer span {
+    font-size: 11px;
+  }
+  .live-beer strong {
+    font-size: 14px;
+  }
+  .brew-sample {
+    width: 30px;
+    height: 43px;
+  }
+  .seal-brew {
+    grid-area: 1/4;
+    font-size: 13px;
+    padding: 11px;
+    min-height: 43px;
+  }
+  .brew-chapters {
+    padding-bottom: calc(var(--dock) + 12px);
+  }
+  .scroll-chapter {
+    min-height: 0;
+  }
+  .scroll-chapter:before {
+    display: none;
+  }
+  .chapter-body {
+    padding: 14px 0;
+  }
+  .chapter-body h2 {
+    font-size: 20px;
+    margin: 0;
+  }
+  .chapter-body h3 {
+    font-size: 13px;
+    margin-top: 5px;
+  }
+  .brew-index {
+    display: none;
+  }
+  .brew-adjust {
+    margin: 9px 0 5px;
+    padding: 12px;
+  }
+  .step-actions .next-step,
+  .brew-science summary {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .brew-choices button,
+  .yeast-presets button,
+  .filled-comparison button {
+    font-size: 12px;
+  }
+  .workshop :is(.brew-adjust, .step-actions) :is(input, button, summary, a) {
+    scroll-margin-block: 10px calc(var(--dock) + 15px);
+  }
+}
+@media (min-width: 560px) and (max-width: 700px) and (max-height: 540px) {
+  .brew-head {
+    grid-template-columns: minmax(0, 36fr) minmax(0, 60fr);
+  }
+  .brew-dock {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+  .brew-recipe {
+    grid-area: 1/2;
+  }
+  .seal-brew {
+    grid-area: 1/3;
+    font-size: 12px;
+  }
+  .seal-brew svg,
+  .brew-sample,
+  .brew-recipe svg {
+    display: none;
+  }
+  .journal-open {
+    font-size: 10.5px;
+    gap: 4px;
+  }
+  .live-beer strong {
+    font-size: 13px;
+  }
+}

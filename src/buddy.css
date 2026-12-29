@@ -1,0 +1,559 @@
+.buddy-view {
+  max-width: 1430px;
+  margin: 0 auto;
+  padding: clamp(20px, 3vh, 35px) 0 65px;
+}
+.buddy-lead,
+.buddy-lead .eyebrow,
+.friend-code,
+.change-player,
+.duo-analysis article > div,
+.buddy-view .pick-heading span {
+  display: flex;
+  align-items: center;
+}
+.buddy-lead {
+  justify-content: space-between;
+  gap: 12px;
+  margin: 18px 0 24px;
+}
+.buddy-lead h1 {
+  font-size: clamp(30px, 2.7vw, 44px);
+  margin-top: 6px;
+}
+.match-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.58fr) minmax(345px, 1fr);
+  border-block: 1px solid var(--fine);
+  padding: clamp(18px, 2vw, 30px) 0;
+  gap: clamp(18px, 2.2vw, 36px);
+}
+.paired-study {
+  min-width: 0;
+  display: grid;
+  align-content: center;
+  gap: 25px;
+  background: radial-gradient(ellipse 56% 51% at 50% 35%, #bf78351a, transparent);
+}
+.paired-visual {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 0.83fr minmax(0, 1fr);
+  align-items: start;
+  text-align: center;
+  gap: 16px;
+}
+.paired-visual > div:not(.duo-dial) > svg {
+  width: min(100%, 225px);
+  margin: auto;
+  filter: drop-shadow(0 5px 0 #6f4825) drop-shadow(0 6px 14px #0007);
+}
+.paired-visual strong {
+  display: block;
+  font:
+    600 clamp(16px, 1.23vw, 21px) / 1.55 Gallery,
+    SimSun,
+    serif;
+  color: var(--partner);
+  margin: 14px 0 6px;
+}
+.paired-visual small,
+.change-player {
+  font-size: 13px;
+  color: #cdc7bd;
+  min-height: 30px;
+}
+.paired-visual > div > small {
+  display: inline-flex;
+  align-items: center;
+}
+.change-player {
+  gap: 6px;
+  justify-content: center;
+  border-radius: 6px;
+  border: 1px solid #d9bc8733;
+  background: #ffffff05;
+  position: relative;
+  margin: auto;
+  width: fit-content;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+.change-player select {
+  opacity: 0;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+.change-player:focus-within {
+  outline: 2px solid var(--gold);
+}
+.change-player:hover {
+  color: var(--gold);
+}
+.duo-dial {
+  position: relative;
+  color: var(--gold);
+  margin-top: min(1.2vw, 17px);
+}
+.duo-dial > svg {
+  width: 100%;
+  max-width: 200px;
+  margin: auto;
+  display: block;
+}
+.duo-dial > div {
+  position: absolute;
+  inset: 9% 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 4px;
+}
+.duo-dial b {
+  font:
+    500 clamp(40px, 3.85vw, 65px) / 1.04 Georgia,
+    serif;
+  color: #f3c377;
+}
+.duo-dial b i {
+  font-size: 0.5em;
+  font-style: normal;
+}
+.duo-dial span {
+  font-size: clamp(11px, 0.94vw, 14px);
+  color: #e7dccd;
+}
+.duo-dial small {
+  font-size: clamp(10px, 0.93vw, 13px);
+  color: #bea37b;
+  min-height: 0;
+}
+.duo-title {
+  text-align: center;
+}
+.duo-title h2 {
+  font-size: clamp(23px, 1.95vw, 31px);
+  letter-spacing: 0.045em;
+  color: #f1ce97;
+}
+.duo-title p {
+  font-size: 14px;
+  line-height: 1.76;
+  margin: 9px auto 0;
+  color: #c7c1b7;
+  max-width: 37em;
+  text-wrap: balance;
+}
+.friend-picker {
+  border-left: 1px solid var(--fine);
+  padding-left: clamp(20px, 2.75vw, 44px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+.friend-picker h2 {
+  font-size: clamp(19px, 1.42vw, 26px);
+  margin-bottom: 16px;
+}
+.friend-code {
+  gap: 10px;
+  border: 1px solid #e7b86442;
+  border-radius: 7px;
+  background: #181a1d;
+  color: #dfb572;
+  padding: 0 12px;
+}
+.friend-code:focus-within {
+  border-color: var(--gold);
+}
+.friend-code input {
+  font-size: 14px;
+  line-height: 1.5;
+  outline: 0;
+  min-width: 0;
+  width: 100%;
+  height: 43px;
+  color: #e9e0c8;
+}
+.friend-code input::placeholder {
+  color: #a7a29c;
+  font-size: 13px;
+}
+.friend-note {
+  font-size: 12px;
+  color: #afa9a1;
+  margin: 7px 0 16px;
+}
+.friend-families {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-bottom: 1px solid var(--fine);
+  gap: 4px;
+}
+.friend-families button {
+  font-size: 13px;
+  white-space: nowrap;
+  padding: 6px 0 12px;
+  color: #b3b0ab;
+  border-bottom: 2px solid transparent;
+}
+.friend-families b {
+  display: block;
+  font:
+    600 17px Georgia,
+    serif;
+  color: var(--friend);
+  margin-bottom: 3px;
+}
+.friend-families button[aria-pressed='true'] {
+  color: var(--friend);
+  border-color: var(--friend);
+}
+.friend-types {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 17px;
+}
+.friend-types button {
+  border-radius: 8px;
+  border: 1px solid var(--fine);
+  text-align: left;
+  padding: 11px 14px;
+  display: grid;
+  gap: 3px;
+  position: relative;
+  background: #17191b;
+}
+.friend-types b {
+  font:
+    600 19px Georgia,
+    serif;
+  color: var(--friend);
+  letter-spacing: 0.06em;
+}
+.friend-types span {
+  font-size: 13px;
+  color: #e7ddcd;
+}
+.friend-types button[aria-pressed='true'],
+.friend-types button:hover {
+  border-color: color-mix(in srgb, var(--friend) 65%, transparent);
+  background: color-mix(in srgb, var(--friend) 10%, #121416);
+}
+.friend-types button svg {
+  position: absolute;
+  top: 13px;
+  right: 12px;
+  color: var(--friend);
+}
+.duo-analysis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2vw;
+  padding: 26px 0 16px;
+}
+.duo-analysis article + article {
+  border-left: 1px solid var(--fine);
+  padding-left: 2vw;
+}
+.duo-analysis article > div {
+  justify-content: space-between;
+  gap: 12px;
+}
+.duo-analysis article b {
+  font-size: 16px;
+  font-weight: 500;
+  color: #efe6d6;
+}
+.duo-analysis .aligned {
+  --sync: #e9ba6f;
+}
+.duo-analysis .offset-pair {
+  --sync: #9fc9c1;
+}
+.duo-analysis article > div:first-child span {
+  font-size: 13px;
+  color: var(--sync);
+}
+.duo-track {
+  margin: 9px 0;
+  color: var(--sync);
+  font:
+    italic 19px Georgia,
+    serif;
+}
+.duo-track span {
+  flex: 1;
+  position: relative;
+}
+.duo-track span:before,
+.duo-track span:after {
+  position: absolute;
+  content: '';
+  inset: 0;
+  height: 2px;
+  background: linear-gradient(to right, var(--sync), #ffffff1b, var(--sync));
+}
+.duo-track span:after {
+  top: -3px;
+}
+.offset-pair .duo-track span:after,
+.offset-pair .duo-track span:before {
+  transform: skewY(3deg);
+  top: -1px;
+}
+.offset-pair .duo-track span:after {
+  transform: skewY(-3deg);
+}
+.duo-analysis p,
+.duo-why p {
+  color: #bdb9b1;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.duo-why {
+  padding: 7px 0 20px;
+  border-bottom: 1px solid var(--fine);
+  font-size: 13px;
+}
+.duo-why summary {
+  cursor: pointer;
+  color: var(--gold);
+  width: fit-content;
+}
+.duo-why p {
+  margin-top: 9px;
+}
+.buddy-view .pick-heading {
+  scroll-margin-top: calc(var(--bar) + 18px);
+}
+.buddy-view .pick-heading span {
+  color: #e3c698;
+  font-size: 14px;
+  gap: 8px;
+}
+@media (max-width: 1023px) {
+  .paired-visual {
+    gap: 7px;
+  }
+  .paired-visual strong {
+    font-size: 14px;
+  }
+  .duo-dial > div {
+    gap: 1px;
+  }
+  .duo-dial span {
+    font-size: 11px;
+  }
+  .duo-dial b {
+    font-size: 34px;
+  }
+  .duo-dial small {
+    font-size: 10px;
+  }
+  .duo-title p {
+    font-size: 13px;
+  }
+  .friend-types button {
+    padding: 10px;
+  }
+}
+@media (max-width: 919px) {
+  .match-layout {
+    grid-template-columns: 1fr;
+  }
+  .paired-visual {
+    max-width: 680px;
+    margin: auto;
+    gap: 3vw;
+  }
+  .paired-visual > div:not(.duo-dial) > svg {
+    width: 100%;
+  }
+  .friend-picker {
+    border-left: 0;
+    border-top: 1px solid var(--fine);
+    padding: 20px 0 0;
+  }
+  .friend-types {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .friend-families b {
+    display: inline-block;
+    margin: 0 6px 0 0;
+  }
+  .duo-analysis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .duo-analysis article + article {
+    padding-left: 17px;
+  }
+  .duo-analysis article:nth-child(odd) {
+    border-left: 0;
+    padding: 0;
+  }
+  .duo-dial b {
+    font-size: clamp(31px, 7vw, 52px);
+  }
+  .duo-dial span {
+    font-size: 14px;
+  }
+  .duo-dial small {
+    font-size: 12px;
+  }
+}
+@media (max-width: 660px) {
+  .buddy-view {
+    padding: 16px 0 35px;
+  }
+  .buddy-lead {
+    margin: 13px 0 16px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .buddy-lead h1 {
+    font-size: 25px;
+  }
+  .buddy-lead .eyebrow {
+    font-size: 11px;
+    margin-bottom: 6px;
+  }
+  .buddy-lead .m-text-link {
+    font-size: 12px;
+  }
+  .paired-study {
+    gap: 16px;
+  }
+  .paired-visual {
+    margin: 0;
+    gap: 6px;
+    grid-template-columns: 1fr 0.94fr 1fr;
+  }
+  .paired-visual strong {
+    font-size: clamp(12px, 3.2vw, 16px);
+    margin: 12px 0 6px;
+    letter-spacing: 0;
+    text-wrap: balance;
+  }
+  .paired-visual > div > small,
+  .change-player {
+    font-size: 11px;
+    min-height: 29px;
+  }
+  .change-player {
+    padding: 5px;
+    gap: 3px;
+  }
+  .change-player svg:first-child {
+    display: none;
+  }
+  .duo-dial > div {
+    inset: 4% 0 0;
+  }
+  .duo-dial span {
+    font-size: 10px;
+  }
+  .duo-dial b {
+    font-size: clamp(26px, 7vw, 36px);
+  }
+  .duo-dial small {
+    font-size: 10px;
+  }
+  .duo-title h2 {
+    font-size: 21px;
+  }
+  .duo-title p {
+    margin-top: 5px;
+    font-size: 13px;
+  }
+  .friend-picker h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  .friend-code input {
+    font-size: 16px;
+  }
+  .friend-families button {
+    font-size: 12px;
+    padding-bottom: 8px;
+  }
+  .friend-families b {
+    font-size: 14px;
+    margin-right: 4px;
+  }
+  .friend-types {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 12px;
+  }
+  .friend-types button {
+    padding: 9px 11px;
+  }
+  .friend-types b {
+    font-size: 17px;
+  }
+  .friend-types span {
+    font-size: 12px;
+  }
+  .friend-note {
+    margin-bottom: 11px;
+  }
+  .duo-analysis {
+    gap: 17px 10px;
+    padding: 19px 0 10px;
+  }
+  .duo-analysis article + article {
+    padding-left: 10px;
+  }
+  .duo-analysis article > div {
+    gap: 4px;
+  }
+  .duo-analysis article b {
+    font-size: 14px;
+  }
+  .duo-analysis article > div:first-child span {
+    font-size: 11px;
+  }
+  .duo-analysis p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+  .duo-track {
+    margin: 6px 0;
+    font-size: 16px;
+  }
+  .buddy-view .pick-heading {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .buddy-view .pick-heading span {
+    font-size: 12px;
+  }
+}
+@media (max-width: 359px) {
+  .duo-dial small {
+    display: none;
+  }
+  .duo-dial > div {
+    inset: 0;
+  }
+  .duo-dial span {
+    font-size: 9px;
+  }
+  .change-player {
+    font-size: 10px;
+  }
+  .friend-families b {
+    font-size: 13px;
+    margin-right: 2px;
+  }
+  .friend-families button {
+    font-size: 11px;
+  }
+}

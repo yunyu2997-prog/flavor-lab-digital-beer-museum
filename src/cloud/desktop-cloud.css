@@ -1,0 +1,222 @@
+html[data-platform='desktop'] .mbti-cloud {
+  width: min(460px, calc(100vw - 32px));
+}
+html[data-platform='desktop'] .mbti-cloud .mbti-dialog-body {
+  padding: 24px;
+}
+html[data-platform='desktop'] .mbti-cloud .mbti-dialog-head {
+  margin-bottom: 17px;
+}
+html[data-platform='desktop'] .cellar-page .cloud-entry {
+  max-width: 360px;
+  margin-left: auto;
+}
+html[data-platform='desktop'] .cloud-entry {
+  align-items: center;
+  display: flex;
+  width: 100%;
+  gap: 9px;
+  min-height: 46px;
+  padding: 10px 14px;
+  color: #efbb6c;
+  background: #e6a2380a;
+  border: 1px solid #edb35427;
+  border-radius: 14px;
+  text-align: left;
+  line-height: 1.55;
+  margin: 12px 0;
+}
+html[data-platform='desktop'] .cloud-entry svg,
+html[data-platform='desktop'] .cloud-box svg {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  stroke-width: 1.75;
+}
+html[data-platform='desktop'] .cloud-entry strong {
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+html[data-platform='desktop'] .cloud-entry span {
+  flex: 1;
+  color: #c7bdaa;
+  font-size: 13px;
+  text-align: right;
+}
+html[data-platform='desktop'] .cloud-entry:hover {
+  border-color: #e5a03780;
+}
+html[data-platform='desktop'] .cloud-notice {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: calc(var(--m-tabs, 12px) + 10px);
+  z-index: 55;
+  width: min(368px, calc(100vw - 32px));
+}
+html[data-platform='desktop'] .cloud-notice .cloud-entry {
+  box-shadow: 0 5px 28px #0009;
+  background: #2c2318;
+  margin: 0;
+}
+html[data-platform='desktop'] .cloud-box {
+  color: #f7efdf;
+  font-size: 15px;
+  line-height: 1.6;
+}
+html[data-platform='desktop'] .cloud-box fieldset {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 14px;
+  padding: 0;
+  border: none;
+}
+html[data-platform='desktop'] .cloud-box h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #f6d495;
+  font-weight: 600;
+  font-size: 17px;
+}
+html[data-platform='desktop'] .cloud-box p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+  color: #d1cdc6;
+}
+html[data-platform='desktop'] .cloud-box p.cloud-sub {
+  color: #aca69b;
+  font-size: 13px;
+}
+html[data-platform='desktop'] .cloud-box button {
+  border: 1px solid #ffffff1c;
+  background: #ffffff06;
+  display: inline-flex;
+  gap: 7px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 13px;
+  color: #f4e9d6;
+  font-size: 14px;
+  min-height: 46px;
+  padding: 9px 11px;
+}
+html[data-platform='desktop'] .cloud-box button:active {
+  opacity: 0.78;
+}
+html[data-platform='desktop'] .cloud-box button:hover {
+  border-color: #f8b44a77;
+}
+html[data-platform='desktop'] .cloud-box button.cloud-gold {
+  color: #241707;
+  border-color: transparent;
+  background: linear-gradient(104deg, #f1bd69, #e5a037);
+  font-weight: 650;
+}
+html[data-platform='desktop'] .cloud-box button.cloud-link {
+  align-self: flex-start;
+  min-height: 38px;
+  font-size: 13px;
+  color: #c5bcae;
+  background: none;
+  border: none;
+  padding: 4px 0;
+}
+html[data-platform='desktop'] .cloud-box button.cloud-danger {
+  background: #51231f;
+  color: #ffd5bc;
+  border-color: #e3907252;
+}
+html[data-platform='desktop'] .cloud-box button:disabled {
+  opacity: 0.5;
+}
+html[data-platform='desktop'] .cloud-box .cloud-label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+}
+html[data-platform='desktop'] .cloud-box textarea,
+html[data-platform='desktop'] .cloud-code {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  word-break: break-all;
+  background: #0e1014;
+  border: 1px solid #fff4e01a;
+  border-radius: 12px;
+  color: #fae5ba;
+  resize: none;
+  user-select: text;
+  font:
+    16px/1.65 ui-monospace,
+    monospace;
+}
+html[data-platform='desktop'] .cloud-box textarea:focus-visible {
+  outline: 1px solid #e5a037;
+}
+html[data-platform='desktop'] .cloud-box .cloud-check {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  min-height: 42px;
+  color: #ddd4c5;
+  font-size: 14px;
+}
+html[data-platform='desktop'] .cloud-box input {
+  accent-color: #e5a037;
+  width: 17px;
+  height: 17px;
+}
+html[data-platform='desktop'] .cloud-actions,
+html[data-platform='desktop'] .cloud-compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+html[data-platform='desktop'] .cloud-compare section {
+  padding: 12px;
+  background: #0e1014;
+  border-radius: 12px;
+  display: grid;
+  gap: 4px;
+  color: #c9c4bb;
+  font-size: 13px;
+}
+html[data-platform='desktop'] .cloud-compare strong {
+  color: #efc47b;
+  font-size: 14px;
+}
+html[data-platform='desktop'] .cloud-working,
+html[data-platform='desktop'] .cloud-box p.cloud-message {
+  font-size: 14px;
+  color: #efbb6c;
+  padding: 6px 0;
+}
+html[data-platform='desktop'] .cloud-box p.cloud-message {
+  margin-top: 5px;
+}
+
+html[data-platform='desktop'] .cloud-delta {
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  color: #e7bc7a;
+}
+html[data-platform='desktop'] .cloud-delta summary {
+  cursor: pointer;
+  padding: 8px 0;
+}
+html[data-platform='desktop'] .cloud-delta section {
+  border-top: 1px solid #fff1df19;
+  padding: 10px 0;
+}
+
+/* 两台设备产生冲突时，成就提醒靠左显示，避开版本替换按钮。 */
+@media (min-width: 1150px) {
+  html[data-platform='desktop'] .mbti-cloud > .award-toast {
+    left: calc(25vw - 115px);
+    max-width: calc(50vw - 260px);
+  }
+}

@@ -1,0 +1,22 @@
+[Unit]
+Description=Digital Beer Museum
+After=network.target
+
+[Service]
+Type=simple
+User=beer-museum
+Group=beer-museum
+WorkingDirectory=/opt/beer-museum
+ExecStart=/usr/bin/node /opt/beer-museum/server/main.mjs
+Restart=on-failure
+RestartSec=5
+Environment=NODE_ENV=production
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/beer-museum/var /opt/beer-museum/backups
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,14 @@
+**
+!Dockerfile
+!package.json
+!server/
+!server/**
+!src/
+src/*
+!src/data/
+!src/data/**
+!dist/
+!dist/**
+**/.env*
+**/*.sqlite*
+**/*.db*

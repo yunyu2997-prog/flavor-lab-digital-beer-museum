@@ -1,0 +1,51 @@
+{
+  "name": "digital-beer-museum",
+  "version": "1.0.0",
+  "private": true,
+  "description": "风味实验室·数字啤酒博物馆。通过风味测验、三维展杯、世界星图和模拟酿造探索啤酒文化。",
+  "homepage": "https://lg5z4ed6ovdzg.kimi.site/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yunyu2997-prog/flavor-lab-digital-beer-museum.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yunyu2997-prog/flavor-lab-digital-beer-museum/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node server/main.mjs",
+    "site:check": "node tools/check-site.mjs",
+    "dev": "node server/dev.mjs",
+    "dev:ui": "node server/dev.mjs --ui",
+    "db:init": "node server/admin.mjs init",
+    "db:check": "node server/admin.mjs check",
+    "db:stats": "node server/admin.mjs stats",
+    "db:backup": "node server/admin.mjs backup",
+    "db:restore": "node server/admin.mjs restore",
+    "test": "node --test tests/*.test.js",
+    "reference": "node tools/export-reference.mjs",
+    "build": "vite build",
+    "portable": "node tools/standalone.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@gsap/react": "2.1.2",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "framer-motion": "^12.23.24",
+    "gsap": "3.15.1",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "three": "0.182.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "@vitejs/plugin-react": "6.4.0",
+    "tailwindcss": "4.3.5",
+    "vite": "8.4.6"
+  }
+}

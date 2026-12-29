@@ -1,0 +1,425 @@
+{
+  "note": "策展示例基准，仅供项目内比较。全部基准均未叠加个人干杯。",
+  "dimensions": [
+    "总喜爱度",
+    "新手友好度",
+    "精酿老饕最爱",
+    "聚会畅饮"
+  ],
+  "regions": [
+    {
+      "id": "pilsner",
+      "name": "捷克皮尔森",
+      "origin": "捷克 · 皮尔森",
+      "brandIds": [
+        "urquell",
+        "budvar"
+      ],
+      "benchmark": [
+        779,
+        808,
+        756,
+        836
+      ]
+    },
+    {
+      "id": "japan",
+      "name": "日式干爽拉格",
+      "origin": "日本 · 东京",
+      "brandIds": [
+        "asahi",
+        "sapporo",
+        "kirin"
+      ],
+      "benchmark": [
+        868,
+        901,
+        611,
+        933
+      ]
+    },
+    {
+      "id": "china",
+      "name": "中国经典拉格与精酿演进",
+      "origin": "中国 · 青岛",
+      "brandIds": [
+        "tsingtao",
+        "great-leap",
+        "master-gao"
+      ],
+      "benchmark": [
+        697,
+        661,
+        761,
+        741
+      ]
+    },
+    {
+      "id": "stout",
+      "name": "爱尔兰氮气干世涛",
+      "origin": "爱尔兰 · 都柏林",
+      "brandIds": [
+        "guinness",
+        "murphy"
+      ],
+      "benchmark": [
+        790,
+        697,
+        833,
+        758
+      ]
+    },
+    {
+      "id": "ipa",
+      "name": "美式浑浊 IPA",
+      "origin": "美国 · 佛蒙特",
+      "brandIds": [
+        "tree-house",
+        "sierra",
+        "goose"
+      ],
+      "benchmark": [
+        836,
+        708,
+        849,
+        798
+      ]
+    },
+    {
+      "id": "quad",
+      "name": "比利时修道院四料",
+      "origin": "比利时 · 奇美",
+      "brandIds": [
+        "rochefort",
+        "chimay",
+        "westvleteren"
+      ],
+      "benchmark": [
+        759,
+        416,
+        959,
+        427
+      ]
+    },
+    {
+      "id": "weiss",
+      "name": "德式小麦白啤",
+      "origin": "德国 · 慕尼黑",
+      "brandIds": [
+        "paulaner",
+        "franziskaner",
+        "weihenstephan"
+      ],
+      "benchmark": [
+        824,
+        891,
+        818,
+        862
+      ]
+    },
+    {
+      "id": "lambic",
+      "name": "比利时传统兰比克",
+      "origin": "比利时 · 布鲁塞尔",
+      "brandIds": [
+        "cantillon",
+        "fonteinen",
+        "lindemans"
+      ],
+      "benchmark": [
+        730,
+        394,
+        919,
+        448
+      ]
+    }
+  ],
+  "brands": [
+    {
+      "id": "urquell",
+      "beerId": "pilsner",
+      "name": "皮尔森欧克",
+      "englishName": "Pilsner Urquell",
+      "flagship": "Pilsner Urquell",
+      "benchmark": [
+        884,
+        834,
+        852,
+        866
+      ]
+    },
+    {
+      "id": "budvar",
+      "beerId": "pilsner",
+      "name": "百威布杰约维采",
+      "englishName": "Budweiser Budvar",
+      "flagship": "Budvar Original",
+      "benchmark": [
+        674,
+        781,
+        660,
+        806
+      ]
+    },
+    {
+      "id": "asahi",
+      "beerId": "japan",
+      "name": "朝日超爽",
+      "englishName": "Asahi Super Dry",
+      "flagship": "Asahi Super Dry",
+      "benchmark": [
+        931,
+        939,
+        561,
+        981
+      ]
+    },
+    {
+      "id": "sapporo",
+      "beerId": "japan",
+      "name": "札幌",
+      "englishName": "Sapporo",
+      "flagship": "Sapporo Premium",
+      "benchmark": [
+        817,
+        874,
+        577,
+        910
+      ]
+    },
+    {
+      "id": "kirin",
+      "beerId": "japan",
+      "name": "麒麟一番榨",
+      "englishName": "Kirin Ichiban",
+      "flagship": "Kirin Ichiban",
+      "benchmark": [
+        856,
+        891,
+        696,
+        908
+      ]
+    },
+    {
+      "id": "tsingtao",
+      "beerId": "china",
+      "name": "青岛啤酒",
+      "englishName": "Tsingtao",
+      "flagship": "青岛啤酒经典",
+      "benchmark": [
+        928,
+        925,
+        555,
+        978
+      ]
+    },
+    {
+      "id": "great-leap",
+      "beerId": "china",
+      "name": "大跃啤酒",
+      "englishName": "Great Leap Brewing",
+      "flagship": "蜂蜜麻金艾尔 · Honey Ma Gold",
+      "benchmark": [
+        594,
+        593,
+        887,
+        684
+      ]
+    },
+    {
+      "id": "master-gao",
+      "beerId": "china",
+      "name": "高大师",
+      "englishName": "Master Gao",
+      "flagship": "婴儿肥 IPA",
+      "benchmark": [
+        569,
+        464,
+        841,
+        562
+      ]
+    },
+    {
+      "id": "guinness",
+      "beerId": "stout",
+      "name": "健力士",
+      "englishName": "Guinness",
+      "flagship": "Guinness Draught",
+      "benchmark": [
+        972,
+        696,
+        911,
+        873
+      ]
+    },
+    {
+      "id": "murphy",
+      "beerId": "stout",
+      "name": "墨菲",
+      "englishName": "Murphy's",
+      "flagship": "Murphy’s Irish Stout",
+      "benchmark": [
+        607,
+        697,
+        754,
+        643
+      ]
+    },
+    {
+      "id": "tree-house",
+      "beerId": "ipa",
+      "name": "树屋",
+      "englishName": "Tree House",
+      "flagship": "Julius",
+      "benchmark": [
+        899,
+        672,
+        987,
+        777
+      ]
+    },
+    {
+      "id": "sierra",
+      "beerId": "ipa",
+      "name": "内华达山脉",
+      "englishName": "Sierra Nevada",
+      "flagship": "Hazy Little Thing",
+      "benchmark": [
+        836,
+        704,
+        869,
+        803
+      ]
+    },
+    {
+      "id": "goose",
+      "beerId": "ipa",
+      "name": "鹅岛",
+      "englishName": "Goose Island",
+      "flagship": "Hazy Beer Hug",
+      "benchmark": [
+        772,
+        749,
+        692,
+        813
+      ]
+    },
+    {
+      "id": "rochefort",
+      "beerId": "quad",
+      "name": "罗什福尔 10 号",
+      "englishName": "Rochefort 10",
+      "flagship": "Trappistes Rochefort 10",
+      "benchmark": [
+        784,
+        421,
+        962,
+        432
+      ]
+    },
+    {
+      "id": "chimay",
+      "beerId": "quad",
+      "name": "智美蓝帽",
+      "englishName": "Chimay Blue",
+      "flagship": "Chimay Grande Réserve",
+      "benchmark": [
+        817,
+        482,
+        918,
+        540
+      ]
+    },
+    {
+      "id": "westvleteren",
+      "beerId": "quad",
+      "name": "西弗莱特伦",
+      "englishName": "Westvleteren",
+      "flagship": "Westvleteren 12",
+      "benchmark": [
+        676,
+        346,
+        998,
+        308
+      ]
+    },
+    {
+      "id": "paulaner",
+      "beerId": "weiss",
+      "name": "柏龙",
+      "englishName": "Paulaner",
+      "flagship": "Hefe-Weißbier Naturtrüb",
+      "benchmark": [
+        886,
+        927,
+        789,
+        901
+      ]
+    },
+    {
+      "id": "franziskaner",
+      "beerId": "weiss",
+      "name": "教士",
+      "englishName": "Franziskaner",
+      "flagship": "Hefe-Weissbier Naturtrüb",
+      "benchmark": [
+        785,
+        884,
+        744,
+        879
+      ]
+    },
+    {
+      "id": "weihenstephan",
+      "beerId": "weiss",
+      "name": "维恩施蒂芬",
+      "englishName": "Weihenstephaner",
+      "flagship": "Hefeweissbier",
+      "benchmark": [
+        802,
+        861,
+        920,
+        805
+      ]
+    },
+    {
+      "id": "cantillon",
+      "beerId": "lambic",
+      "name": "康帝",
+      "englishName": "Cantillon",
+      "flagship": "Gueuze 100% Lambic Bio",
+      "benchmark": [
+        737,
+        335,
+        993,
+        392
+      ]
+    },
+    {
+      "id": "fonteinen",
+      "beerId": "lambic",
+      "name": "三泉",
+      "englishName": "3 Fonteinen",
+      "flagship": "Oude Geuze",
+      "benchmark": [
+        688,
+        309,
+        976,
+        353
+      ]
+    },
+    {
+      "id": "lindemans",
+      "beerId": "lambic",
+      "name": "林德曼",
+      "englishName": "Lindemans",
+      "flagship": "Oude Gueuze Cuvée René",
+      "benchmark": [
+        764,
+        539,
+        787,
+        599
+      ]
+    }
+  ]
+}
